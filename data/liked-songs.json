@@ -1,5 +1,36 @@
 [
   {
+    "id": "5o126gjHW5VqsPQb7Rf2IM",
+    "name": "Instant Crush (feat. Julian Casablancas)",
+    "artists": [
+      {
+        "id": "4tZwfgrHOc3mvqYlEYSvVi",
+        "name": "Daft Punk"
+      },
+      {
+        "id": "1rAv1GhTQ2rmG94p9lU3rB",
+        "name": "Julian Casablancas"
+      }
+    ],
+    "artistNames": "Daft Punk, Julian Casablancas",
+    "album": {
+      "id": "2bhYZTFBsnB3IXItHQBmUV",
+      "name": "Random Access Memories",
+      "releaseDate": "2013",
+      "releaseYear": "2013",
+      "totalTracks": 13
+    },
+    "coverUrl": "https://i.scdn.co/image/ab67616d0000b2734d22198f946d9b32f25fc263",
+    "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048514d22198f946d9b32f25fc263",
+    "durationMs": 337547,
+    "durationFormatted": "5:37",
+    "explicit": false,
+    "spotifyUrl": "https://open.spotify.com/track/5o126gjHW5VqsPQb7Rf2IM",
+    "uri": "spotify:track:5o126gjHW5VqsPQb7Rf2IM",
+    "addedAt": "2026-11-29T17:15:49Z",
+    "addedDate": "2026-11-29"
+  },
+  {
     "id": "0IWtEFQBwRHaMXZQtGEVcM",
     "name": "Wonderful Life",
     "artists": [
