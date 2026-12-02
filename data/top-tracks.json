@@ -371,16 +371,6 @@
   },
   {
     "rank": 38,
-    "id": "05QrRP2vcoad6HHRQ5AXjL",
-    "name": "To Tame a Land - 2015 Remaster",
-    "artistNames": "Iron Maiden",
-    "albumName": "Piece of Mind (2015 Remaster)",
-    "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
-    "durationFormatted": "7:28",
-    "spotifyUrl": "https://open.spotify.com/track/05QrRP2vcoad6HHRQ5AXjL"
-  },
-  {
-    "rank": 39,
     "id": "1wJ5Z1Nkcqknyi2U2mjL0G",
     "name": "In The Shadow Of Our Pale Companion - 2016 - Remaster",
     "artistNames": "Agalloch",
@@ -390,7 +380,7 @@
     "spotifyUrl": "https://open.spotify.com/track/1wJ5Z1Nkcqknyi2U2mjL0G"
   },
   {
-    "rank": 40,
+    "rank": 39,
     "id": "4B3Ms1qv49YEwRzJS5gdQk",
     "name": "Meet Your Maker",
     "artistNames": "In Flames",
@@ -400,17 +390,7 @@
     "spotifyUrl": "https://open.spotify.com/track/4B3Ms1qv49YEwRzJS5gdQk"
   },
   {
-    "rank": 41,
-    "id": "1J9ylqJ29VS6yFhIkkNBzL",
-    "name": "Revelations - 2015 Remaster",
-    "artistNames": "Iron Maiden",
-    "albumName": "Piece of Mind (2015 Remaster)",
-    "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
-    "durationFormatted": "6:49",
-    "spotifyUrl": "https://open.spotify.com/track/1J9ylqJ29VS6yFhIkkNBzL"
-  },
-  {
-    "rank": 42,
+    "rank": 40,
     "id": "34JS7SWgCH3282btYwsPWQ",
     "name": "Alias",
     "artistNames": "In Flames",
@@ -420,7 +400,7 @@
     "spotifyUrl": "https://open.spotify.com/track/34JS7SWgCH3282btYwsPWQ"
   },
   {
-    "rank": 43,
+    "rank": 41,
     "id": "4MNYmTlgIA82YZorRH0HH9",
     "name": "Let It Rain",
     "artistNames": "Tracy Chapman",
@@ -430,7 +410,7 @@
     "spotifyUrl": "https://open.spotify.com/track/4MNYmTlgIA82YZorRH0HH9"
   },
   {
-    "rank": 44,
+    "rank": 42,
     "id": "0fBPwRmfNmOdpNcxOoli9Q",
     "name": "Harvest",
     "artistNames": "Opeth",
@@ -440,7 +420,7 @@
     "spotifyUrl": "https://open.spotify.com/track/0fBPwRmfNmOdpNcxOoli9Q"
   },
   {
-    "rank": 45,
+    "rank": 43,
     "id": "17IlA17obHzVVKDT4IW5Wx",
     "name": "Pure Light Of Mind",
     "artistNames": "In Flames",
@@ -450,7 +430,7 @@
     "spotifyUrl": "https://open.spotify.com/track/17IlA17obHzVVKDT4IW5Wx"
   },
   {
-    "rank": 46,
+    "rank": 44,
     "id": "0qTctGYxe64fe6VXsXv8tr",
     "name": "Gyroscope",
     "artistNames": "In Flames",
@@ -460,7 +440,7 @@
     "spotifyUrl": "https://open.spotify.com/track/0qTctGYxe64fe6VXsXv8tr"
   },
   {
-    "rank": 47,
+    "rank": 45,
     "id": "0v6ivHTT6dmuOtge9LeaCn",
     "name": "Jason",
     "artistNames": "The Midnight, Nikki Flores",
@@ -470,7 +450,7 @@
     "spotifyUrl": "https://open.spotify.com/track/0v6ivHTT6dmuOtge9LeaCn"
   },
   {
-    "rank": 48,
+    "rank": 46,
     "id": "1S3DPRNNYpKXmWlM5QyzhR",
     "name": "Food for the Gods",
     "artistNames": "In Flames",
@@ -480,7 +460,7 @@
     "spotifyUrl": "https://open.spotify.com/track/1S3DPRNNYpKXmWlM5QyzhR"
   },
   {
-    "rank": 49,
+    "rank": 47,
     "id": "31mcY0ozVICuIRoTEiB612",
     "name": "The Hive",
     "artistNames": "In Flames",
@@ -490,7 +470,7 @@
     "spotifyUrl": "https://open.spotify.com/track/31mcY0ozVICuIRoTEiB612"
   },
   {
-    "rank": 50,
+    "rank": 48,
     "id": "4vNF8FttXvMvK6yJF87IDu",
     "name": "Dialogue with the Stars",
     "artistNames": "In Flames",
@@ -498,5 +478,25 @@
     "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732d90350cfe583b3aff6f09a6",
     "durationFormatted": "3:00",
     "spotifyUrl": "https://open.spotify.com/track/4vNF8FttXvMvK6yJF87IDu"
+  },
+  {
+    "rank": 49,
+    "id": "5lVsAfvY2ij8A2T6oYdAyt",
+    "name": "Vampires",
+    "artistNames": "The Midnight",
+    "albumName": "Endless Summer",
+    "coverUrl": "https://i.scdn.co/image/ab67616d0000b27366f27b0ef0b92099a1927721",
+    "durationFormatted": "5:17",
+    "spotifyUrl": "https://open.spotify.com/track/5lVsAfvY2ij8A2T6oYdAyt"
+  },
+  {
+    "rank": 50,
+    "id": "05QrRP2vcoad6HHRQ5AXjL",
+    "name": "To Tame a Land - 2015 Remaster",
+    "artistNames": "Iron Maiden",
+    "albumName": "Piece of Mind (2015 Remaster)",
+    "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
+    "durationFormatted": "7:28",
+    "spotifyUrl": "https://open.spotify.com/track/05QrRP2vcoad6HHRQ5AXjL"
   }
 ]
