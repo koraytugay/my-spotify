@@ -950,555 +950,6 @@
     "addedAt": "2026-08-26T12:33:22Z"
   },
   {
-    "id": "7I9Wh2IgvI3Nnr8Z1ZSWby",
-    "name": "Piece of Mind (2015 Remaster)",
-    "artists": [
-      {
-        "id": "6mdiAmATAx73kdxrNrnlao",
-        "name": "Iron Maiden"
-      }
-    ],
-    "artistNames": "Iron Maiden",
-    "releaseDate": "1983",
-    "releaseYear": "1983",
-    "totalTracks": 9,
-    "tracks": [
-      {
-        "id": "5QtlbCKhAL70eQM9dbzoR8",
-        "name": "Where Eagles Dare - 2015 Remaster",
-        "trackNumber": 1,
-        "artists": [
-          {
-            "id": "6mdiAmATAx73kdxrNrnlao",
-            "name": "Iron Maiden"
-          }
-        ],
-        "artistNames": "Iron Maiden",
-        "album": {
-          "id": "7I9Wh2IgvI3Nnr8Z1ZSWby",
-          "name": "Piece of Mind (2015 Remaster)",
-          "releaseYear": "1983"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048512277d1a849a63c7075ec38ff",
-        "durationMs": 372760,
-        "durationFormatted": "6:12",
-        "spotifyUrl": "https://open.spotify.com/track/5QtlbCKhAL70eQM9dbzoR8",
-        "uri": "spotify:track:5QtlbCKhAL70eQM9dbzoR8"
-      },
-      {
-        "id": "1J9ylqJ29VS6yFhIkkNBzL",
-        "name": "Revelations - 2015 Remaster",
-        "trackNumber": 2,
-        "artists": [
-          {
-            "id": "6mdiAmATAx73kdxrNrnlao",
-            "name": "Iron Maiden"
-          }
-        ],
-        "artistNames": "Iron Maiden",
-        "album": {
-          "id": "7I9Wh2IgvI3Nnr8Z1ZSWby",
-          "name": "Piece of Mind (2015 Remaster)",
-          "releaseYear": "1983"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048512277d1a849a63c7075ec38ff",
-        "durationMs": 409626,
-        "durationFormatted": "6:49",
-        "spotifyUrl": "https://open.spotify.com/track/1J9ylqJ29VS6yFhIkkNBzL",
-        "uri": "spotify:track:1J9ylqJ29VS6yFhIkkNBzL"
-      },
-      {
-        "id": "3vhKrSxe3fRuS5Ogis76VO",
-        "name": "Flight of Icarus - 2015 Remaster",
-        "trackNumber": 3,
-        "artists": [
-          {
-            "id": "6mdiAmATAx73kdxrNrnlao",
-            "name": "Iron Maiden"
-          }
-        ],
-        "artistNames": "Iron Maiden",
-        "album": {
-          "id": "7I9Wh2IgvI3Nnr8Z1ZSWby",
-          "name": "Piece of Mind (2015 Remaster)",
-          "releaseYear": "1983"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048512277d1a849a63c7075ec38ff",
-        "durationMs": 230760,
-        "durationFormatted": "3:50",
-        "spotifyUrl": "https://open.spotify.com/track/3vhKrSxe3fRuS5Ogis76VO",
-        "uri": "spotify:track:3vhKrSxe3fRuS5Ogis76VO"
-      },
-      {
-        "id": "1yRlGWBmbJYte7zyoXcXv2",
-        "name": "Die with Your Boots On - 2015 Remaster",
-        "trackNumber": 4,
-        "artists": [
-          {
-            "id": "6mdiAmATAx73kdxrNrnlao",
-            "name": "Iron Maiden"
-          }
-        ],
-        "artistNames": "Iron Maiden",
-        "album": {
-          "id": "7I9Wh2IgvI3Nnr8Z1ZSWby",
-          "name": "Piece of Mind (2015 Remaster)",
-          "releaseYear": "1983"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048512277d1a849a63c7075ec38ff",
-        "durationMs": 327253,
-        "durationFormatted": "5:27",
-        "spotifyUrl": "https://open.spotify.com/track/1yRlGWBmbJYte7zyoXcXv2",
-        "uri": "spotify:track:1yRlGWBmbJYte7zyoXcXv2"
-      },
-      {
-        "id": "4OROzZUy6gOWN4UGQVaZMF",
-        "name": "The Trooper - 2015 Remaster",
-        "trackNumber": 5,
-        "artists": [
-          {
-            "id": "6mdiAmATAx73kdxrNrnlao",
-            "name": "Iron Maiden"
-          }
-        ],
-        "artistNames": "Iron Maiden",
-        "album": {
-          "id": "7I9Wh2IgvI3Nnr8Z1ZSWby",
-          "name": "Piece of Mind (2015 Remaster)",
-          "releaseYear": "1983"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048512277d1a849a63c7075ec38ff",
-        "durationMs": 252733,
-        "durationFormatted": "4:12",
-        "spotifyUrl": "https://open.spotify.com/track/4OROzZUy6gOWN4UGQVaZMF",
-        "uri": "spotify:track:4OROzZUy6gOWN4UGQVaZMF"
-      },
-      {
-        "id": "48ShNhzz3tueJ5g55usma7",
-        "name": "Still Life - 2015 Remaster",
-        "trackNumber": 6,
-        "artists": [
-          {
-            "id": "6mdiAmATAx73kdxrNrnlao",
-            "name": "Iron Maiden"
-          }
-        ],
-        "artistNames": "Iron Maiden",
-        "album": {
-          "id": "7I9Wh2IgvI3Nnr8Z1ZSWby",
-          "name": "Piece of Mind (2015 Remaster)",
-          "releaseYear": "1983"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048512277d1a849a63c7075ec38ff",
-        "durationMs": 297013,
-        "durationFormatted": "4:57",
-        "spotifyUrl": "https://open.spotify.com/track/48ShNhzz3tueJ5g55usma7",
-        "uri": "spotify:track:48ShNhzz3tueJ5g55usma7"
-      },
-      {
-        "id": "52IlMhHgYmiPqmqhubXaxn",
-        "name": "Quest for Fire - 2015 Remaster",
-        "trackNumber": 7,
-        "artists": [
-          {
-            "id": "6mdiAmATAx73kdxrNrnlao",
-            "name": "Iron Maiden"
-          }
-        ],
-        "artistNames": "Iron Maiden",
-        "album": {
-          "id": "7I9Wh2IgvI3Nnr8Z1ZSWby",
-          "name": "Piece of Mind (2015 Remaster)",
-          "releaseYear": "1983"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048512277d1a849a63c7075ec38ff",
-        "durationMs": 222653,
-        "durationFormatted": "3:42",
-        "spotifyUrl": "https://open.spotify.com/track/52IlMhHgYmiPqmqhubXaxn",
-        "uri": "spotify:track:52IlMhHgYmiPqmqhubXaxn"
-      },
-      {
-        "id": "6dDB7aKNqBpWEUFjSBvxmv",
-        "name": "Sun and Steel - 2015 Remaster",
-        "trackNumber": 8,
-        "artists": [
-          {
-            "id": "6mdiAmATAx73kdxrNrnlao",
-            "name": "Iron Maiden"
-          }
-        ],
-        "artistNames": "Iron Maiden",
-        "album": {
-          "id": "7I9Wh2IgvI3Nnr8Z1ZSWby",
-          "name": "Piece of Mind (2015 Remaster)",
-          "releaseYear": "1983"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048512277d1a849a63c7075ec38ff",
-        "durationMs": 207506,
-        "durationFormatted": "3:27",
-        "spotifyUrl": "https://open.spotify.com/track/6dDB7aKNqBpWEUFjSBvxmv",
-        "uri": "spotify:track:6dDB7aKNqBpWEUFjSBvxmv"
-      },
-      {
-        "id": "05QrRP2vcoad6HHRQ5AXjL",
-        "name": "To Tame a Land - 2015 Remaster",
-        "trackNumber": 9,
-        "artists": [
-          {
-            "id": "6mdiAmATAx73kdxrNrnlao",
-            "name": "Iron Maiden"
-          }
-        ],
-        "artistNames": "Iron Maiden",
-        "album": {
-          "id": "7I9Wh2IgvI3Nnr8Z1ZSWby",
-          "name": "Piece of Mind (2015 Remaster)",
-          "releaseYear": "1983"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048512277d1a849a63c7075ec38ff",
-        "durationMs": 448746,
-        "durationFormatted": "7:28",
-        "spotifyUrl": "https://open.spotify.com/track/05QrRP2vcoad6HHRQ5AXjL",
-        "uri": "spotify:track:05QrRP2vcoad6HHRQ5AXjL"
-      }
-    ],
-    "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
-    "spotifyUrl": "https://open.spotify.com/album/7I9Wh2IgvI3Nnr8Z1ZSWby",
-    "addedAt": "2021-03-18T15:00:24Z"
-  },
-  {
-    "id": "1VRBB9iu84o3g16CczH9iH",
-    "name": "Simple Things",
-    "artists": [
-      {
-        "id": "14H7ag1wpQOsPPQJOD6Dqr",
-        "name": "Zero 7"
-      }
-    ],
-    "artistNames": "Zero 7",
-    "releaseDate": "2001",
-    "releaseYear": "2001",
-    "totalTracks": 12,
-    "tracks": [
-      {
-        "id": "5mCo4K10tQf80jq6qHUqSQ",
-        "name": "I Have Seen",
-        "trackNumber": 1,
-        "artists": [
-          {
-            "id": "14H7ag1wpQOsPPQJOD6Dqr",
-            "name": "Zero 7"
-          },
-          {
-            "id": "3r6uJM01I6meTehVwh0q2b",
-            "name": "Mozez"
-          }
-        ],
-        "artistNames": "Zero 7, Mozez",
-        "album": {
-          "id": "1VRBB9iu84o3g16CczH9iH",
-          "name": "Simple Things",
-          "releaseYear": "2001"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
-        "durationMs": 304733,
-        "durationFormatted": "5:04",
-        "spotifyUrl": "https://open.spotify.com/track/5mCo4K10tQf80jq6qHUqSQ",
-        "uri": "spotify:track:5mCo4K10tQf80jq6qHUqSQ"
-      },
-      {
-        "id": "4YEF0rgt6rIhjQefIkJWTX",
-        "name": "Polaris",
-        "trackNumber": 2,
-        "artists": [
-          {
-            "id": "14H7ag1wpQOsPPQJOD6Dqr",
-            "name": "Zero 7"
-          }
-        ],
-        "artistNames": "Zero 7",
-        "album": {
-          "id": "1VRBB9iu84o3g16CczH9iH",
-          "name": "Simple Things",
-          "releaseYear": "2001"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
-        "durationMs": 288266,
-        "durationFormatted": "4:48",
-        "spotifyUrl": "https://open.spotify.com/track/4YEF0rgt6rIhjQefIkJWTX",
-        "uri": "spotify:track:4YEF0rgt6rIhjQefIkJWTX"
-      },
-      {
-        "id": "27ViQppP3LZPCJl2A0w9kp",
-        "name": "Destiny",
-        "trackNumber": 3,
-        "artists": [
-          {
-            "id": "14H7ag1wpQOsPPQJOD6Dqr",
-            "name": "Zero 7"
-          },
-          {
-            "id": "5WUlDfRSoLAfcVSX1WnrxN",
-            "name": "Sia"
-          },
-          {
-            "id": "5338nAeek8WVCOPNnT7Qv2",
-            "name": "Sophie Barker"
-          }
-        ],
-        "artistNames": "Zero 7, Sia, Sophie Barker",
-        "album": {
-          "id": "1VRBB9iu84o3g16CczH9iH",
-          "name": "Simple Things",
-          "releaseYear": "2001"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
-        "durationMs": 338279,
-        "durationFormatted": "5:38",
-        "spotifyUrl": "https://open.spotify.com/track/27ViQppP3LZPCJl2A0w9kp",
-        "uri": "spotify:track:27ViQppP3LZPCJl2A0w9kp"
-      },
-      {
-        "id": "2dYexYOVMItMNUvGXl4gtR",
-        "name": "Give It Away",
-        "trackNumber": 4,
-        "artists": [
-          {
-            "id": "14H7ag1wpQOsPPQJOD6Dqr",
-            "name": "Zero 7"
-          }
-        ],
-        "artistNames": "Zero 7",
-        "album": {
-          "id": "1VRBB9iu84o3g16CczH9iH",
-          "name": "Simple Things",
-          "releaseYear": "2001"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
-        "durationMs": 317400,
-        "durationFormatted": "5:17",
-        "spotifyUrl": "https://open.spotify.com/track/2dYexYOVMItMNUvGXl4gtR",
-        "uri": "spotify:track:2dYexYOVMItMNUvGXl4gtR"
-      },
-      {
-        "id": "1RzMQWukn4mWJHHLdHF6Yj",
-        "name": "Simple Things",
-        "trackNumber": 5,
-        "artists": [
-          {
-            "id": "14H7ag1wpQOsPPQJOD6Dqr",
-            "name": "Zero 7"
-          },
-          {
-            "id": "3r6uJM01I6meTehVwh0q2b",
-            "name": "Mozez"
-          }
-        ],
-        "artistNames": "Zero 7, Mozez",
-        "album": {
-          "id": "1VRBB9iu84o3g16CczH9iH",
-          "name": "Simple Things",
-          "releaseYear": "2001"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
-        "durationMs": 264200,
-        "durationFormatted": "4:24",
-        "spotifyUrl": "https://open.spotify.com/track/1RzMQWukn4mWJHHLdHF6Yj",
-        "uri": "spotify:track:1RzMQWukn4mWJHHLdHF6Yj"
-      },
-      {
-        "id": "0Xc02wFzRgNzQORE0xE9iW",
-        "name": "Red Dust",
-        "trackNumber": 6,
-        "artists": [
-          {
-            "id": "14H7ag1wpQOsPPQJOD6Dqr",
-            "name": "Zero 7"
-          }
-        ],
-        "artistNames": "Zero 7",
-        "album": {
-          "id": "1VRBB9iu84o3g16CczH9iH",
-          "name": "Simple Things",
-          "releaseYear": "2001"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
-        "durationMs": 340333,
-        "durationFormatted": "5:40",
-        "spotifyUrl": "https://open.spotify.com/track/0Xc02wFzRgNzQORE0xE9iW",
-        "uri": "spotify:track:0Xc02wFzRgNzQORE0xE9iW"
-      },
-      {
-        "id": "4DGPON9kch3YXAzVsozF8R",
-        "name": "Distractions",
-        "trackNumber": 7,
-        "artists": [
-          {
-            "id": "14H7ag1wpQOsPPQJOD6Dqr",
-            "name": "Zero 7"
-          },
-          {
-            "id": "5WUlDfRSoLAfcVSX1WnrxN",
-            "name": "Sia"
-          }
-        ],
-        "artistNames": "Zero 7, Sia",
-        "album": {
-          "id": "1VRBB9iu84o3g16CczH9iH",
-          "name": "Simple Things",
-          "releaseYear": "2001"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
-        "durationMs": 316200,
-        "durationFormatted": "5:16",
-        "spotifyUrl": "https://open.spotify.com/track/4DGPON9kch3YXAzVsozF8R",
-        "uri": "spotify:track:4DGPON9kch3YXAzVsozF8R"
-      },
-      {
-        "id": "5ARrtxJLVCeTv5TWo1oKgC",
-        "name": "In The Waiting Line",
-        "trackNumber": 8,
-        "artists": [
-          {
-            "id": "14H7ag1wpQOsPPQJOD6Dqr",
-            "name": "Zero 7"
-          },
-          {
-            "id": "5338nAeek8WVCOPNnT7Qv2",
-            "name": "Sophie Barker"
-          }
-        ],
-        "artistNames": "Zero 7, Sophie Barker",
-        "album": {
-          "id": "1VRBB9iu84o3g16CczH9iH",
-          "name": "Simple Things",
-          "releaseYear": "2001"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
-        "durationMs": 271520,
-        "durationFormatted": "4:31",
-        "spotifyUrl": "https://open.spotify.com/track/5ARrtxJLVCeTv5TWo1oKgC",
-        "uri": "spotify:track:5ARrtxJLVCeTv5TWo1oKgC"
-      },
-      {
-        "id": "4MiF5T5dWo9iEPf76ugXA1",
-        "name": "Out Of Town",
-        "trackNumber": 9,
-        "artists": [
-          {
-            "id": "14H7ag1wpQOsPPQJOD6Dqr",
-            "name": "Zero 7"
-          }
-        ],
-        "artistNames": "Zero 7",
-        "album": {
-          "id": "1VRBB9iu84o3g16CczH9iH",
-          "name": "Simple Things",
-          "releaseYear": "2001"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
-        "durationMs": 288786,
-        "durationFormatted": "4:48",
-        "spotifyUrl": "https://open.spotify.com/track/4MiF5T5dWo9iEPf76ugXA1",
-        "uri": "spotify:track:4MiF5T5dWo9iEPf76ugXA1"
-      },
-      {
-        "id": "4UijJWXNl0hjhOxNmqARiG",
-        "name": "This World",
-        "trackNumber": 10,
-        "artists": [
-          {
-            "id": "14H7ag1wpQOsPPQJOD6Dqr",
-            "name": "Zero 7"
-          },
-          {
-            "id": "3r6uJM01I6meTehVwh0q2b",
-            "name": "Mozez"
-          }
-        ],
-        "artistNames": "Zero 7, Mozez",
-        "album": {
-          "id": "1VRBB9iu84o3g16CczH9iH",
-          "name": "Simple Things",
-          "releaseYear": "2001"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
-        "durationMs": 336933,
-        "durationFormatted": "5:36",
-        "spotifyUrl": "https://open.spotify.com/track/4UijJWXNl0hjhOxNmqARiG",
-        "uri": "spotify:track:4UijJWXNl0hjhOxNmqARiG"
-      },
-      {
-        "id": "6qDMiyXeAYKNjpnesHwDYe",
-        "name": "Likufanele",
-        "trackNumber": 11,
-        "artists": [
-          {
-            "id": "14H7ag1wpQOsPPQJOD6Dqr",
-            "name": "Zero 7"
-          }
-        ],
-        "artistNames": "Zero 7",
-        "album": {
-          "id": "1VRBB9iu84o3g16CczH9iH",
-          "name": "Simple Things",
-          "releaseYear": "2001"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
-        "durationMs": 365093,
-        "durationFormatted": "6:05",
-        "spotifyUrl": "https://open.spotify.com/track/6qDMiyXeAYKNjpnesHwDYe",
-        "uri": "spotify:track:6qDMiyXeAYKNjpnesHwDYe"
-      },
-      {
-        "id": "3PLOqzqN6hKdxyUZ5Yv4va",
-        "name": "End Theme",
-        "trackNumber": 12,
-        "artists": [
-          {
-            "id": "14H7ag1wpQOsPPQJOD6Dqr",
-            "name": "Zero 7"
-          }
-        ],
-        "artistNames": "Zero 7",
-        "album": {
-          "id": "1VRBB9iu84o3g16CczH9iH",
-          "name": "Simple Things",
-          "releaseYear": "2001"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
-        "durationMs": 218733,
-        "durationFormatted": "3:38",
-        "spotifyUrl": "https://open.spotify.com/track/3PLOqzqN6hKdxyUZ5Yv4va",
-        "uri": "spotify:track:3PLOqzqN6hKdxyUZ5Yv4va"
-      }
-    ],
-    "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
-    "spotifyUrl": "https://open.spotify.com/album/1VRBB9iu84o3g16CczH9iH",
-    "addedAt": "2022-05-16T01:29:18Z"
-  },
-  {
     "id": "7nXfNwezaU1ROiZbuCV8GE",
     "name": "Dance Of Fire",
     "artists": [
@@ -12608,6 +12059,329 @@
     "addedAt": "2022-06-17T00:57:51Z"
   },
   {
+    "id": "1VRBB9iu84o3g16CczH9iH",
+    "name": "Simple Things",
+    "artists": [
+      {
+        "id": "14H7ag1wpQOsPPQJOD6Dqr",
+        "name": "Zero 7"
+      }
+    ],
+    "artistNames": "Zero 7",
+    "releaseDate": "2001",
+    "releaseYear": "2001",
+    "totalTracks": 12,
+    "tracks": [
+      {
+        "id": "5mCo4K10tQf80jq6qHUqSQ",
+        "name": "I Have Seen",
+        "trackNumber": 1,
+        "artists": [
+          {
+            "id": "14H7ag1wpQOsPPQJOD6Dqr",
+            "name": "Zero 7"
+          },
+          {
+            "id": "3r6uJM01I6meTehVwh0q2b",
+            "name": "Mozez"
+          }
+        ],
+        "artistNames": "Zero 7, Mozez",
+        "album": {
+          "id": "1VRBB9iu84o3g16CczH9iH",
+          "name": "Simple Things",
+          "releaseYear": "2001"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
+        "durationMs": 304733,
+        "durationFormatted": "5:04",
+        "spotifyUrl": "https://open.spotify.com/track/5mCo4K10tQf80jq6qHUqSQ",
+        "uri": "spotify:track:5mCo4K10tQf80jq6qHUqSQ"
+      },
+      {
+        "id": "4YEF0rgt6rIhjQefIkJWTX",
+        "name": "Polaris",
+        "trackNumber": 2,
+        "artists": [
+          {
+            "id": "14H7ag1wpQOsPPQJOD6Dqr",
+            "name": "Zero 7"
+          }
+        ],
+        "artistNames": "Zero 7",
+        "album": {
+          "id": "1VRBB9iu84o3g16CczH9iH",
+          "name": "Simple Things",
+          "releaseYear": "2001"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
+        "durationMs": 288266,
+        "durationFormatted": "4:48",
+        "spotifyUrl": "https://open.spotify.com/track/4YEF0rgt6rIhjQefIkJWTX",
+        "uri": "spotify:track:4YEF0rgt6rIhjQefIkJWTX"
+      },
+      {
+        "id": "27ViQppP3LZPCJl2A0w9kp",
+        "name": "Destiny",
+        "trackNumber": 3,
+        "artists": [
+          {
+            "id": "14H7ag1wpQOsPPQJOD6Dqr",
+            "name": "Zero 7"
+          },
+          {
+            "id": "5WUlDfRSoLAfcVSX1WnrxN",
+            "name": "Sia"
+          },
+          {
+            "id": "5338nAeek8WVCOPNnT7Qv2",
+            "name": "Sophie Barker"
+          }
+        ],
+        "artistNames": "Zero 7, Sia, Sophie Barker",
+        "album": {
+          "id": "1VRBB9iu84o3g16CczH9iH",
+          "name": "Simple Things",
+          "releaseYear": "2001"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
+        "durationMs": 338279,
+        "durationFormatted": "5:38",
+        "spotifyUrl": "https://open.spotify.com/track/27ViQppP3LZPCJl2A0w9kp",
+        "uri": "spotify:track:27ViQppP3LZPCJl2A0w9kp"
+      },
+      {
+        "id": "2dYexYOVMItMNUvGXl4gtR",
+        "name": "Give It Away",
+        "trackNumber": 4,
+        "artists": [
+          {
+            "id": "14H7ag1wpQOsPPQJOD6Dqr",
+            "name": "Zero 7"
+          }
+        ],
+        "artistNames": "Zero 7",
+        "album": {
+          "id": "1VRBB9iu84o3g16CczH9iH",
+          "name": "Simple Things",
+          "releaseYear": "2001"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
+        "durationMs": 317400,
+        "durationFormatted": "5:17",
+        "spotifyUrl": "https://open.spotify.com/track/2dYexYOVMItMNUvGXl4gtR",
+        "uri": "spotify:track:2dYexYOVMItMNUvGXl4gtR"
+      },
+      {
+        "id": "1RzMQWukn4mWJHHLdHF6Yj",
+        "name": "Simple Things",
+        "trackNumber": 5,
+        "artists": [
+          {
+            "id": "14H7ag1wpQOsPPQJOD6Dqr",
+            "name": "Zero 7"
+          },
+          {
+            "id": "3r6uJM01I6meTehVwh0q2b",
+            "name": "Mozez"
+          }
+        ],
+        "artistNames": "Zero 7, Mozez",
+        "album": {
+          "id": "1VRBB9iu84o3g16CczH9iH",
+          "name": "Simple Things",
+          "releaseYear": "2001"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
+        "durationMs": 264200,
+        "durationFormatted": "4:24",
+        "spotifyUrl": "https://open.spotify.com/track/1RzMQWukn4mWJHHLdHF6Yj",
+        "uri": "spotify:track:1RzMQWukn4mWJHHLdHF6Yj"
+      },
+      {
+        "id": "0Xc02wFzRgNzQORE0xE9iW",
+        "name": "Red Dust",
+        "trackNumber": 6,
+        "artists": [
+          {
+            "id": "14H7ag1wpQOsPPQJOD6Dqr",
+            "name": "Zero 7"
+          }
+        ],
+        "artistNames": "Zero 7",
+        "album": {
+          "id": "1VRBB9iu84o3g16CczH9iH",
+          "name": "Simple Things",
+          "releaseYear": "2001"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
+        "durationMs": 340333,
+        "durationFormatted": "5:40",
+        "spotifyUrl": "https://open.spotify.com/track/0Xc02wFzRgNzQORE0xE9iW",
+        "uri": "spotify:track:0Xc02wFzRgNzQORE0xE9iW"
+      },
+      {
+        "id": "4DGPON9kch3YXAzVsozF8R",
+        "name": "Distractions",
+        "trackNumber": 7,
+        "artists": [
+          {
+            "id": "14H7ag1wpQOsPPQJOD6Dqr",
+            "name": "Zero 7"
+          },
+          {
+            "id": "5WUlDfRSoLAfcVSX1WnrxN",
+            "name": "Sia"
+          }
+        ],
+        "artistNames": "Zero 7, Sia",
+        "album": {
+          "id": "1VRBB9iu84o3g16CczH9iH",
+          "name": "Simple Things",
+          "releaseYear": "2001"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
+        "durationMs": 316200,
+        "durationFormatted": "5:16",
+        "spotifyUrl": "https://open.spotify.com/track/4DGPON9kch3YXAzVsozF8R",
+        "uri": "spotify:track:4DGPON9kch3YXAzVsozF8R"
+      },
+      {
+        "id": "5ARrtxJLVCeTv5TWo1oKgC",
+        "name": "In The Waiting Line",
+        "trackNumber": 8,
+        "artists": [
+          {
+            "id": "14H7ag1wpQOsPPQJOD6Dqr",
+            "name": "Zero 7"
+          },
+          {
+            "id": "5338nAeek8WVCOPNnT7Qv2",
+            "name": "Sophie Barker"
+          }
+        ],
+        "artistNames": "Zero 7, Sophie Barker",
+        "album": {
+          "id": "1VRBB9iu84o3g16CczH9iH",
+          "name": "Simple Things",
+          "releaseYear": "2001"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
+        "durationMs": 271520,
+        "durationFormatted": "4:31",
+        "spotifyUrl": "https://open.spotify.com/track/5ARrtxJLVCeTv5TWo1oKgC",
+        "uri": "spotify:track:5ARrtxJLVCeTv5TWo1oKgC"
+      },
+      {
+        "id": "4MiF5T5dWo9iEPf76ugXA1",
+        "name": "Out Of Town",
+        "trackNumber": 9,
+        "artists": [
+          {
+            "id": "14H7ag1wpQOsPPQJOD6Dqr",
+            "name": "Zero 7"
+          }
+        ],
+        "artistNames": "Zero 7",
+        "album": {
+          "id": "1VRBB9iu84o3g16CczH9iH",
+          "name": "Simple Things",
+          "releaseYear": "2001"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
+        "durationMs": 288786,
+        "durationFormatted": "4:48",
+        "spotifyUrl": "https://open.spotify.com/track/4MiF5T5dWo9iEPf76ugXA1",
+        "uri": "spotify:track:4MiF5T5dWo9iEPf76ugXA1"
+      },
+      {
+        "id": "4UijJWXNl0hjhOxNmqARiG",
+        "name": "This World",
+        "trackNumber": 10,
+        "artists": [
+          {
+            "id": "14H7ag1wpQOsPPQJOD6Dqr",
+            "name": "Zero 7"
+          },
+          {
+            "id": "3r6uJM01I6meTehVwh0q2b",
+            "name": "Mozez"
+          }
+        ],
+        "artistNames": "Zero 7, Mozez",
+        "album": {
+          "id": "1VRBB9iu84o3g16CczH9iH",
+          "name": "Simple Things",
+          "releaseYear": "2001"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
+        "durationMs": 336933,
+        "durationFormatted": "5:36",
+        "spotifyUrl": "https://open.spotify.com/track/4UijJWXNl0hjhOxNmqARiG",
+        "uri": "spotify:track:4UijJWXNl0hjhOxNmqARiG"
+      },
+      {
+        "id": "6qDMiyXeAYKNjpnesHwDYe",
+        "name": "Likufanele",
+        "trackNumber": 11,
+        "artists": [
+          {
+            "id": "14H7ag1wpQOsPPQJOD6Dqr",
+            "name": "Zero 7"
+          }
+        ],
+        "artistNames": "Zero 7",
+        "album": {
+          "id": "1VRBB9iu84o3g16CczH9iH",
+          "name": "Simple Things",
+          "releaseYear": "2001"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
+        "durationMs": 365093,
+        "durationFormatted": "6:05",
+        "spotifyUrl": "https://open.spotify.com/track/6qDMiyXeAYKNjpnesHwDYe",
+        "uri": "spotify:track:6qDMiyXeAYKNjpnesHwDYe"
+      },
+      {
+        "id": "3PLOqzqN6hKdxyUZ5Yv4va",
+        "name": "End Theme",
+        "trackNumber": 12,
+        "artists": [
+          {
+            "id": "14H7ag1wpQOsPPQJOD6Dqr",
+            "name": "Zero 7"
+          }
+        ],
+        "artistNames": "Zero 7",
+        "album": {
+          "id": "1VRBB9iu84o3g16CczH9iH",
+          "name": "Simple Things",
+          "releaseYear": "2001"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
+        "durationMs": 218733,
+        "durationFormatted": "3:38",
+        "spotifyUrl": "https://open.spotify.com/track/3PLOqzqN6hKdxyUZ5Yv4va",
+        "uri": "spotify:track:3PLOqzqN6hKdxyUZ5Yv4va"
+      }
+    ],
+    "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
+    "spotifyUrl": "https://open.spotify.com/album/1VRBB9iu84o3g16CczH9iH",
+    "addedAt": "2022-05-16T01:29:18Z"
+  },
+  {
     "id": "3kv1eLaL0W9Uci9mZGryzS",
     "name": "The Very Best Of Supertramp",
     "artists": [
@@ -14736,6 +14510,232 @@
     "coverUrl": "https://i.scdn.co/image/ab67616d0000b273f0d9f712f05ded6a10b6753e",
     "spotifyUrl": "https://open.spotify.com/album/6pTjz9HVHp1YDyqSK9ZOQX",
     "addedAt": "2021-08-02T13:21:25Z"
+  },
+  {
+    "id": "7I9Wh2IgvI3Nnr8Z1ZSWby",
+    "name": "Piece of Mind (2015 Remaster)",
+    "artists": [
+      {
+        "id": "6mdiAmATAx73kdxrNrnlao",
+        "name": "Iron Maiden"
+      }
+    ],
+    "artistNames": "Iron Maiden",
+    "releaseDate": "1983",
+    "releaseYear": "1983",
+    "totalTracks": 9,
+    "tracks": [
+      {
+        "id": "5QtlbCKhAL70eQM9dbzoR8",
+        "name": "Where Eagles Dare - 2015 Remaster",
+        "trackNumber": 1,
+        "artists": [
+          {
+            "id": "6mdiAmATAx73kdxrNrnlao",
+            "name": "Iron Maiden"
+          }
+        ],
+        "artistNames": "Iron Maiden",
+        "album": {
+          "id": "7I9Wh2IgvI3Nnr8Z1ZSWby",
+          "name": "Piece of Mind (2015 Remaster)",
+          "releaseYear": "1983"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048512277d1a849a63c7075ec38ff",
+        "durationMs": 372760,
+        "durationFormatted": "6:12",
+        "spotifyUrl": "https://open.spotify.com/track/5QtlbCKhAL70eQM9dbzoR8",
+        "uri": "spotify:track:5QtlbCKhAL70eQM9dbzoR8"
+      },
+      {
+        "id": "1J9ylqJ29VS6yFhIkkNBzL",
+        "name": "Revelations - 2015 Remaster",
+        "trackNumber": 2,
+        "artists": [
+          {
+            "id": "6mdiAmATAx73kdxrNrnlao",
+            "name": "Iron Maiden"
+          }
+        ],
+        "artistNames": "Iron Maiden",
+        "album": {
+          "id": "7I9Wh2IgvI3Nnr8Z1ZSWby",
+          "name": "Piece of Mind (2015 Remaster)",
+          "releaseYear": "1983"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048512277d1a849a63c7075ec38ff",
+        "durationMs": 409626,
+        "durationFormatted": "6:49",
+        "spotifyUrl": "https://open.spotify.com/track/1J9ylqJ29VS6yFhIkkNBzL",
+        "uri": "spotify:track:1J9ylqJ29VS6yFhIkkNBzL"
+      },
+      {
+        "id": "3vhKrSxe3fRuS5Ogis76VO",
+        "name": "Flight of Icarus - 2015 Remaster",
+        "trackNumber": 3,
+        "artists": [
+          {
+            "id": "6mdiAmATAx73kdxrNrnlao",
+            "name": "Iron Maiden"
+          }
+        ],
+        "artistNames": "Iron Maiden",
+        "album": {
+          "id": "7I9Wh2IgvI3Nnr8Z1ZSWby",
+          "name": "Piece of Mind (2015 Remaster)",
+          "releaseYear": "1983"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048512277d1a849a63c7075ec38ff",
+        "durationMs": 230760,
+        "durationFormatted": "3:50",
+        "spotifyUrl": "https://open.spotify.com/track/3vhKrSxe3fRuS5Ogis76VO",
+        "uri": "spotify:track:3vhKrSxe3fRuS5Ogis76VO"
+      },
+      {
+        "id": "1yRlGWBmbJYte7zyoXcXv2",
+        "name": "Die with Your Boots On - 2015 Remaster",
+        "trackNumber": 4,
+        "artists": [
+          {
+            "id": "6mdiAmATAx73kdxrNrnlao",
+            "name": "Iron Maiden"
+          }
+        ],
+        "artistNames": "Iron Maiden",
+        "album": {
+          "id": "7I9Wh2IgvI3Nnr8Z1ZSWby",
+          "name": "Piece of Mind (2015 Remaster)",
+          "releaseYear": "1983"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048512277d1a849a63c7075ec38ff",
+        "durationMs": 327253,
+        "durationFormatted": "5:27",
+        "spotifyUrl": "https://open.spotify.com/track/1yRlGWBmbJYte7zyoXcXv2",
+        "uri": "spotify:track:1yRlGWBmbJYte7zyoXcXv2"
+      },
+      {
+        "id": "4OROzZUy6gOWN4UGQVaZMF",
+        "name": "The Trooper - 2015 Remaster",
+        "trackNumber": 5,
+        "artists": [
+          {
+            "id": "6mdiAmATAx73kdxrNrnlao",
+            "name": "Iron Maiden"
+          }
+        ],
+        "artistNames": "Iron Maiden",
+        "album": {
+          "id": "7I9Wh2IgvI3Nnr8Z1ZSWby",
+          "name": "Piece of Mind (2015 Remaster)",
+          "releaseYear": "1983"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048512277d1a849a63c7075ec38ff",
+        "durationMs": 252733,
+        "durationFormatted": "4:12",
+        "spotifyUrl": "https://open.spotify.com/track/4OROzZUy6gOWN4UGQVaZMF",
+        "uri": "spotify:track:4OROzZUy6gOWN4UGQVaZMF"
+      },
+      {
+        "id": "48ShNhzz3tueJ5g55usma7",
+        "name": "Still Life - 2015 Remaster",
+        "trackNumber": 6,
+        "artists": [
+          {
+            "id": "6mdiAmATAx73kdxrNrnlao",
+            "name": "Iron Maiden"
+          }
+        ],
+        "artistNames": "Iron Maiden",
+        "album": {
+          "id": "7I9Wh2IgvI3Nnr8Z1ZSWby",
+          "name": "Piece of Mind (2015 Remaster)",
+          "releaseYear": "1983"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048512277d1a849a63c7075ec38ff",
+        "durationMs": 297013,
+        "durationFormatted": "4:57",
+        "spotifyUrl": "https://open.spotify.com/track/48ShNhzz3tueJ5g55usma7",
+        "uri": "spotify:track:48ShNhzz3tueJ5g55usma7"
+      },
+      {
+        "id": "52IlMhHgYmiPqmqhubXaxn",
+        "name": "Quest for Fire - 2015 Remaster",
+        "trackNumber": 7,
+        "artists": [
+          {
+            "id": "6mdiAmATAx73kdxrNrnlao",
+            "name": "Iron Maiden"
+          }
+        ],
+        "artistNames": "Iron Maiden",
+        "album": {
+          "id": "7I9Wh2IgvI3Nnr8Z1ZSWby",
+          "name": "Piece of Mind (2015 Remaster)",
+          "releaseYear": "1983"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048512277d1a849a63c7075ec38ff",
+        "durationMs": 222653,
+        "durationFormatted": "3:42",
+        "spotifyUrl": "https://open.spotify.com/track/52IlMhHgYmiPqmqhubXaxn",
+        "uri": "spotify:track:52IlMhHgYmiPqmqhubXaxn"
+      },
+      {
+        "id": "6dDB7aKNqBpWEUFjSBvxmv",
+        "name": "Sun and Steel - 2015 Remaster",
+        "trackNumber": 8,
+        "artists": [
+          {
+            "id": "6mdiAmATAx73kdxrNrnlao",
+            "name": "Iron Maiden"
+          }
+        ],
+        "artistNames": "Iron Maiden",
+        "album": {
+          "id": "7I9Wh2IgvI3Nnr8Z1ZSWby",
+          "name": "Piece of Mind (2015 Remaster)",
+          "releaseYear": "1983"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048512277d1a849a63c7075ec38ff",
+        "durationMs": 207506,
+        "durationFormatted": "3:27",
+        "spotifyUrl": "https://open.spotify.com/track/6dDB7aKNqBpWEUFjSBvxmv",
+        "uri": "spotify:track:6dDB7aKNqBpWEUFjSBvxmv"
+      },
+      {
+        "id": "05QrRP2vcoad6HHRQ5AXjL",
+        "name": "To Tame a Land - 2015 Remaster",
+        "trackNumber": 9,
+        "artists": [
+          {
+            "id": "6mdiAmATAx73kdxrNrnlao",
+            "name": "Iron Maiden"
+          }
+        ],
+        "artistNames": "Iron Maiden",
+        "album": {
+          "id": "7I9Wh2IgvI3Nnr8Z1ZSWby",
+          "name": "Piece of Mind (2015 Remaster)",
+          "releaseYear": "1983"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048512277d1a849a63c7075ec38ff",
+        "durationMs": 448746,
+        "durationFormatted": "7:28",
+        "spotifyUrl": "https://open.spotify.com/track/05QrRP2vcoad6HHRQ5AXjL",
+        "uri": "spotify:track:05QrRP2vcoad6HHRQ5AXjL"
+      }
+    ],
+    "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
+    "spotifyUrl": "https://open.spotify.com/album/7I9Wh2IgvI3Nnr8Z1ZSWby",
+    "addedAt": "2021-03-18T15:00:24Z"
   },
   {
     "id": "7HgnHqmc7vwZD5SmX102ld",
