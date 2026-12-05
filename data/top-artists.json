@@ -172,21 +172,21 @@
   },
   {
     "rank": 20,
-    "id": "4inwzuD2iBZK8Ck3ft7Wlk",
-    "name": "Yavuz Çetin",
-    "genres": [],
-    "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb2583c2bb637aaecd94253eb7",
-    "followers": 0,
-    "spotifyUrl": "https://open.spotify.com/artist/4inwzuD2iBZK8Ck3ft7Wlk"
-  },
-  {
-    "rank": 21,
     "id": "7Iffw1nP3NjCWkRIx3Ily9",
     "name": "Bruce Dickinson",
     "genres": [],
     "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3c9a2707c712052cd56c4d31",
     "followers": 0,
     "spotifyUrl": "https://open.spotify.com/artist/7Iffw1nP3NjCWkRIx3Ily9"
+  },
+  {
+    "rank": 21,
+    "id": "4inwzuD2iBZK8Ck3ft7Wlk",
+    "name": "Yavuz Çetin",
+    "genres": [],
+    "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb2583c2bb637aaecd94253eb7",
+    "followers": 0,
+    "spotifyUrl": "https://open.spotify.com/artist/4inwzuD2iBZK8Ck3ft7Wlk"
   },
   {
     "rank": 22,
@@ -298,15 +298,6 @@
   },
   {
     "rank": 34,
-    "id": "2jbrqAuwSdvwcMTbtvncND",
-    "name": "MFÖ",
-    "genres": [],
-    "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb22160d23ce04035188bb3948",
-    "followers": 0,
-    "spotifyUrl": "https://open.spotify.com/artist/2jbrqAuwSdvwcMTbtvncND"
-  },
-  {
-    "rank": 35,
     "id": "5KORW1YGiERJqfuYjXMCyz",
     "name": "Mattafix",
     "genres": [],
@@ -315,7 +306,7 @@
     "spotifyUrl": "https://open.spotify.com/artist/5KORW1YGiERJqfuYjXMCyz"
   },
   {
-    "rank": 36,
+    "rank": 35,
     "id": "4M6Z1wubeKtwPqbjJygTOc",
     "name": "Shontelle",
     "genres": [],
@@ -324,13 +315,22 @@
     "spotifyUrl": "https://open.spotify.com/artist/4M6Z1wubeKtwPqbjJygTOc"
   },
   {
-    "rank": 37,
+    "rank": 36,
     "id": "5EHvXKnNz78jkAVgTQLQ5O",
     "name": "Dark Tranquillity",
     "genres": [],
     "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb473898d318f6958efb692c2f",
     "followers": 0,
     "spotifyUrl": "https://open.spotify.com/artist/5EHvXKnNz78jkAVgTQLQ5O"
+  },
+  {
+    "rank": 37,
+    "id": "2jbrqAuwSdvwcMTbtvncND",
+    "name": "MFÖ",
+    "genres": [],
+    "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb22160d23ce04035188bb3948",
+    "followers": 0,
+    "spotifyUrl": "https://open.spotify.com/artist/2jbrqAuwSdvwcMTbtvncND"
   },
   {
     "rank": 38,
