@@ -226,21 +226,21 @@
   },
   {
     "rank": 26,
-    "id": "0ou1EkRCAJcfRv2P1qKVPo",
-    "name": "Flört",
-    "genres": [],
-    "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebc673f392f7f1de80088217ca",
-    "followers": 0,
-    "spotifyUrl": "https://open.spotify.com/artist/0ou1EkRCAJcfRv2P1qKVPo"
-  },
-  {
-    "rank": 27,
     "id": "0ylYRIvKTpv9uvTfKbYjM0",
     "name": "Mehmet Erdem",
     "genres": [],
     "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebec7d2c6098bd5602395c0eb1",
     "followers": 0,
     "spotifyUrl": "https://open.spotify.com/artist/0ylYRIvKTpv9uvTfKbYjM0"
+  },
+  {
+    "rank": 27,
+    "id": "0ou1EkRCAJcfRv2P1qKVPo",
+    "name": "Flört",
+    "genres": [],
+    "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebc673f392f7f1de80088217ca",
+    "followers": 0,
+    "spotifyUrl": "https://open.spotify.com/artist/0ou1EkRCAJcfRv2P1qKVPo"
   },
   {
     "rank": 28,
