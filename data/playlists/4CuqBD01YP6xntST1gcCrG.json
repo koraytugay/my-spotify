@@ -8,11 +8,11 @@
   "images": [
     {
       "height": null,
-      "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84bcdf88d9a5c29673c853cb2b",
+      "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84bcdf88d9a5c29673c853cb2b",
       "width": null
     }
   ],
-  "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84bcdf88d9a5c29673c853cb2b",
+  "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84bcdf88d9a5c29673c853cb2b",
   "owner": "Acconcia",
   "spotifyUrl": "https://open.spotify.com/playlist/4CuqBD01YP6xntST1gcCrG",
   "uri": "spotify:playlist:4CuqBD01YP6xntST1gcCrG",
@@ -22,252 +22,304 @@
       "name": "Brigas Nunca Mais",
       "artists": [
         {
+          "id": "7EFkAxz0BUzUJ7ZmAdBmSN",
           "name": "Paula Morelenbaum"
         }
       ],
       "artistNames": "Paula Morelenbaum",
       "album": {
-        "name": "Putumayo Brazilian lounge",
-        "releaseYear": ""
+        "id": "4qdWpV588NXtYQnU9uSDCF",
+        "name": "Berimbaum",
+        "releaseDate": "2004-01-01",
+        "releaseYear": "2004"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cbcdf88d9a5c29673c853cb2b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cbcdf88d9a5c29673c853cb2b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273b4c1d3a9d9a9f1421dcf71c6",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851b4c1d3a9d9a9f1421dcf71c6",
       "durationMs": 204026,
       "durationFormatted": "3:24",
-      "previewUrl": "https://p.scdn.co/mp3-preview/36ab02ac76347ab99180747677a7b836c1a90a4d",
       "spotifyUrl": "https://open.spotify.com/track/1wL2dk42Cxu4zCJs4SvFsZ",
-      "uri": "spotify:track:1wL2dk42Cxu4zCJs4SvFsZ"
+      "uri": "spotify:track:1wL2dk42Cxu4zCJs4SvFsZ",
+      "addedAt": "2025-09-07T04:58:56Z",
+      "addedDate": "2025-09-07"
     },
     {
       "id": "5hO3HgwIygwqjkGsw6wdP3",
       "name": "Meu Esquema",
       "artists": [
         {
+          "id": "7dLXGClVfy10Ug57dZE0iC",
           "name": "Mundo Livre S/A"
         }
       ],
       "artistNames": "Mundo Livre S/A",
       "album": {
-        "name": "Putumayo Brazilian lounge",
-        "releaseYear": ""
+        "id": "0h4xTADMMdMSOQraeakiEC",
+        "name": "Por Pouco (Bit Box)",
+        "releaseDate": "2000",
+        "releaseYear": "2000"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cbcdf88d9a5c29673c853cb2b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cbcdf88d9a5c29673c853cb2b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27392c09cb98d6c6bc8b054d76b",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485192c09cb98d6c6bc8b054d76b",
       "durationMs": 259480,
       "durationFormatted": "4:19",
-      "previewUrl": "https://p.scdn.co/mp3-preview/095dc809b2f0273b9e55cb2ce5f6dd74c41d8cd4",
       "spotifyUrl": "https://open.spotify.com/track/5hO3HgwIygwqjkGsw6wdP3",
-      "uri": "spotify:track:5hO3HgwIygwqjkGsw6wdP3"
+      "uri": "spotify:track:5hO3HgwIygwqjkGsw6wdP3",
+      "addedAt": "2025-09-07T04:59:18Z",
+      "addedDate": "2025-09-07"
     },
     {
       "id": "0w7F4Q5zDFGGScrrGPYQzq",
       "name": "Ha dias",
       "artists": [
         {
+          "id": "7u3L4UZO9IXBElwdUyvAxl",
           "name": "Luca Mundaca"
         }
       ],
       "artistNames": "Luca Mundaca",
       "album": {
-        "name": "Putumayo Brazilian lounge",
-        "releaseYear": ""
+        "id": "4mQSSzdJ4EdKxRNx5wF9nB",
+        "name": "day by day",
+        "releaseDate": "2005-01-01",
+        "releaseYear": "2005"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cbcdf88d9a5c29673c853cb2b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cbcdf88d9a5c29673c853cb2b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27374913bb2832081bed5fcb00c",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485174913bb2832081bed5fcb00c",
       "durationMs": 231413,
       "durationFormatted": "3:51",
-      "previewUrl": "https://p.scdn.co/mp3-preview/af2862f7310a8b023b64410f7df0271b1491914a",
       "spotifyUrl": "https://open.spotify.com/track/0w7F4Q5zDFGGScrrGPYQzq",
-      "uri": "spotify:track:0w7F4Q5zDFGGScrrGPYQzq"
+      "uri": "spotify:track:0w7F4Q5zDFGGScrrGPYQzq",
+      "addedAt": "2025-09-07T04:59:31Z",
+      "addedDate": "2025-09-07"
     },
     {
       "id": "1Bh6mkWq3CWDIGdhRfIcXt",
       "name": "Previsåo",
       "artists": [
         {
+          "id": "2nB77EV6Al8aHXfxa6YfrW",
           "name": "Bossacucanova"
         }
       ],
       "artistNames": "Bossacucanova",
       "album": {
-        "name": "Putumayo Brazilian lounge",
-        "releaseYear": ""
+        "id": "6FumscZWVblaQqMy3gAQvk",
+        "name": "Uma Batida Diferente",
+        "releaseDate": "2004",
+        "releaseYear": "2004"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cbcdf88d9a5c29673c853cb2b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cbcdf88d9a5c29673c853cb2b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27347943b0764f2da026e4ca58e",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485147943b0764f2da026e4ca58e",
       "durationMs": 183133,
       "durationFormatted": "3:03",
-      "previewUrl": "https://p.scdn.co/mp3-preview/f1520c17047ca8c34cb21ab2347d1ce145f20767",
       "spotifyUrl": "https://open.spotify.com/track/1Bh6mkWq3CWDIGdhRfIcXt",
-      "uri": "spotify:track:1Bh6mkWq3CWDIGdhRfIcXt"
+      "uri": "spotify:track:1Bh6mkWq3CWDIGdhRfIcXt",
+      "addedAt": "2025-09-07T04:59:49Z",
+      "addedDate": "2025-09-07"
     },
     {
       "id": "0vaI1KPCp8ryF7CSk0KVfU",
       "name": "Água de Coco",
       "artists": [
         {
+          "id": "5I0EPnV9gwrZYTbScjnaOk",
           "name": "Marcos Valle"
         }
       ],
       "artistNames": "Marcos Valle",
       "album": {
-        "name": "Putumayo Brazilian lounge",
-        "releaseYear": ""
+        "id": "33N4eeViYDrRkJfCJyPv2a",
+        "name": "Contrasts",
+        "releaseDate": "2004-10-01",
+        "releaseYear": "2004"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cbcdf88d9a5c29673c853cb2b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cbcdf88d9a5c29673c853cb2b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273cd7434f6495dd2193fb261d2",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851cd7434f6495dd2193fb261d2",
       "durationMs": 287560,
       "durationFormatted": "4:47",
-      "previewUrl": "https://p.scdn.co/mp3-preview/f45b18965b047a4bb62036f87d14bdd397e275ae",
       "spotifyUrl": "https://open.spotify.com/track/0vaI1KPCp8ryF7CSk0KVfU",
-      "uri": "spotify:track:0vaI1KPCp8ryF7CSk0KVfU"
+      "uri": "spotify:track:0vaI1KPCp8ryF7CSk0KVfU",
+      "addedAt": "2025-09-07T05:00:07Z",
+      "addedDate": "2025-09-07"
     },
     {
       "id": "4Lx7fiZRVb7j4U1xFZ9fyo",
       "name": "Mariana",
       "artists": [
         {
+          "id": "5wd2VuNxYv2rZ3z6qY0Wvx",
           "name": "Bïa"
         }
       ],
       "artistNames": "Bïa",
       "album": {
-        "name": "Putumayo Brazilian lounge",
-        "releaseYear": ""
+        "id": "4mkVMOBhbpg9GTbUbstczg",
+        "name": "Carmin",
+        "releaseDate": "2003",
+        "releaseYear": "2003"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cbcdf88d9a5c29673c853cb2b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cbcdf88d9a5c29673c853cb2b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2737dacf9690ed4c6ef2ae50226",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048517dacf9690ed4c6ef2ae50226",
       "durationMs": 192240,
       "durationFormatted": "3:12",
-      "previewUrl": "https://p.scdn.co/mp3-preview/ec064d57d1c2c5ab0f9b0830a0c296150a23f318",
       "spotifyUrl": "https://open.spotify.com/track/4Lx7fiZRVb7j4U1xFZ9fyo",
-      "uri": "spotify:track:4Lx7fiZRVb7j4U1xFZ9fyo"
+      "uri": "spotify:track:4Lx7fiZRVb7j4U1xFZ9fyo",
+      "addedAt": "2025-09-07T05:00:17Z",
+      "addedDate": "2025-09-07"
     },
     {
       "id": "3HXjqdaRm8R1p3E7Lzqwfc",
       "name": "Parece Mentira",
       "artists": [
         {
+          "id": "4WmvFchREyHZdwvDlffQaU",
           "name": "Katia B"
         }
       ],
       "artistNames": "Katia B",
       "album": {
-        "name": "Putumayo Brazilian lounge",
-        "releaseYear": ""
+        "id": "2VEHckpMCC0cLeqYg9hKor",
+        "name": "Só Deixo Meu Coração na Mão de Quem Pode",
+        "releaseDate": "2003-05-03",
+        "releaseYear": "2003"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cbcdf88d9a5c29673c853cb2b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cbcdf88d9a5c29673c853cb2b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27376ad0a66465da92f46589a37",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485176ad0a66465da92f46589a37",
       "durationMs": 217266,
       "durationFormatted": "3:37",
-      "previewUrl": "https://p.scdn.co/mp3-preview/329436058ec7449af76a01ea068dc29aa888c723",
       "spotifyUrl": "https://open.spotify.com/track/3HXjqdaRm8R1p3E7Lzqwfc",
-      "uri": "spotify:track:3HXjqdaRm8R1p3E7Lzqwfc"
+      "uri": "spotify:track:3HXjqdaRm8R1p3E7Lzqwfc",
+      "addedAt": "2025-09-07T05:00:34Z",
+      "addedDate": "2025-09-07"
     },
     {
       "id": "69h9YorEIvIuYGnfSOESyu",
       "name": "E Depois",
       "artists": [
         {
-          "name": "BiD, Seu Jorge"
+          "id": "1kDJFTg4KHIPymr1A6Vylm",
+          "name": "BiD"
+        },
+        {
+          "id": "0i1s9WcIu0PrUvHzALgofo",
+          "name": "Seu Jorge"
         }
       ],
-      "artistNames": "BiD, Seu Jorge",
+      "artistNames": "BiD, Seu Jorge",
       "album": {
-        "name": "Putumayo Brazilian lounge",
-        "releaseYear": ""
+        "id": "6VXrWuih63rlLPkWHI0Lqa",
+        "name": "Bambas & Biritas, Vol. 1",
+        "releaseDate": "2006-02-01",
+        "releaseYear": "2006"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cbcdf88d9a5c29673c853cb2b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cbcdf88d9a5c29673c853cb2b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273e9cd6441f5c6665cbb9706b7",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851e9cd6441f5c6665cbb9706b7",
       "durationMs": 227226,
       "durationFormatted": "3:47",
-      "previewUrl": "https://p.scdn.co/mp3-preview/a9a782d7ab1b1ecdc2d70e4e1f0fa3d4a3d564cc",
       "spotifyUrl": "https://open.spotify.com/track/69h9YorEIvIuYGnfSOESyu",
-      "uri": "spotify:track:69h9YorEIvIuYGnfSOESyu"
+      "uri": "spotify:track:69h9YorEIvIuYGnfSOESyu",
+      "addedAt": "2025-09-07T05:00:53Z",
+      "addedDate": "2025-09-07"
     },
     {
       "id": "0imblKkKW4hUe7MYBZfZSo",
       "name": "August Day Song - King Britt Remix",
       "artists": [
         {
+          "id": "6gk4ierjjSVPoZep27VfZz",
           "name": "Bebel Gilberto"
         }
       ],
       "artistNames": "Bebel Gilberto",
       "album": {
-        "name": "Putumayo Brazilian lounge",
-        "releaseYear": ""
+        "id": "3IO4hHxYDKgLXLtKIESHKP",
+        "name": "Tanto Tempo Remixes",
+        "releaseDate": "1997-10-14",
+        "releaseYear": "1997"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cbcdf88d9a5c29673c853cb2b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cbcdf88d9a5c29673c853cb2b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27347f03032c37c1f96b6d120f6",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485147f03032c37c1f96b6d120f6",
       "durationMs": 247333,
       "durationFormatted": "4:07",
-      "previewUrl": "https://p.scdn.co/mp3-preview/43a4d4f96045ab905bd9a64206cec9611f0d52ad",
       "spotifyUrl": "https://open.spotify.com/track/0imblKkKW4hUe7MYBZfZSo",
-      "uri": "spotify:track:0imblKkKW4hUe7MYBZfZSo"
+      "uri": "spotify:track:0imblKkKW4hUe7MYBZfZSo",
+      "addedAt": "2025-09-07T05:01:08Z",
+      "addedDate": "2025-09-07"
     },
     {
       "id": "2zgV9YuRRo656FnUJhqC5E",
       "name": "Como Vou Fazer? (lounge remix)",
       "artists": [
         {
+          "id": "4hMOQynzY1sbuC4pZsnekM",
           "name": "Dois Irmãos"
         }
       ],
       "artistNames": "Dois Irmãos",
       "album": {
-        "name": "Putumayo Brazilian lounge",
-        "releaseYear": ""
+        "id": "6FFN21NY5umhNsFHady552",
+        "name": "Como Vou Fazer? (Lounge Remix)",
+        "releaseDate": "2006-07-23",
+        "releaseYear": "2006"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cbcdf88d9a5c29673c853cb2b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cbcdf88d9a5c29673c853cb2b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273f5ef68e633533a4fe0753809",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851f5ef68e633533a4fe0753809",
       "durationMs": 282466,
       "durationFormatted": "4:42",
-      "previewUrl": "https://p.scdn.co/mp3-preview/a48e8a8401bdf8967bef54781b42564fc1adbcbe",
       "spotifyUrl": "https://open.spotify.com/track/2zgV9YuRRo656FnUJhqC5E",
-      "uri": "spotify:track:2zgV9YuRRo656FnUJhqC5E"
+      "uri": "spotify:track:2zgV9YuRRo656FnUJhqC5E",
+      "addedAt": "2025-09-07T05:02:22Z",
+      "addedDate": "2025-09-07"
     },
     {
       "id": "7xCGHKDyDM8OAauVHJ3Kcg",
       "name": "Os Grilos",
       "artists": [
         {
+          "id": "4H5EtQdvxwz7wEGNlguKAg",
           "name": "Marcela Mangabeira"
         }
       ],
       "artistNames": "Marcela Mangabeira",
       "album": {
-        "name": "Putumayo Brazilian lounge",
-        "releaseYear": ""
+        "id": "0cMz0P7Hjg8MqTNJLHWdva",
+        "name": "Simples",
+        "releaseDate": "2019-02-01",
+        "releaseYear": "2019"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cbcdf88d9a5c29673c853cb2b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cbcdf88d9a5c29673c853cb2b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273dd6208c7a7956da244938f6c",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851dd6208c7a7956da244938f6c",
       "durationMs": 186280,
       "durationFormatted": "3:06",
-      "previewUrl": "https://p.scdn.co/mp3-preview/2bfe25044048929c81d293dbb81646110b4a585e",
       "spotifyUrl": "https://open.spotify.com/track/7xCGHKDyDM8OAauVHJ3Kcg",
-      "uri": "spotify:track:7xCGHKDyDM8OAauVHJ3Kcg"
+      "uri": "spotify:track:7xCGHKDyDM8OAauVHJ3Kcg",
+      "addedAt": "2025-09-07T05:02:59Z",
+      "addedDate": "2025-09-07"
     },
     {
       "id": "2nY6cvDJABISu2ehxyWW5m",
       "name": "Saudade Fez um Samba",
       "artists": [
         {
+          "id": "45wsCa9x7UonGOrEDkooHM",
           "name": "Marissa"
         }
       ],
       "artistNames": "Marissa",
       "album": {
-        "name": "Putumayo Brazilian lounge",
-        "releaseYear": ""
+        "id": "1oLD4ezwJ83rGJ0k3vaQsD",
+        "name": "Eu Sambo Mesmo!",
+        "releaseDate": "2005-06-14",
+        "releaseYear": "2005"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cbcdf88d9a5c29673c853cb2b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cbcdf88d9a5c29673c853cb2b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27347cc907204fc5044f427adc2",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485147cc907204fc5044f427adc2",
       "durationMs": 173853,
       "durationFormatted": "2:53",
-      "previewUrl": "https://p.scdn.co/mp3-preview/5f28daa164ba0d22b847ad79a190d5e39d9e4f69",
       "spotifyUrl": "https://open.spotify.com/track/2nY6cvDJABISu2ehxyWW5m",
-      "uri": "spotify:track:2nY6cvDJABISu2ehxyWW5m"
+      "uri": "spotify:track:2nY6cvDJABISu2ehxyWW5m",
+      "addedAt": "2025-09-07T05:03:06Z",
+      "addedDate": "2025-09-07"
     }
   ]
 }

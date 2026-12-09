@@ -32,420 +32,500 @@
       "name": "Far from Heaven",
       "artists": [
         {
+          "id": "2aaLAng2L2aWD2FClzwiep",
           "name": "Dream Theater"
         }
       ],
       "artistNames": "Dream Theater",
       "album": {
-        "name": "Dream Theater Ballads",
-        "releaseYear": ""
+        "id": "6nTSYgih82tTwdWvmbtPHW",
+        "name": "A Dramatic Turn of Events",
+        "releaseDate": "2011-08-25",
+        "releaseYear": "2011"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273321b6ec2add70c1063e231d8",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851321b6ec2add70c1063e231d8",
       "durationMs": 236093,
       "durationFormatted": "3:56",
-      "previewUrl": "https://p.scdn.co/mp3-preview/a90d7ec4391d56648e3743993ba2b06c5d520233",
       "spotifyUrl": "https://open.spotify.com/track/1CLRbfi8OTKOF7895kT4qu",
-      "uri": "spotify:track:1CLRbfi8OTKOF7895kT4qu"
+      "uri": "spotify:track:1CLRbfi8OTKOF7895kT4qu",
+      "addedAt": "2011-12-02T18:49:54Z",
+      "addedDate": "2011-12-02"
     },
     {
       "id": "0hl8ee70gsV10DLVGPF1RC",
       "name": "Beneath the Surface",
       "artists": [
         {
+          "id": "2aaLAng2L2aWD2FClzwiep",
           "name": "Dream Theater"
         }
       ],
       "artistNames": "Dream Theater",
       "album": {
-        "name": "Dream Theater Ballads",
-        "releaseYear": ""
+        "id": "6nTSYgih82tTwdWvmbtPHW",
+        "name": "A Dramatic Turn of Events",
+        "releaseDate": "2011-08-25",
+        "releaseYear": "2011"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273321b6ec2add70c1063e231d8",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851321b6ec2add70c1063e231d8",
       "durationMs": 326426,
       "durationFormatted": "5:26",
-      "previewUrl": "https://p.scdn.co/mp3-preview/573d0a4f5e43a36689fe21f9d448dddc7b02c6c3",
       "spotifyUrl": "https://open.spotify.com/track/0hl8ee70gsV10DLVGPF1RC",
-      "uri": "spotify:track:0hl8ee70gsV10DLVGPF1RC"
+      "uri": "spotify:track:0hl8ee70gsV10DLVGPF1RC",
+      "addedAt": "2011-12-02T18:49:54Z",
+      "addedDate": "2011-12-02"
     },
     {
       "id": "4lhhIUf7IYoQ7Lj8mQ8uq4",
       "name": "Repentance",
       "artists": [
         {
+          "id": "2aaLAng2L2aWD2FClzwiep",
           "name": "Dream Theater"
         }
       ],
       "artistNames": "Dream Theater",
       "album": {
-        "name": "Dream Theater Ballads",
-        "releaseYear": ""
+        "id": "5ORyMl3oua4PPIWXZVN8kz",
+        "name": "Systematic Chaos",
+        "releaseDate": "2007-06-05",
+        "releaseYear": "2007"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730b397870badd21af7104b0f1",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510b397870badd21af7104b0f1",
       "durationMs": 643426,
       "durationFormatted": "10:43",
-      "previewUrl": "https://p.scdn.co/mp3-preview/c2a1d0de0b62aaa2106eca9a661d2cb824d3bdbc",
       "spotifyUrl": "https://open.spotify.com/track/4lhhIUf7IYoQ7Lj8mQ8uq4",
-      "uri": "spotify:track:4lhhIUf7IYoQ7Lj8mQ8uq4"
+      "uri": "spotify:track:4lhhIUf7IYoQ7Lj8mQ8uq4",
+      "addedAt": "2011-12-02T18:49:54Z",
+      "addedDate": "2011-12-02"
     },
     {
       "id": "6CyVqwjJ5WuIRKHpqvF4Wr",
       "name": "Prophets of War",
       "artists": [
         {
+          "id": "2aaLAng2L2aWD2FClzwiep",
           "name": "Dream Theater"
         }
       ],
       "artistNames": "Dream Theater",
       "album": {
-        "name": "Dream Theater Ballads",
-        "releaseYear": ""
+        "id": "5ORyMl3oua4PPIWXZVN8kz",
+        "name": "Systematic Chaos",
+        "releaseDate": "2007-06-05",
+        "releaseYear": "2007"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730b397870badd21af7104b0f1",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510b397870badd21af7104b0f1",
       "durationMs": 360706,
       "durationFormatted": "6:00",
-      "previewUrl": "https://p.scdn.co/mp3-preview/d7405dbb93dae6043d507f293d4e1b06b4cc2ac4",
       "spotifyUrl": "https://open.spotify.com/track/6CyVqwjJ5WuIRKHpqvF4Wr",
-      "uri": "spotify:track:6CyVqwjJ5WuIRKHpqvF4Wr"
+      "uri": "spotify:track:6CyVqwjJ5WuIRKHpqvF4Wr",
+      "addedAt": "2011-12-02T18:49:54Z",
+      "addedDate": "2011-12-02"
     },
     {
       "id": "35g2NgdfhlAYE2IeEgY82a",
       "name": "The Answer Lies Within",
       "artists": [
         {
+          "id": "2aaLAng2L2aWD2FClzwiep",
           "name": "Dream Theater"
         }
       ],
       "artistNames": "Dream Theater",
       "album": {
-        "name": "Dream Theater Ballads",
-        "releaseYear": ""
+        "id": "4v6kYkn7mYjlWS9vONmmCP",
+        "name": "Octavarium",
+        "releaseDate": "2005-06-06",
+        "releaseYear": "2005"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273f58c468c711f44450a87cb42",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851f58c468c711f44450a87cb42",
       "durationMs": 333093,
       "durationFormatted": "5:33",
-      "previewUrl": "https://p.scdn.co/mp3-preview/7ae40b1d837d78651f49cdee5c27d0c0882ccb6c",
       "spotifyUrl": "https://open.spotify.com/track/35g2NgdfhlAYE2IeEgY82a",
-      "uri": "spotify:track:35g2NgdfhlAYE2IeEgY82a"
+      "uri": "spotify:track:35g2NgdfhlAYE2IeEgY82a",
+      "addedAt": "2011-12-02T18:49:54Z",
+      "addedDate": "2011-12-02"
     },
     {
       "id": "0jr4vNJF3wDt0CNNmuq7Zt",
       "name": "Scene Three: I. Through My Words",
       "artists": [
         {
+          "id": "2aaLAng2L2aWD2FClzwiep",
           "name": "Dream Theater"
         }
       ],
       "artistNames": "Dream Theater",
       "album": {
-        "name": "Dream Theater Ballads",
-        "releaseYear": ""
+        "id": "1QZi8laY96nhaeGSklvN4D",
+        "name": "Metropolis, Pt. 2: Scenes from a Memory",
+        "releaseDate": "1999-01-01",
+        "releaseYear": "1999"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c049e60f5b91aa0bb12ad192",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c049e60f5b91aa0bb12ad192",
       "durationMs": 62173,
       "durationFormatted": "1:02",
-      "previewUrl": "https://p.scdn.co/mp3-preview/8cff85af853b83000dc07a585016d828505116b5",
       "spotifyUrl": "https://open.spotify.com/track/0jr4vNJF3wDt0CNNmuq7Zt",
-      "uri": "spotify:track:0jr4vNJF3wDt0CNNmuq7Zt"
+      "uri": "spotify:track:0jr4vNJF3wDt0CNNmuq7Zt",
+      "addedAt": "2011-12-02T18:49:54Z",
+      "addedDate": "2011-12-02"
     },
     {
       "id": "19CegINw7X0pqHaY7YOaz8",
       "name": "Scene Five: Through Her Eyes",
       "artists": [
         {
+          "id": "2aaLAng2L2aWD2FClzwiep",
           "name": "Dream Theater"
         }
       ],
       "artistNames": "Dream Theater",
       "album": {
-        "name": "Dream Theater Ballads",
-        "releaseYear": ""
+        "id": "1QZi8laY96nhaeGSklvN4D",
+        "name": "Metropolis, Pt. 2: Scenes from a Memory",
+        "releaseDate": "1999-01-01",
+        "releaseYear": "1999"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c049e60f5b91aa0bb12ad192",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c049e60f5b91aa0bb12ad192",
       "durationMs": 329266,
       "durationFormatted": "5:29",
-      "previewUrl": "https://p.scdn.co/mp3-preview/c2f86c600872c72fdb287a7b512f041d2e2e5378",
       "spotifyUrl": "https://open.spotify.com/track/19CegINw7X0pqHaY7YOaz8",
-      "uri": "spotify:track:19CegINw7X0pqHaY7YOaz8"
+      "uri": "spotify:track:19CegINw7X0pqHaY7YOaz8",
+      "addedAt": "2011-12-02T18:49:54Z",
+      "addedDate": "2011-12-02"
     },
     {
       "id": "7lr5pyqusxUQgkJYk5rPX1",
       "name": "Scene Seven: II. One Last Time",
       "artists": [
         {
+          "id": "2aaLAng2L2aWD2FClzwiep",
           "name": "Dream Theater"
         }
       ],
       "artistNames": "Dream Theater",
       "album": {
-        "name": "Dream Theater Ballads",
-        "releaseYear": ""
+        "id": "1QZi8laY96nhaeGSklvN4D",
+        "name": "Metropolis, Pt. 2: Scenes from a Memory",
+        "releaseDate": "1999-01-01",
+        "releaseYear": "1999"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c049e60f5b91aa0bb12ad192",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c049e60f5b91aa0bb12ad192",
       "durationMs": 226733,
       "durationFormatted": "3:46",
-      "previewUrl": "https://p.scdn.co/mp3-preview/70768cce945493fc89f59683209d524d1c953356",
       "spotifyUrl": "https://open.spotify.com/track/7lr5pyqusxUQgkJYk5rPX1",
-      "uri": "spotify:track:7lr5pyqusxUQgkJYk5rPX1"
+      "uri": "spotify:track:7lr5pyqusxUQgkJYk5rPX1",
+      "addedAt": "2011-12-02T18:49:54Z",
+      "addedDate": "2011-12-02"
     },
     {
       "id": "7ycz6sgZWp4wvF53BZVTjE",
       "name": "Scene Eight: The Spirit Carries On",
       "artists": [
         {
+          "id": "2aaLAng2L2aWD2FClzwiep",
           "name": "Dream Theater"
         }
       ],
       "artistNames": "Dream Theater",
       "album": {
-        "name": "Dream Theater Ballads",
-        "releaseYear": ""
+        "id": "1QZi8laY96nhaeGSklvN4D",
+        "name": "Metropolis, Pt. 2: Scenes from a Memory",
+        "releaseDate": "1999-01-01",
+        "releaseYear": "1999"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c049e60f5b91aa0bb12ad192",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c049e60f5b91aa0bb12ad192",
       "durationMs": 398266,
       "durationFormatted": "6:38",
-      "previewUrl": "https://p.scdn.co/mp3-preview/0b92e205438c86631e00dea8cb1468894e2e66b0",
       "spotifyUrl": "https://open.spotify.com/track/7ycz6sgZWp4wvF53BZVTjE",
-      "uri": "spotify:track:7ycz6sgZWp4wvF53BZVTjE"
+      "uri": "spotify:track:7ycz6sgZWp4wvF53BZVTjE",
+      "addedAt": "2011-12-02T18:49:54Z",
+      "addedDate": "2011-12-02"
     },
     {
       "id": "3inuafyrtfbh2g30IFRdip",
       "name": "Wither",
       "artists": [
         {
+          "id": "2aaLAng2L2aWD2FClzwiep",
           "name": "Dream Theater"
         }
       ],
       "artistNames": "Dream Theater",
       "album": {
-        "name": "Dream Theater Ballads",
-        "releaseYear": ""
+        "id": "7khFXQNBzcfSfgGjPKerdE",
+        "name": "Black Clouds & Silver Linings",
+        "releaseDate": "2009-06-19",
+        "releaseYear": "2009"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273af01f93992baab6b7350c977",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851af01f93992baab6b7350c977",
       "durationMs": 325960,
       "durationFormatted": "5:25",
-      "previewUrl": "https://p.scdn.co/mp3-preview/ef1bc89d21d011569d61820fc38f6b51ac975bae",
       "spotifyUrl": "https://open.spotify.com/track/3inuafyrtfbh2g30IFRdip",
-      "uri": "spotify:track:3inuafyrtfbh2g30IFRdip"
+      "uri": "spotify:track:3inuafyrtfbh2g30IFRdip",
+      "addedAt": "2011-12-02T18:50:34Z",
+      "addedDate": "2011-12-02"
     },
     {
       "id": "1s8YWgAwKQVzgkptAAlBkt",
       "name": "These Walls",
       "artists": [
         {
+          "id": "2aaLAng2L2aWD2FClzwiep",
           "name": "Dream Theater"
         }
       ],
       "artistNames": "Dream Theater",
       "album": {
-        "name": "Dream Theater Ballads",
-        "releaseYear": ""
+        "id": "4v6kYkn7mYjlWS9vONmmCP",
+        "name": "Octavarium",
+        "releaseDate": "2005-06-06",
+        "releaseYear": "2005"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273f58c468c711f44450a87cb42",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851f58c468c711f44450a87cb42",
       "durationMs": 456040,
       "durationFormatted": "7:36",
-      "previewUrl": "https://p.scdn.co/mp3-preview/142bec8e37fc9fd12f9a55941337c5eb985125a6",
       "spotifyUrl": "https://open.spotify.com/track/1s8YWgAwKQVzgkptAAlBkt",
-      "uri": "spotify:track:1s8YWgAwKQVzgkptAAlBkt"
+      "uri": "spotify:track:1s8YWgAwKQVzgkptAAlBkt",
+      "addedAt": "2011-12-02T18:51:14Z",
+      "addedDate": "2011-12-02"
     },
     {
       "id": "3aO8SF6z2kdg8Mraz9rJHI",
       "name": "I Walk Beside You",
       "artists": [
         {
+          "id": "2aaLAng2L2aWD2FClzwiep",
           "name": "Dream Theater"
         }
       ],
       "artistNames": "Dream Theater",
       "album": {
-        "name": "Dream Theater Ballads",
-        "releaseYear": ""
+        "id": "4v6kYkn7mYjlWS9vONmmCP",
+        "name": "Octavarium",
+        "releaseDate": "2005-06-06",
+        "releaseYear": "2005"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273f58c468c711f44450a87cb42",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851f58c468c711f44450a87cb42",
       "durationMs": 269333,
       "durationFormatted": "4:29",
-      "previewUrl": "https://p.scdn.co/mp3-preview/fc742727df39355f7cd9d4876f22e5fb6561e767",
       "spotifyUrl": "https://open.spotify.com/track/3aO8SF6z2kdg8Mraz9rJHI",
-      "uri": "spotify:track:3aO8SF6z2kdg8Mraz9rJHI"
+      "uri": "spotify:track:3aO8SF6z2kdg8Mraz9rJHI",
+      "addedAt": "2011-12-02T18:51:14Z",
+      "addedDate": "2011-12-02"
     },
     {
       "id": "5PtA2XXIrUWLZ3ZELnTOUi",
       "name": "Space-Dye Vest",
       "artists": [
         {
+          "id": "2aaLAng2L2aWD2FClzwiep",
           "name": "Dream Theater"
         }
       ],
       "artistNames": "Dream Theater",
       "album": {
-        "name": "Dream Theater Ballads",
-        "releaseYear": ""
+        "id": "4jP59Kwqvy3n09eUe1Cge7",
+        "name": "Awake",
+        "releaseDate": "1994-10-03",
+        "releaseYear": "1994"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27373ffeb140dc8c7d2497d83ef",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485173ffeb140dc8c7d2497d83ef",
       "durationMs": 449106,
       "durationFormatted": "7:29",
-      "previewUrl": "https://p.scdn.co/mp3-preview/93eec11130d18628977d5e4d2210e8be1b1c5241",
       "spotifyUrl": "https://open.spotify.com/track/5PtA2XXIrUWLZ3ZELnTOUi",
-      "uri": "spotify:track:5PtA2XXIrUWLZ3ZELnTOUi"
+      "uri": "spotify:track:5PtA2XXIrUWLZ3ZELnTOUi",
+      "addedAt": "2011-12-02T18:51:14Z",
+      "addedDate": "2011-12-02"
     },
     {
       "id": "4jYEyc4XjI0nrY1bCLf8BO",
       "name": "The Ministry of Lost Souls",
       "artists": [
         {
+          "id": "2aaLAng2L2aWD2FClzwiep",
           "name": "Dream Theater"
         }
       ],
       "artistNames": "Dream Theater",
       "album": {
-        "name": "Dream Theater Ballads",
-        "releaseYear": ""
+        "id": "5ORyMl3oua4PPIWXZVN8kz",
+        "name": "Systematic Chaos",
+        "releaseDate": "2007-06-05",
+        "releaseYear": "2007"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730b397870badd21af7104b0f1",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510b397870badd21af7104b0f1",
       "durationMs": 897066,
       "durationFormatted": "14:57",
-      "previewUrl": "https://p.scdn.co/mp3-preview/72f7289709fbf5d205586c22c0801e5046ce7b60",
       "spotifyUrl": "https://open.spotify.com/track/4jYEyc4XjI0nrY1bCLf8BO",
-      "uri": "spotify:track:4jYEyc4XjI0nrY1bCLf8BO"
+      "uri": "spotify:track:4jYEyc4XjI0nrY1bCLf8BO",
+      "addedAt": "2011-12-02T18:51:22Z",
+      "addedDate": "2011-12-02"
     },
     {
       "id": "69lnwrongzgfM1PLuzWHAu",
       "name": "Wither - Piano Version",
       "artists": [
         {
+          "id": "2aaLAng2L2aWD2FClzwiep",
           "name": "Dream Theater"
         }
       ],
       "artistNames": "Dream Theater",
       "album": {
-        "name": "Dream Theater Ballads",
-        "releaseYear": ""
+        "id": "1ggaug1UoYuNhprBTISiU3",
+        "name": "Wither",
+        "releaseDate": "2009-09-14",
+        "releaseYear": "2009"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2735ff84993443809581c0556fd",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048515ff84993443809581c0556fd",
       "durationMs": 308733,
       "durationFormatted": "5:08",
-      "previewUrl": "https://p.scdn.co/mp3-preview/3a5ecbef009274e7a91d6d159b48867039ed29f9",
       "spotifyUrl": "https://open.spotify.com/track/69lnwrongzgfM1PLuzWHAu",
-      "uri": "spotify:track:69lnwrongzgfM1PLuzWHAu"
+      "uri": "spotify:track:69lnwrongzgfM1PLuzWHAu",
+      "addedAt": "2011-12-14T20:37:17Z",
+      "addedDate": "2011-12-14"
     },
     {
       "id": "0PqPOnfpXphJljMgIzG4QO",
       "name": "Wither - John Petrucci Vocal Demo",
       "artists": [
         {
+          "id": "2aaLAng2L2aWD2FClzwiep",
           "name": "Dream Theater"
         }
       ],
       "artistNames": "Dream Theater",
       "album": {
-        "name": "Dream Theater Ballads",
-        "releaseYear": ""
+        "id": "1ggaug1UoYuNhprBTISiU3",
+        "name": "Wither",
+        "releaseDate": "2009-09-14",
+        "releaseYear": "2009"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2735ff84993443809581c0556fd",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048515ff84993443809581c0556fd",
       "durationMs": 326186,
       "durationFormatted": "5:26",
-      "previewUrl": "https://p.scdn.co/mp3-preview/688e699f290a1fce341d72a4a8ee940658721406",
       "spotifyUrl": "https://open.spotify.com/track/0PqPOnfpXphJljMgIzG4QO",
-      "uri": "spotify:track:0PqPOnfpXphJljMgIzG4QO"
+      "uri": "spotify:track:0PqPOnfpXphJljMgIzG4QO",
+      "addedAt": "2011-12-14T20:38:37Z",
+      "addedDate": "2011-12-14"
     },
     {
       "id": "4sJOuZGBuoNhtocxAO9IkC",
       "name": "Breaking All Illusions",
       "artists": [
         {
+          "id": "2aaLAng2L2aWD2FClzwiep",
           "name": "Dream Theater"
         }
       ],
       "artistNames": "Dream Theater",
       "album": {
-        "name": "Dream Theater Ballads",
-        "releaseYear": ""
+        "id": "6nTSYgih82tTwdWvmbtPHW",
+        "name": "A Dramatic Turn of Events",
+        "releaseDate": "2011-08-25",
+        "releaseYear": "2011"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273321b6ec2add70c1063e231d8",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851321b6ec2add70c1063e231d8",
       "durationMs": 745546,
       "durationFormatted": "12:25",
-      "previewUrl": "https://p.scdn.co/mp3-preview/211067c55f8209c391c6ce40cf677e1acf7ea4a8",
       "spotifyUrl": "https://open.spotify.com/track/4sJOuZGBuoNhtocxAO9IkC",
-      "uri": "spotify:track:4sJOuZGBuoNhtocxAO9IkC"
+      "uri": "spotify:track:4sJOuZGBuoNhtocxAO9IkC",
+      "addedAt": "2012-01-10T05:09:39Z",
+      "addedDate": "2012-01-10"
     },
     {
       "id": "0mnEyl2VAoakpGmYOGR6WV",
       "name": "Along for the Ride",
       "artists": [
         {
+          "id": "2aaLAng2L2aWD2FClzwiep",
           "name": "Dream Theater"
         }
       ],
       "artistNames": "Dream Theater",
       "album": {
-        "name": "Dream Theater Ballads",
-        "releaseYear": ""
+        "id": "2yzeTza4DXX5XpzJYY7CXO",
+        "name": "Dream Theater",
+        "releaseDate": "2013-09-16",
+        "releaseYear": "2013"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273f82741d4fecd74a2b87d43a8",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851f82741d4fecd74a2b87d43a8",
       "durationMs": 285120,
       "durationFormatted": "4:45",
-      "previewUrl": "https://p.scdn.co/mp3-preview/0cc8c166b0eb37d2538bba9a748cd9e283edae6a",
       "spotifyUrl": "https://open.spotify.com/track/0mnEyl2VAoakpGmYOGR6WV",
-      "uri": "spotify:track:0mnEyl2VAoakpGmYOGR6WV"
+      "uri": "spotify:track:0mnEyl2VAoakpGmYOGR6WV",
+      "addedAt": "2013-10-02T18:35:50Z",
+      "addedDate": "2013-10-02"
     },
     {
       "id": "6gvjoGJ5ENrstW6K9p8Tl5",
       "name": "The Bigger Picture",
       "artists": [
         {
+          "id": "2aaLAng2L2aWD2FClzwiep",
           "name": "Dream Theater"
         }
       ],
       "artistNames": "Dream Theater",
       "album": {
-        "name": "Dream Theater Ballads",
-        "releaseYear": ""
+        "id": "2yzeTza4DXX5XpzJYY7CXO",
+        "name": "Dream Theater",
+        "releaseDate": "2013-09-16",
+        "releaseYear": "2013"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273f82741d4fecd74a2b87d43a8",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851f82741d4fecd74a2b87d43a8",
       "durationMs": 460653,
       "durationFormatted": "7:40",
-      "previewUrl": "https://p.scdn.co/mp3-preview/917c1d6b51fda52bfd7f4f9655bd7030087649fb",
       "spotifyUrl": "https://open.spotify.com/track/6gvjoGJ5ENrstW6K9p8Tl5",
-      "uri": "spotify:track:6gvjoGJ5ENrstW6K9p8Tl5"
+      "uri": "spotify:track:6gvjoGJ5ENrstW6K9p8Tl5",
+      "addedAt": "2013-10-02T18:38:59Z",
+      "addedDate": "2013-10-02"
     },
     {
       "id": "4vHi9eTIa4XDHBGez4dNB8",
       "name": "This Is the Life",
       "artists": [
         {
+          "id": "2aaLAng2L2aWD2FClzwiep",
           "name": "Dream Theater"
         }
       ],
       "artistNames": "Dream Theater",
       "album": {
-        "name": "Dream Theater Ballads",
-        "releaseYear": ""
+        "id": "6nTSYgih82tTwdWvmbtPHW",
+        "name": "A Dramatic Turn of Events",
+        "releaseDate": "2011-08-25",
+        "releaseYear": "2011"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e020b397870badd21af7104b0f1ab67616d00001e02321b6ec2add70c1063e231d8ab67616d00001e02c049e60f5b91aa0bb12ad192ab67616d00001e02f58c468c711f44450a87cb42",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273321b6ec2add70c1063e231d8",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851321b6ec2add70c1063e231d8",
       "durationMs": 417466,
       "durationFormatted": "6:57",
-      "previewUrl": "https://p.scdn.co/mp3-preview/79a1ade29c02d74f8936c30a206ff96936111c95",
       "spotifyUrl": "https://open.spotify.com/track/4vHi9eTIa4XDHBGez4dNB8",
-      "uri": "spotify:track:4vHi9eTIa4XDHBGez4dNB8"
+      "uri": "spotify:track:4vHi9eTIa4XDHBGez4dNB8",
+      "addedAt": "2014-04-17T16:01:43Z",
+      "addedDate": "2014-04-17"
     }
   ]
 }

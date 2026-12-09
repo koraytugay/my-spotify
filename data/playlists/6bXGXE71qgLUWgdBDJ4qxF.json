@@ -8,11 +8,11 @@
   "images": [
     {
       "height": null,
-      "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
       "width": null
     }
   ],
-  "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+  "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
   "owner": "ToggleNation",
   "spotifyUrl": "https://open.spotify.com/playlist/6bXGXE71qgLUWgdBDJ4qxF",
   "uri": "spotify:playlist:6bXGXE71qgLUWgdBDJ4qxF",
@@ -22,1071 +22,1291 @@
       "name": "Tears in Heaven - Acoustic Live",
       "artists": [
         {
+          "id": "6PAt558ZEZl0DmdXlnjMgD",
           "name": "Eric Clapton"
         }
       ],
       "artistNames": "Eric Clapton",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "2lORE9lVX7YUCZfiFVnKWa",
+        "name": "Unplugged (Deluxe Edition) (Live)",
+        "releaseDate": "1992-08-25",
+        "releaseYear": "1992"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273195d2c01c72fc37c5bd58019",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851195d2c01c72fc37c5bd58019",
       "durationMs": 280000,
       "durationFormatted": "4:40",
-      "previewUrl": "https://p.scdn.co/mp3-preview/f23b297ed50e1f3e0437bc3350dddf226b70b9ff",
       "spotifyUrl": "https://open.spotify.com/track/3UqHlIBI771FNCiLY5MKrp",
-      "uri": "spotify:track:3UqHlIBI771FNCiLY5MKrp"
+      "uri": "spotify:track:3UqHlIBI771FNCiLY5MKrp",
+      "addedAt": "2024-06-25T08:52:21Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "5WltiUcx5HdM6PPkOkZptu",
       "name": "Ironic - Live / Unplugged",
       "artists": [
         {
+          "id": "6ogn9necmbUdCppmNnGOdi",
           "name": "Alanis Morissette"
         }
       ],
       "artistNames": "Alanis Morissette",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "0LkVxRq8mZbPUaRgEEvxKv",
+        "name": "Live / Unplugged",
+        "releaseDate": "1999-11-12",
+        "releaseYear": "1999"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27321efe6654042386a884431b8",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485121efe6654042386a884431b8",
       "durationMs": 233946,
       "durationFormatted": "3:53",
-      "previewUrl": "https://p.scdn.co/mp3-preview/47e73658bb2d0c652fee20d29a4dff045610b2c0",
       "spotifyUrl": "https://open.spotify.com/track/5WltiUcx5HdM6PPkOkZptu",
-      "uri": "spotify:track:5WltiUcx5HdM6PPkOkZptu"
+      "uri": "spotify:track:5WltiUcx5HdM6PPkOkZptu",
+      "addedAt": "2024-06-25T08:56:58Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "7gWE3j4HZmrXQiGkQxrRt0",
       "name": "Losing My Religion - Live / Acoustic",
       "artists": [
         {
+          "id": "4KWTAlx2RvbpseOGMEmROg",
           "name": "R.E.M."
         }
       ],
       "artistNames": "R.E.M.",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "0L8Os8yMKhyq0iXhL8VfKR",
+        "name": "Losing My Religion",
+        "releaseDate": "2020-10-02",
+        "releaseYear": "2020"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2734cd3ea41cc91a8647386a63a",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048514cd3ea41cc91a8647386a63a",
       "durationMs": 284160,
       "durationFormatted": "4:44",
-      "previewUrl": "https://p.scdn.co/mp3-preview/0546fe71fdb7bb59a45e18f33208656b8b2075af",
       "spotifyUrl": "https://open.spotify.com/track/7gWE3j4HZmrXQiGkQxrRt0",
-      "uri": "spotify:track:7gWE3j4HZmrXQiGkQxrRt0"
+      "uri": "spotify:track:7gWE3j4HZmrXQiGkQxrRt0",
+      "addedAt": "2024-06-25T10:06:34Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "1WdgXWGVHjBIznCc9i8uDK",
       "name": "Strong Enough - Live",
       "artists": [
         {
+          "id": "4TKTii6gnOnUXQHyuo9JaD",
           "name": "Sheryl Crow"
         }
       ],
       "artistNames": "Sheryl Crow",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "3AYwNuVAW2myLMBp8AsxBS",
+        "name": "Lights So Bright (Live Toronto '95)",
+        "releaseDate": "2024-04-17",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273cd6c697e78f2c45acee3351a",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851cd6c697e78f2c45acee3351a",
       "durationMs": 204360,
       "durationFormatted": "3:24",
-      "previewUrl": null,
       "spotifyUrl": "https://open.spotify.com/track/1WdgXWGVHjBIznCc9i8uDK",
-      "uri": "spotify:track:1WdgXWGVHjBIznCc9i8uDK"
+      "uri": "spotify:track:1WdgXWGVHjBIznCc9i8uDK",
+      "addedAt": "2024-06-25T10:09:11Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "0oyWGzpoClb6364MrQI12W",
       "name": "Are You Gonna Go My Way (Live 1994 FM Broadcast)",
       "artists": [
         {
+          "id": "5gznATMVO85ZcLTkE9ULU7",
           "name": "Lenny Kravitz"
         }
       ],
       "artistNames": "Lenny Kravitz",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "3mNJrLUXvvMc3cRNQvWHjp",
+        "name": "Live On Stage FM Broadcasts - Sony Studios NYC 14th March 1994",
+        "releaseDate": "2017-11-09",
+        "releaseYear": "2017"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27341141d1db9bc83f48bb41541",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485141141d1db9bc83f48bb41541",
       "durationMs": 379886,
       "durationFormatted": "6:19",
-      "previewUrl": null,
       "spotifyUrl": "https://open.spotify.com/track/0oyWGzpoClb6364MrQI12W",
-      "uri": "spotify:track:0oyWGzpoClb6364MrQI12W"
+      "uri": "spotify:track:0oyWGzpoClb6364MrQI12W",
+      "addedAt": "2024-06-25T10:09:58Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "3aPFEoQcI9STvZDVbKzK1c",
       "name": "Gallows Pole",
       "artists": [
         {
-          "name": "Jimmy Page, Robert Plant"
+          "id": "55bGuHb50r5c0PeqqMeNBV",
+          "name": "Jimmy Page"
+        },
+        {
+          "id": "1OwarW4LEHnoep20ixRA0y",
+          "name": "Robert Plant"
         }
       ],
-      "artistNames": "Jimmy Page, Robert Plant",
+      "artistNames": "Jimmy Page, Robert Plant",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "38QCA8PPa9G8BjCO5k1jDp",
+        "name": "No Quarter",
+        "releaseDate": "1994-01-01",
+        "releaseYear": "1994"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27399782a327dbfe1b2842c6288",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485199782a327dbfe1b2842c6288",
       "durationMs": 249066,
       "durationFormatted": "4:09",
-      "previewUrl": null,
       "spotifyUrl": "https://open.spotify.com/track/3aPFEoQcI9STvZDVbKzK1c",
-      "uri": "spotify:track:3aPFEoQcI9STvZDVbKzK1c"
+      "uri": "spotify:track:3aPFEoQcI9STvZDVbKzK1c",
+      "addedAt": "2024-06-25T10:10:25Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "1OQpTtcuAauAqp5Okxtbs2",
       "name": "Summer Of '69 - MTV Unplugged Version",
       "artists": [
         {
+          "id": "3Z02hBLubJxuFJfhacLSDc",
           "name": "Bryan Adams"
         }
       ],
       "artistNames": "Bryan Adams",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "081klksuaEwHIzuHGCks5p",
+        "name": "MTV Unplugged",
+        "releaseDate": "1997-01-01",
+        "releaseYear": "1997"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273f41f110d5380144da05493ed",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851f41f110d5380144da05493ed",
       "durationMs": 241760,
       "durationFormatted": "4:01",
-      "previewUrl": "https://p.scdn.co/mp3-preview/d4320e64138e92cbf20d1d33c272b15fb6f12ad1",
       "spotifyUrl": "https://open.spotify.com/track/1OQpTtcuAauAqp5Okxtbs2",
-      "uri": "spotify:track:1OQpTtcuAauAqp5Okxtbs2"
+      "uri": "spotify:track:1OQpTtcuAauAqp5Okxtbs2",
+      "addedAt": "2024-06-25T10:10:39Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "4qNDHOcvL0zi3RH5N3SL5b",
       "name": "Mrs. Robinson - Live at Madison Square Garden, New York, NY - December 2003",
       "artists": [
         {
+          "id": "70cRZdQywnSFp9pnc2WTCE",
           "name": "Simon & Garfunkel"
         }
       ],
       "artistNames": "Simon & Garfunkel",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "3jgeQPfd5s935zMEJ6djm5",
+        "name": "Old Friends Live On Stage",
+        "releaseDate": "2004-12-07",
+        "releaseYear": "2004"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c84a10df5e87d10a69a5f8a8",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c84a10df5e87d10a69a5f8a8",
       "durationMs": 272480,
       "durationFormatted": "4:32",
-      "previewUrl": "https://p.scdn.co/mp3-preview/d408ba842ed50e59d1cd8a6497c75352ed3bfd9f",
       "spotifyUrl": "https://open.spotify.com/track/4qNDHOcvL0zi3RH5N3SL5b",
-      "uri": "spotify:track:4qNDHOcvL0zi3RH5N3SL5b"
+      "uri": "spotify:track:4qNDHOcvL0zi3RH5N3SL5b",
+      "addedAt": "2024-06-25T10:12:56Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "3thXKY05I9jG3N4GJRgLNb",
       "name": "Here Comes the Rain Again (Live) [Remastered Version]",
       "artists": [
         {
-          "name": "Eurythmics, Annie Lennox, Dave Stewart"
+          "id": "0NKDgy9j66h3DLnN8qu1bB",
+          "name": "Eurythmics"
+        },
+        {
+          "id": "5MspMQqdVbdwP6ax3GXqum",
+          "name": "Annie Lennox"
+        },
+        {
+          "id": "7gcCQIlkkfbul5Mt0jBQkg",
+          "name": "Dave Stewart"
         }
       ],
-      "artistNames": "Eurythmics, Annie Lennox, Dave Stewart",
+      "artistNames": "Eurythmics, Annie Lennox, Dave Stewart",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "4pGwe5BW8GVtIP8ruoa1jB",
+        "name": "Touch (Reissue - Deluxe Edition)",
+        "releaseDate": "1983-11-14",
+        "releaseYear": "1983"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273a29ca418b2a64e80002a86e3",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851a29ca418b2a64e80002a86e3",
       "durationMs": 187973,
       "durationFormatted": "3:07",
-      "previewUrl": "https://p.scdn.co/mp3-preview/72314462df449a00c467f96a6da1fe2d2a8fe360",
       "spotifyUrl": "https://open.spotify.com/track/3thXKY05I9jG3N4GJRgLNb",
-      "uri": "spotify:track:3thXKY05I9jG3N4GJRgLNb"
+      "uri": "spotify:track:3thXKY05I9jG3N4GJRgLNb",
+      "addedAt": "2024-06-25T10:13:37Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "0yZvZMljLXrqv4m1bGrnB8",
       "name": "Every Night - Live On MTV Unplugged",
       "artists": [
         {
+          "id": "4STHEaNw4mPZ2tzheohgXB",
           "name": "Paul McCartney"
         }
       ],
       "artistNames": "Paul McCartney",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "7KvVAe42ZV1LcfaW96mBNk",
+        "name": "Unplugged - The Official Bootleg",
+        "releaseDate": "1991-05-20",
+        "releaseYear": "1991"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273d3443b590b9220bc2897ccdb",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851d3443b590b9220bc2897ccdb",
       "durationMs": 204560,
       "durationFormatted": "3:24",
-      "previewUrl": "https://p.scdn.co/mp3-preview/603eeeba6c2a5dff9c2dca137be5fdbab490525b",
       "spotifyUrl": "https://open.spotify.com/track/0yZvZMljLXrqv4m1bGrnB8",
-      "uri": "spotify:track:0yZvZMljLXrqv4m1bGrnB8"
+      "uri": "spotify:track:0yZvZMljLXrqv4m1bGrnB8",
+      "addedAt": "2024-06-25T10:13:56Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "2NW4IHUt6m2KOyHuyJ1jpO",
       "name": "Tonight's the Night - Live Unplugged; 2008 Remaster",
       "artists": [
         {
+          "id": "2y8Jo9CKhJvtfeKOsYzRdT",
           "name": "Rod Stewart"
         }
       ],
       "artistNames": "Rod Stewart",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "5iYesFk6UnZ9Mjj9jU7ZkM",
+        "name": "Unplugged....And Seated",
+        "releaseDate": "1993-05-01",
+        "releaseYear": "1993"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273b22b085c2e53ed6d08a5da62",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851b22b085c2e53ed6d08a5da62",
       "durationMs": 245026,
       "durationFormatted": "4:05",
-      "previewUrl": "https://p.scdn.co/mp3-preview/bc20f69b375658b0dde1de8623b65fbe9f3cc52c",
       "spotifyUrl": "https://open.spotify.com/track/2NW4IHUt6m2KOyHuyJ1jpO",
-      "uri": "spotify:track:2NW4IHUt6m2KOyHuyJ1jpO"
+      "uri": "spotify:track:2NW4IHUt6m2KOyHuyJ1jpO",
+      "addedAt": "2024-06-25T10:14:17Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "53Qyln3rDMZmS8ZQ06Zlq1",
       "name": "Linger - Live",
       "artists": [
         {
+          "id": "7t0rwkOPGlDPEhaOcVtOt9",
           "name": "The Cranberries"
         }
       ],
       "artistNames": "The Cranberries",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "0OdzgcmiA4tD4FqIX4qpKt",
+        "name": "Live At the Hammersmith Apollo, London 2012",
+        "releaseDate": "2012-12-03",
+        "releaseYear": "2012"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2735ca447e71775ba60f142dd7c",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048515ca447e71775ba60f142dd7c",
       "durationMs": 289577,
       "durationFormatted": "4:49",
-      "previewUrl": "https://p.scdn.co/mp3-preview/946ac7872b5e51bdf3dc3689954f83824b1693b7",
       "spotifyUrl": "https://open.spotify.com/track/53Qyln3rDMZmS8ZQ06Zlq1",
-      "uri": "spotify:track:53Qyln3rDMZmS8ZQ06Zlq1"
+      "uri": "spotify:track:53Qyln3rDMZmS8ZQ06Zlq1",
+      "addedAt": "2024-06-25T10:15:20Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "1Hh0zS3b9pszJA7wnNeWG0",
       "name": "Constant Craving - Live",
       "artists": [
         {
+          "id": "6W1BHDF0T4a4KYcSwzD586",
           "name": "k.d. lang"
         }
       ],
       "artistNames": "k.d. lang",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "0y4CAMKHKhbVzrmqGsS9xT",
+        "name": "Live by Request",
+        "releaseDate": "2001-08-14",
+        "releaseYear": "2001"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273a69953be3e5dc1b1489dc24d",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851a69953be3e5dc1b1489dc24d",
       "durationMs": 272093,
       "durationFormatted": "4:32",
-      "previewUrl": "https://p.scdn.co/mp3-preview/4cebb0bb111ca6b9fe48cf07a1918619c2210a49",
       "spotifyUrl": "https://open.spotify.com/track/1Hh0zS3b9pszJA7wnNeWG0",
-      "uri": "spotify:track:1Hh0zS3b9pszJA7wnNeWG0"
+      "uri": "spotify:track:1Hh0zS3b9pszJA7wnNeWG0",
+      "addedAt": "2024-06-25T10:15:46Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "1o3dl3f70jEWQqeWvHZUdC",
       "name": "What Can I Do - Live, MTV Unplugged",
       "artists": [
         {
+          "id": "1VbWUxZTRNY2gw3qZ1tg9W",
           "name": "The Corrs"
         }
       ],
       "artistNames": "The Corrs",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "2wDgNWruGfOdh89g6Ur2Hf",
+        "name": "Concentración Pop",
+        "releaseDate": "2024-02-03",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27366d3ade3c38b81d70c11ea1b",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485166d3ade3c38b81d70c11ea1b",
       "durationMs": 275280,
       "durationFormatted": "4:35",
-      "previewUrl": "https://p.scdn.co/mp3-preview/cc80cd7c39d1abcadea89793604e9381a337b851",
       "spotifyUrl": "https://open.spotify.com/track/1o3dl3f70jEWQqeWvHZUdC",
-      "uri": "spotify:track:1o3dl3f70jEWQqeWvHZUdC"
+      "uri": "spotify:track:1o3dl3f70jEWQqeWvHZUdC",
+      "addedAt": "2024-06-25T10:16:02Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "2y5bsPnc8XL2eFmK6OyTMY",
       "name": "Kiss from a Rose - Live",
       "artists": [
         {
+          "id": "5GtMEZEeFFsuHY8ad4kOxv",
           "name": "Seal"
         }
       ],
       "artistNames": "Seal",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "5fgIMWhRhxYo8dYPBCn6aX",
+        "name": "One Night to Remember",
+        "releaseDate": "2006",
+        "releaseYear": "2006"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273f6fa3e812c6b842aa8d5edba",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851f6fa3e812c6b842aa8d5edba",
       "durationMs": 336506,
       "durationFormatted": "5:36",
-      "previewUrl": "https://p.scdn.co/mp3-preview/e810910d8955f1426104876a09b06b14215a32c3",
       "spotifyUrl": "https://open.spotify.com/track/2y5bsPnc8XL2eFmK6OyTMY",
-      "uri": "spotify:track:2y5bsPnc8XL2eFmK6OyTMY"
+      "uri": "spotify:track:2y5bsPnc8XL2eFmK6OyTMY",
+      "addedAt": "2024-06-25T10:17:00Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "48iWbsOaBUAGzMdoSmqyg1",
       "name": "Lightning Crashes",
       "artists": [
         {
+          "id": "6eoJpTIlcuxJNjV5fDzDJH",
           "name": "Live"
         }
       ],
       "artistNames": "Live",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "4ZsG3ifn9sIcrFT1ecw0gF",
+        "name": "Throwing Copper",
+        "releaseDate": "1994-01-01",
+        "releaseYear": "1994"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27323d8d82a798baa960fdb5070",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485123d8d82a798baa960fdb5070",
       "durationMs": 325600,
       "durationFormatted": "5:25",
-      "previewUrl": "https://p.scdn.co/mp3-preview/da1add3330e8393e15f4e21c780428754f1e5591",
       "spotifyUrl": "https://open.spotify.com/track/48iWbsOaBUAGzMdoSmqyg1",
-      "uri": "spotify:track:48iWbsOaBUAGzMdoSmqyg1"
+      "uri": "spotify:track:48iWbsOaBUAGzMdoSmqyg1",
+      "addedAt": "2024-06-25T10:17:15Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "0UvCh63URrLFcPkKt99hHd",
       "name": "Don't Look Back in Anger - Remastered",
       "artists": [
         {
+          "id": "2DaxqgrOhkeH0fpeiQq2f4",
           "name": "Oasis"
         }
       ],
       "artistNames": "Oasis",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "1VW1MFNstaJuygaoTPkdCk",
+        "name": "(What's The Story) Morning Glory? [Remastered]",
+        "releaseDate": "1995-10-02",
+        "releaseYear": "1995"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27385e5dcc05cc216a10f141480",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485185e5dcc05cc216a10f141480",
       "durationMs": 289560,
       "durationFormatted": "4:49",
-      "previewUrl": "https://p.scdn.co/mp3-preview/0ec76dac522643d740f7ae47e395a0499d7ef756",
       "spotifyUrl": "https://open.spotify.com/track/0UvCh63URrLFcPkKt99hHd",
-      "uri": "spotify:track:0UvCh63URrLFcPkKt99hHd"
+      "uri": "spotify:track:0UvCh63URrLFcPkKt99hHd",
+      "addedAt": "2024-06-25T10:18:30Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "7HkCpzi3HtLJs5RzR8gGgr",
       "name": "Walking On The Moon",
       "artists": [
         {
+          "id": "5NGO30tJxFlKixkPSgXcFE",
           "name": "The Police"
         }
       ],
       "artistNames": "The Police",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "0psHZUD4dKFmxEfEmGRCLB",
+        "name": "The Very Best Of Sting And The Police",
+        "releaseDate": "2002-01-01",
+        "releaseYear": "2002"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273cf390065f5a3336f12143e16",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851cf390065f5a3336f12143e16",
       "durationMs": 301760,
       "durationFormatted": "5:01",
-      "previewUrl": "https://p.scdn.co/mp3-preview/8dba67ff1dcbe31f73193c7d65885a27ec6b5832",
       "spotifyUrl": "https://open.spotify.com/track/7HkCpzi3HtLJs5RzR8gGgr",
-      "uri": "spotify:track:7HkCpzi3HtLJs5RzR8gGgr"
+      "uri": "spotify:track:7HkCpzi3HtLJs5RzR8gGgr",
+      "addedAt": "2024-06-25T10:20:07Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "4FU1Q2GUNEEGibsWvgK8tB",
       "name": "Every Breath You Take - Live",
       "artists": [
         {
+          "id": "0Ty63ceoRnnJKVEYP0VQpk",
           "name": "Sting"
         }
       ],
       "artistNames": "Sting",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "2u7k8AG9v2bpsndoope2Zz",
+        "name": "My Songs (Live)",
+        "releaseDate": "2019-11-08",
+        "releaseYear": "2019"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2733021b0b58011d9ba703c6507",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048513021b0b58011d9ba703c6507",
       "durationMs": 311240,
       "durationFormatted": "5:11",
-      "previewUrl": "https://p.scdn.co/mp3-preview/3c57599deb51c20a007e917853cf9d5b3e21cfda",
       "spotifyUrl": "https://open.spotify.com/track/4FU1Q2GUNEEGibsWvgK8tB",
-      "uri": "spotify:track:4FU1Q2GUNEEGibsWvgK8tB"
+      "uri": "spotify:track:4FU1Q2GUNEEGibsWvgK8tB",
+      "addedAt": "2024-06-25T10:20:29Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "0vhbqLUFbQPWqntNxwYgHf",
       "name": "Wicked Game - Live",
       "artists": [
         {
+          "id": "7290H8m1Dwt8G7jm1y9CQx",
           "name": "Chris Isaak"
         }
       ],
       "artistNames": "Chris Isaak",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "7I8zmt0L840thr6M9olG3Q",
+        "name": "Live at the Fillmore",
+        "releaseDate": "2010-06-15",
+        "releaseYear": "2010"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2733534761bcdce571c3b97ae01",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048513534761bcdce571c3b97ae01",
       "durationMs": 284626,
       "durationFormatted": "4:44",
-      "previewUrl": "https://p.scdn.co/mp3-preview/78173ede48c1868386778464c7f2f96c0c82e30f",
       "spotifyUrl": "https://open.spotify.com/track/0vhbqLUFbQPWqntNxwYgHf",
-      "uri": "spotify:track:0vhbqLUFbQPWqntNxwYgHf"
+      "uri": "spotify:track:0vhbqLUFbQPWqntNxwYgHf",
+      "addedAt": "2024-06-25T10:21:30Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "14dxUeDb7FRAkR3DC2v7Ft",
       "name": "Zombie - Live From The Feile Festival/1994",
       "artists": [
         {
+          "id": "7t0rwkOPGlDPEhaOcVtOt9",
           "name": "The Cranberries"
         }
       ],
       "artistNames": "The Cranberries",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "4T3x196pt0CCo2OG0hAlBe",
+        "name": "Live Rock Songs",
+        "releaseDate": "2023-10-06",
+        "releaseYear": "2023"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27380e5bf7ba2bd2de61beba8dd",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485180e5bf7ba2bd2de61beba8dd",
       "durationMs": 307573,
       "durationFormatted": "5:07",
-      "previewUrl": "https://p.scdn.co/mp3-preview/acfb77a6b5f009bb79b5fba65d5cc4bea31db0a7",
       "spotifyUrl": "https://open.spotify.com/track/14dxUeDb7FRAkR3DC2v7Ft",
-      "uri": "spotify:track:14dxUeDb7FRAkR3DC2v7Ft"
+      "uri": "spotify:track:14dxUeDb7FRAkR3DC2v7Ft",
+      "addedAt": "2024-06-25T10:23:24Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "6Zq5JqGOUlzPCl8u6dbpbj",
       "name": "Imitation Of Life - Live At The Point Depot, Dublin, Ireland / February, 2005",
       "artists": [
         {
+          "id": "4KWTAlx2RvbpseOGMEmROg",
           "name": "R.E.M."
         }
       ],
       "artistNames": "R.E.M.",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "3BO3qnsrk0GfBjLO1tWJwg",
+        "name": "R.E.M. Live",
+        "releaseDate": "2007-10-15",
+        "releaseYear": "2007"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2735e9cc52668a37682faed561b",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048515e9cc52668a37682faed561b",
       "durationMs": 233440,
       "durationFormatted": "3:53",
-      "previewUrl": "https://p.scdn.co/mp3-preview/41fa7b607f10e4b1eb3f7011f74270441185474a",
       "spotifyUrl": "https://open.spotify.com/track/6Zq5JqGOUlzPCl8u6dbpbj",
-      "uri": "spotify:track:6Zq5JqGOUlzPCl8u6dbpbj"
+      "uri": "spotify:track:6Zq5JqGOUlzPCl8u6dbpbj",
+      "addedAt": "2024-06-25T10:24:29Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "0ulTkL1C3xWMGS5VAaSQV9",
       "name": "Layla - Live",
       "artists": [
         {
+          "id": "6PAt558ZEZl0DmdXlnjMgD",
           "name": "Eric Clapton"
         }
       ],
       "artistNames": "Eric Clapton",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "2pnfVMvTS8ozs9f1dbLubY",
+        "name": "The Lady In The Balcony: Lockdown Sessions (Live)",
+        "releaseDate": "2021-11-12",
+        "releaseYear": "2021"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27332a0bf11ed29a6c48379eba2",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485132a0bf11ed29a6c48379eba2",
       "durationMs": 329826,
       "durationFormatted": "5:29",
-      "previewUrl": "https://p.scdn.co/mp3-preview/1fc8e4cad0c29379f731b8fccb65dd0a8140ae6d",
       "spotifyUrl": "https://open.spotify.com/track/0ulTkL1C3xWMGS5VAaSQV9",
-      "uri": "spotify:track:0ulTkL1C3xWMGS5VAaSQV9"
+      "uri": "spotify:track:0ulTkL1C3xWMGS5VAaSQV9",
+      "addedAt": "2024-06-25T10:24:59Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "7awv4KMkBT0iTJLqkCV74T",
       "name": "Four Seasons In One Day - Live 92-94, Pt. 2",
       "artists": [
         {
+          "id": "7ohlPA8dRBtCf92zaZCaaB",
           "name": "Crowded House"
         }
       ],
       "artistNames": "Crowded House",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "7im71hgoJ1GQuuWRVwpSzz",
+        "name": "Live 92-94, Pt. 2",
+        "releaseDate": "2021-01-01",
+        "releaseYear": "2021"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273e8f24c7d01920b0b144c8d51",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851e8f24c7d01920b0b144c8d51",
       "durationMs": 167032,
       "durationFormatted": "2:47",
-      "previewUrl": null,
       "spotifyUrl": "https://open.spotify.com/track/7awv4KMkBT0iTJLqkCV74T",
-      "uri": "spotify:track:7awv4KMkBT0iTJLqkCV74T"
+      "uri": "spotify:track:7awv4KMkBT0iTJLqkCV74T",
+      "addedAt": "2024-06-25T10:25:29Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "3UsflbUWQKJ9KKc8ztnB5a",
       "name": "Cornflake Girl - Live",
       "artists": [
         {
+          "id": "1KsASRNugxU85T0u6zSg32",
           "name": "Tori Amos"
         }
       ],
       "artistNames": "Tori Amos",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "7kB4e3bz7DZBzwXw3vzY3t",
+        "name": "To Venus and Back",
+        "releaseDate": "1999-09-21",
+        "releaseYear": "1999"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27396e9e9d29f8078b9d4dd73f3",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485196e9e9d29f8078b9d4dd73f3",
       "durationMs": 391960,
       "durationFormatted": "6:31",
-      "previewUrl": "https://p.scdn.co/mp3-preview/af7b31c4e0bb9e203cc1d52be4d77981b2c59a0d",
       "spotifyUrl": "https://open.spotify.com/track/3UsflbUWQKJ9KKc8ztnB5a",
-      "uri": "spotify:track:3UsflbUWQKJ9KKc8ztnB5a"
+      "uri": "spotify:track:3UsflbUWQKJ9KKc8ztnB5a",
+      "addedAt": "2024-06-25T10:26:14Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "4RmlnSQ0AzH7SMFDJU2wIv",
       "name": "Have I Told You Lately - Unplugged Version",
       "artists": [
         {
+          "id": "2y8Jo9CKhJvtfeKOsYzRdT",
           "name": "Rod Stewart"
         }
       ],
       "artistNames": "Rod Stewart",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "7Iz89r0GanEDFeAxByW9wI",
+        "name": "Some Guys Have All the Luck",
+        "releaseDate": "2008-11-16",
+        "releaseYear": "2008"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273af5437d890d1a41486e0a322",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851af5437d890d1a41486e0a322",
       "durationMs": 242866,
       "durationFormatted": "4:02",
-      "previewUrl": "https://p.scdn.co/mp3-preview/d9e86b78087824389e49a6bb46a8724e9cb0d323",
       "spotifyUrl": "https://open.spotify.com/track/4RmlnSQ0AzH7SMFDJU2wIv",
-      "uri": "spotify:track:4RmlnSQ0AzH7SMFDJU2wIv"
+      "uri": "spotify:track:4RmlnSQ0AzH7SMFDJU2wIv",
+      "addedAt": "2024-06-25T10:26:49Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "2zsEvCDvYJF2Jl0CoaXw2L",
       "name": "Like a Rolling Stone - Live at Sony Music Studios, New York, NY - November 1994",
       "artists": [
         {
+          "id": "74ASZWbe4lXaubB36ztrGX",
           "name": "Bob Dylan"
         }
       ],
       "artistNames": "Bob Dylan",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "0zTd4xTpA9ytGuH3Gnfnn4",
+        "name": "MTV Unplugged (Live)",
+        "releaseDate": "1995-04-25",
+        "releaseYear": "1995"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273de2e5d954dfadb5ed5a16b64",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851de2e5d954dfadb5ed5a16b64",
       "durationMs": 549760,
       "durationFormatted": "9:09",
-      "previewUrl": "https://p.scdn.co/mp3-preview/692e9f9d0307273af72a9c7c3b094dbe4693b2e4",
       "spotifyUrl": "https://open.spotify.com/track/2zsEvCDvYJF2Jl0CoaXw2L",
-      "uri": "spotify:track:2zsEvCDvYJF2Jl0CoaXw2L"
+      "uri": "spotify:track:2zsEvCDvYJF2Jl0CoaXw2L",
+      "addedAt": "2024-06-25T10:27:19Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "1Sav8A5IoJu6DJ1O3bEKIa",
       "name": "Human Behaviour - Live",
       "artists": [
         {
+          "id": "7w29UYBi0qsHi5RTcv3lmA",
           "name": "Björk"
         }
       ],
       "artistNames": "Björk",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "5LdsSnqqaXUjXh6o5pU4oi",
+        "name": "Debut (Live)",
+        "releaseDate": "2003-08-18",
+        "releaseYear": "2003"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273a64111548c84036a232a4c03",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851a64111548c84036a232a4c03",
       "durationMs": 248626,
       "durationFormatted": "4:08",
-      "previewUrl": "https://p.scdn.co/mp3-preview/45845c7ca8b6027fbf396fbaaa4cbc0c374f6d6d",
       "spotifyUrl": "https://open.spotify.com/track/1Sav8A5IoJu6DJ1O3bEKIa",
-      "uri": "spotify:track:1Sav8A5IoJu6DJ1O3bEKIa"
+      "uri": "spotify:track:1Sav8A5IoJu6DJ1O3bEKIa",
+      "addedAt": "2024-06-25T10:28:31Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "3ubgzwyM2lex91EvjeORrp",
       "name": "Crazy - Live in Paris",
       "artists": [
         {
+          "id": "5GtMEZEeFFsuHY8ad4kOxv",
           "name": "Seal"
         }
       ],
       "artistNames": "Seal",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "7EgF8LxfXhWf69FUqqV5Cf",
+        "name": "Live in Paris",
+        "releaseDate": "2005-05-24",
+        "releaseYear": "2005"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27380b3a0f50d4497f36ce02d14",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485180b3a0f50d4497f36ce02d14",
       "durationMs": 338560,
       "durationFormatted": "5:38",
-      "previewUrl": "https://p.scdn.co/mp3-preview/74756581009ccc0649b5c1c74017ec4e988ee474",
       "spotifyUrl": "https://open.spotify.com/track/3ubgzwyM2lex91EvjeORrp",
-      "uri": "spotify:track:3ubgzwyM2lex91EvjeORrp"
+      "uri": "spotify:track:3ubgzwyM2lex91EvjeORrp",
+      "addedAt": "2024-06-25T10:29:40Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "7xkZWIa7It2xPETXDrr6OS",
       "name": "Beds Are Burning - Live",
       "artists": [
         {
+          "id": "0eyOwJ0WHwBrIz127PuOUv",
           "name": "Midnight Oil"
         }
       ],
       "artistNames": "Midnight Oil",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "5KHDpmHvb63vqma4r8dmwM",
+        "name": "One Country (Live)",
+        "releaseDate": "2023-04-30",
+        "releaseYear": "2023"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27330a1d18ea949bae6f34fe5c1",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485130a1d18ea949bae6f34fe5c1",
       "durationMs": 260466,
       "durationFormatted": "4:20",
-      "previewUrl": null,
       "spotifyUrl": "https://open.spotify.com/track/7xkZWIa7It2xPETXDrr6OS",
-      "uri": "spotify:track:7xkZWIa7It2xPETXDrr6OS"
+      "uri": "spotify:track:7xkZWIa7It2xPETXDrr6OS",
+      "addedAt": "2024-06-25T10:30:03Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "68EQunQKb9Zw7K5NGDIe76",
       "name": "Run Baby Run - Live",
       "artists": [
         {
+          "id": "4TKTii6gnOnUXQHyuo9JaD",
           "name": "Sheryl Crow"
         }
       ],
       "artistNames": "Sheryl Crow",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "3AYwNuVAW2myLMBp8AsxBS",
+        "name": "Lights So Bright (Live Toronto '95)",
+        "releaseDate": "2024-04-17",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273cd6c697e78f2c45acee3351a",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851cd6c697e78f2c45acee3351a",
       "durationMs": 346600,
       "durationFormatted": "5:46",
-      "previewUrl": null,
       "spotifyUrl": "https://open.spotify.com/track/68EQunQKb9Zw7K5NGDIe76",
-      "uri": "spotify:track:68EQunQKb9Zw7K5NGDIe76"
+      "uri": "spotify:track:68EQunQKb9Zw7K5NGDIe76",
+      "addedAt": "2024-06-25T10:30:27Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "3dy6IEnBzDOYj5zYJaVpQW",
       "name": "I'm Ready - MTV Unplugged",
       "artists": [
         {
+          "id": "3Z02hBLubJxuFJfhacLSDc",
           "name": "Bryan Adams"
         }
       ],
       "artistNames": "Bryan Adams",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "081klksuaEwHIzuHGCks5p",
+        "name": "MTV Unplugged",
+        "releaseDate": "1997-01-01",
+        "releaseYear": "1997"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273f41f110d5380144da05493ed",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851f41f110d5380144da05493ed",
       "durationMs": 268893,
       "durationFormatted": "4:28",
-      "previewUrl": "https://p.scdn.co/mp3-preview/a95a34eff71b818d5012bac85c6ac7a89c932514",
       "spotifyUrl": "https://open.spotify.com/track/3dy6IEnBzDOYj5zYJaVpQW",
-      "uri": "spotify:track:3dy6IEnBzDOYj5zYJaVpQW"
+      "uri": "spotify:track:3dy6IEnBzDOYj5zYJaVpQW",
+      "addedAt": "2024-06-25T10:30:39Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "52Ei7VWJ3D5d1AYZMXOCMl",
       "name": "In the Air Tonight - Live",
       "artists": [
         {
+          "id": "4lxfqrEsLX6N1N4OCSkILp",
           "name": "Phil Collins"
         }
       ],
       "artistNames": "Phil Collins",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "1cM3r0WQZWNkCpEbmFjLln",
+        "name": "Face Value (Deluxe Editon)",
+        "releaseDate": "1981-01-01",
+        "releaseYear": "1981"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2738a1d7cf42a84b10bd1ff8e56",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048518a1d7cf42a84b10bd1ff8e56",
       "durationMs": 471893,
       "durationFormatted": "7:51",
-      "previewUrl": "https://p.scdn.co/mp3-preview/53ec43bf8b8e525117f6c6223cc2f091491dbfd8",
       "spotifyUrl": "https://open.spotify.com/track/52Ei7VWJ3D5d1AYZMXOCMl",
-      "uri": "spotify:track:52Ei7VWJ3D5d1AYZMXOCMl"
+      "uri": "spotify:track:52Ei7VWJ3D5d1AYZMXOCMl",
+      "addedAt": "2024-06-25T10:31:15Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "0Vz5Rwh9Yr3LM9tViZxHVd",
       "name": "Don't Let The Sun Go Down On Me - Live",
       "artists": [
         {
+          "id": "3PhoLpVuITZKcymswpck5b",
           "name": "Elton John"
         }
       ],
       "artistNames": "Elton John",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "1kurxs9vQ6MCevaoVeI0HY",
+        "name": "One Night Only",
+        "releaseDate": "2000-11-21",
+        "releaseYear": "2000"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c04c0bcfa09df0f16c707c00",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c04c0bcfa09df0f16c707c00",
       "durationMs": 359373,
       "durationFormatted": "5:59",
-      "previewUrl": "https://p.scdn.co/mp3-preview/034b66795e49f3692a3a6eaf14d2dac69a64382d",
       "spotifyUrl": "https://open.spotify.com/track/0Vz5Rwh9Yr3LM9tViZxHVd",
-      "uri": "spotify:track:0Vz5Rwh9Yr3LM9tViZxHVd"
+      "uri": "spotify:track:0Vz5Rwh9Yr3LM9tViZxHVd",
+      "addedAt": "2024-06-25T10:33:31Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "7kmWIcQ69qNF1wLCrmfx05",
       "name": "Introduction/Message In A Bottle - Live",
       "artists": [
         {
+          "id": "0Ty63ceoRnnJKVEYP0VQpk",
           "name": "Sting"
         }
       ],
       "artistNames": "Sting",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "2u7k8AG9v2bpsndoope2Zz",
+        "name": "My Songs (Live)",
+        "releaseDate": "2019-11-08",
+        "releaseYear": "2019"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2733021b0b58011d9ba703c6507",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048513021b0b58011d9ba703c6507",
       "durationMs": 320800,
       "durationFormatted": "5:20",
-      "previewUrl": "https://p.scdn.co/mp3-preview/69afee37fec6682076b712bf579bc43f60f039d2",
       "spotifyUrl": "https://open.spotify.com/track/7kmWIcQ69qNF1wLCrmfx05",
-      "uri": "spotify:track:7kmWIcQ69qNF1wLCrmfx05"
+      "uri": "spotify:track:7kmWIcQ69qNF1wLCrmfx05",
+      "addedAt": "2024-06-25T10:34:30Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "7sVxm1I8G8tTznXeirDEXm",
       "name": "Nobody Knows You When You're Down and Out - Acoustic Live",
       "artists": [
         {
+          "id": "6PAt558ZEZl0DmdXlnjMgD",
           "name": "Eric Clapton"
         }
       ],
       "artistNames": "Eric Clapton",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "2lORE9lVX7YUCZfiFVnKWa",
+        "name": "Unplugged (Deluxe Edition) (Live)",
+        "releaseDate": "1992-08-25",
+        "releaseYear": "1992"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273195d2c01c72fc37c5bd58019",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851195d2c01c72fc37c5bd58019",
       "durationMs": 235426,
       "durationFormatted": "3:55",
-      "previewUrl": "https://p.scdn.co/mp3-preview/dc2aedd37022a98d3dc1a6e40885e1984068a07b",
       "spotifyUrl": "https://open.spotify.com/track/7sVxm1I8G8tTznXeirDEXm",
-      "uri": "spotify:track:7sVxm1I8G8tTznXeirDEXm"
+      "uri": "spotify:track:7sVxm1I8G8tTznXeirDEXm",
+      "addedAt": "2024-06-25T10:34:42Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "64C2bEOOXzIlL9pcaff0uu",
       "name": "It's The End Of The World As We Know It (And I Feel Fine) - Live From Pyramid Stage, Glastonbury Festival / 1999",
       "artists": [
         {
+          "id": "4KWTAlx2RvbpseOGMEmROg",
           "name": "R.E.M."
         }
       ],
       "artistNames": "R.E.M.",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "4ltONLP4gCVBBnKjzRPoEk",
+        "name": "R.E.M. - Live from the Pyramid Stage, Glastonbury Festival, June 25, 1999",
+        "releaseDate": "2024-06-22",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c0e385d913ea476c4c9131f1",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c0e385d913ea476c4c9131f1",
       "durationMs": 418386,
       "durationFormatted": "6:58",
-      "previewUrl": "https://p.scdn.co/mp3-preview/318e42cf377e90f3cb927ce3b422811fc07b51d0",
       "spotifyUrl": "https://open.spotify.com/track/64C2bEOOXzIlL9pcaff0uu",
-      "uri": "spotify:track:64C2bEOOXzIlL9pcaff0uu"
+      "uri": "spotify:track:64C2bEOOXzIlL9pcaff0uu",
+      "addedAt": "2024-06-25T10:34:59Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "0HxDXAUayBZXU8ZaWdBKyc",
       "name": "Head over Feet - Live / Unplugged",
       "artists": [
         {
+          "id": "6ogn9necmbUdCppmNnGOdi",
           "name": "Alanis Morissette"
         }
       ],
       "artistNames": "Alanis Morissette",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "0LkVxRq8mZbPUaRgEEvxKv",
+        "name": "Live / Unplugged",
+        "releaseDate": "1999-11-12",
+        "releaseYear": "1999"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27321efe6654042386a884431b8",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485121efe6654042386a884431b8",
       "durationMs": 262560,
       "durationFormatted": "4:22",
-      "previewUrl": "https://p.scdn.co/mp3-preview/74163fc5496ff30942d67688798b431011529f94",
       "spotifyUrl": "https://open.spotify.com/track/0HxDXAUayBZXU8ZaWdBKyc",
-      "uri": "spotify:track:0HxDXAUayBZXU8ZaWdBKyc"
+      "uri": "spotify:track:0HxDXAUayBZXU8ZaWdBKyc",
+      "addedAt": "2024-06-25T10:35:11Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "1N7PZBD9AbEnRJXIqxBanj",
       "name": "Battle Of Evermore",
       "artists": [
         {
-          "name": "Jimmy Page, Robert Plant"
+          "id": "55bGuHb50r5c0PeqqMeNBV",
+          "name": "Jimmy Page"
+        },
+        {
+          "id": "1OwarW4LEHnoep20ixRA0y",
+          "name": "Robert Plant"
         }
       ],
-      "artistNames": "Jimmy Page, Robert Plant",
+      "artistNames": "Jimmy Page, Robert Plant",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "38QCA8PPa9G8BjCO5k1jDp",
+        "name": "No Quarter",
+        "releaseDate": "1994-01-01",
+        "releaseYear": "1994"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27399782a327dbfe1b2842c6288",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485199782a327dbfe1b2842c6288",
       "durationMs": 401026,
       "durationFormatted": "6:41",
-      "previewUrl": null,
       "spotifyUrl": "https://open.spotify.com/track/1N7PZBD9AbEnRJXIqxBanj",
-      "uri": "spotify:track:1N7PZBD9AbEnRJXIqxBanj"
+      "uri": "spotify:track:1N7PZBD9AbEnRJXIqxBanj",
+      "addedAt": "2024-06-25T10:35:38Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "00NETFopF0BY2bZTstKr5C",
       "name": "Bridge over Troubled Water - Live at Central Park, New York, NY - August 15, 1991",
       "artists": [
         {
+          "id": "2CvCyf1gEVhI0mX6aFXmVI",
           "name": "Paul Simon"
         }
       ],
       "artistNames": "Paul Simon",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "7kral5EDkcgaMvJEf4qCVs",
+        "name": "Paul Simon's Concert In The Park August 15, 1991",
+        "releaseDate": "1991-11-05",
+        "releaseYear": "1991"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273822a2720bf95d530fb841643",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851822a2720bf95d530fb841643",
       "durationMs": 316920,
       "durationFormatted": "5:16",
-      "previewUrl": "https://p.scdn.co/mp3-preview/ba6b90ed0a46e464475298ad95953314b62f0784",
       "spotifyUrl": "https://open.spotify.com/track/00NETFopF0BY2bZTstKr5C",
-      "uri": "spotify:track:00NETFopF0BY2bZTstKr5C"
+      "uri": "spotify:track:00NETFopF0BY2bZTstKr5C",
+      "addedAt": "2024-06-25T10:36:06Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "2WMUwzgjYF4c50fhQRhuhB",
       "name": "Leaving Las Vegas - Live",
       "artists": [
         {
+          "id": "4TKTii6gnOnUXQHyuo9JaD",
           "name": "Sheryl Crow"
         }
       ],
       "artistNames": "Sheryl Crow",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "3AYwNuVAW2myLMBp8AsxBS",
+        "name": "Lights So Bright (Live Toronto '95)",
+        "releaseDate": "2024-04-17",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273cd6c697e78f2c45acee3351a",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851cd6c697e78f2c45acee3351a",
       "durationMs": 397146,
       "durationFormatted": "6:37",
-      "previewUrl": null,
       "spotifyUrl": "https://open.spotify.com/track/2WMUwzgjYF4c50fhQRhuhB",
-      "uri": "spotify:track:2WMUwzgjYF4c50fhQRhuhB"
+      "uri": "spotify:track:2WMUwzgjYF4c50fhQRhuhB",
+      "addedAt": "2024-06-25T10:36:19Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "5IVre1ZT6UJKKl07EMIBRy",
       "name": "Crying - live",
       "artists": [
         {
+          "id": "6W1BHDF0T4a4KYcSwzD586",
           "name": "k.d. lang"
         }
       ],
       "artistNames": "k.d. lang",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "6Z6htCyTqogbv6rjqVlbwh",
+        "name": "Summertime In The Windy City (live)",
+        "releaseDate": "1993-08-16",
+        "releaseYear": "1993"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273d229a28dfd49edb4268a6b41",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851d229a28dfd49edb4268a6b41",
       "durationMs": 285092,
       "durationFormatted": "4:45",
-      "previewUrl": null,
       "spotifyUrl": "https://open.spotify.com/track/5IVre1ZT6UJKKl07EMIBRy",
-      "uri": "spotify:track:5IVre1ZT6UJKKl07EMIBRy"
+      "uri": "spotify:track:5IVre1ZT6UJKKl07EMIBRy",
+      "addedAt": "2024-06-25T10:36:38Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "7MTDVpgM1uSS6N8Q2sBTsP",
       "name": "Blue Hotel - Live 1995",
       "artists": [
         {
+          "id": "7290H8m1Dwt8G7jm1y9CQx",
           "name": "Chris Isaak"
         }
       ],
       "artistNames": "Chris Isaak",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "6znlhA9StJWHLo7R2zCKI8",
+        "name": "Lonely Dream (Live 1995)",
+        "releaseDate": "2022-04-29",
+        "releaseYear": "2022"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273d5cb95fbb11c91d62b285393",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851d5cb95fbb11c91d62b285393",
       "durationMs": 202509,
       "durationFormatted": "3:22",
-      "previewUrl": null,
       "spotifyUrl": "https://open.spotify.com/track/7MTDVpgM1uSS6N8Q2sBTsP",
-      "uri": "spotify:track:7MTDVpgM1uSS6N8Q2sBTsP"
+      "uri": "spotify:track:7MTDVpgM1uSS6N8Q2sBTsP",
+      "addedAt": "2024-06-25T10:36:55Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "0uednxKMssdIf1M3JjbOfi",
       "name": "Runaway - MTV Live Unplugged Version",
       "artists": [
         {
+          "id": "1VbWUxZTRNY2gw3qZ1tg9W",
           "name": "The Corrs"
         }
       ],
       "artistNames": "The Corrs",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "68QpU7XGT0RIX4NNkPLXzx",
+        "name": "The Corrs Unplugged",
+        "releaseDate": "1999-11-12",
+        "releaseYear": "1999"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2731613606cdc92045d912f5dc1",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048511613606cdc92045d912f5dc1",
       "durationMs": 268893,
       "durationFormatted": "4:28",
-      "previewUrl": "https://p.scdn.co/mp3-preview/1af1f85c795548f69fe2cf72eb5f6cbc73cb1c0d",
       "spotifyUrl": "https://open.spotify.com/track/0uednxKMssdIf1M3JjbOfi",
-      "uri": "spotify:track:0uednxKMssdIf1M3JjbOfi"
+      "uri": "spotify:track:0uednxKMssdIf1M3JjbOfi",
+      "addedAt": "2024-06-25T10:37:06Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "0ASxr5szuIwUID1P9Pnjzb",
       "name": "Sure Know Something - Live From MTV Unplugged/1995",
       "artists": [
         {
+          "id": "07XSN3sPlIlB2L2XNcTwJw",
           "name": "KISS"
         }
       ],
       "artistNames": "KISS",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "5rf66ReWkobYT88G0Ky52y",
+        "name": "MTV Unplugged",
+        "releaseDate": "1996-01-01",
+        "releaseYear": "1996"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273ad439f1ccc16c72ef3c77d6e",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851ad439f1ccc16c72ef3c77d6e",
       "durationMs": 256000,
       "durationFormatted": "4:16",
-      "previewUrl": "https://p.scdn.co/mp3-preview/efe373a4489b6bf41b62fdc1e62228def4861a11",
       "spotifyUrl": "https://open.spotify.com/track/0ASxr5szuIwUID1P9Pnjzb",
-      "uri": "spotify:track:0ASxr5szuIwUID1P9Pnjzb"
+      "uri": "spotify:track:0ASxr5szuIwUID1P9Pnjzb",
+      "addedAt": "2024-06-25T10:41:51Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "3NGMMRXc5O7XVKVXFCcQ5f",
       "name": "The Only Thing That Looks Good On Me Is You - MTV Unplugged Version",
       "artists": [
         {
+          "id": "3Z02hBLubJxuFJfhacLSDc",
           "name": "Bryan Adams"
         }
       ],
       "artistNames": "Bryan Adams",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "081klksuaEwHIzuHGCks5p",
+        "name": "MTV Unplugged",
+        "releaseDate": "1997-01-01",
+        "releaseYear": "1997"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273f41f110d5380144da05493ed",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851f41f110d5380144da05493ed",
       "durationMs": 274226,
       "durationFormatted": "4:34",
-      "previewUrl": "https://p.scdn.co/mp3-preview/1b5de65359ef3892efe40bca81d184aa6ccff82f",
       "spotifyUrl": "https://open.spotify.com/track/3NGMMRXc5O7XVKVXFCcQ5f",
-      "uri": "spotify:track:3NGMMRXc5O7XVKVXFCcQ5f"
+      "uri": "spotify:track:3NGMMRXc5O7XVKVXFCcQ5f",
+      "addedAt": "2024-06-25T10:42:11Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "6Ulcs1ZFV3yMQmQrSfixiM",
       "name": "Bennie And The Jets",
       "artists": [
         {
+          "id": "3PhoLpVuITZKcymswpck5b",
           "name": "Elton John"
         }
       ],
       "artistNames": "Elton John",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "7iKDBfOFUtg8E8RbuDhiux",
+        "name": "To Be Continued...",
+        "releaseDate": "1990-11-08",
+        "releaseYear": "1990"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27310a2dbd14d14e7495e7bf7e5",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485110a2dbd14d14e7495e7bf7e5",
       "durationMs": 320466,
       "durationFormatted": "5:20",
-      "previewUrl": "https://p.scdn.co/mp3-preview/a11ce5a9a3ea5e575ed6f8b60de0c913e3f99011",
       "spotifyUrl": "https://open.spotify.com/track/6Ulcs1ZFV3yMQmQrSfixiM",
-      "uri": "spotify:track:6Ulcs1ZFV3yMQmQrSfixiM"
+      "uri": "spotify:track:6Ulcs1ZFV3yMQmQrSfixiM",
+      "addedAt": "2024-06-25T10:44:10Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "4WnYuVFXe6Si4fZqkxbnvS",
       "name": "Hold My Hand",
       "artists": [
         {
+          "id": "08ct2eZF5lUPdJpHwNKWof",
           "name": "Hootie & The Blowfish"
         }
       ],
       "artistNames": "Hootie & The Blowfish",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "5AYmpTfdv1OoASUJ5rZB7K",
+        "name": "Cracked Rear View",
+        "releaseDate": "1994",
+        "releaseYear": "1994"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273839355386e78aa87ec07a37d",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851839355386e78aa87ec07a37d",
       "durationMs": 258333,
       "durationFormatted": "4:18",
-      "previewUrl": "https://p.scdn.co/mp3-preview/7471b731f94ea7d72163a96d050fe55a310474a4",
       "spotifyUrl": "https://open.spotify.com/track/4WnYuVFXe6Si4fZqkxbnvS",
-      "uri": "spotify:track:4WnYuVFXe6Si4fZqkxbnvS"
+      "uri": "spotify:track:4WnYuVFXe6Si4fZqkxbnvS",
+      "addedAt": "2024-06-25T10:47:40Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "5FSn0rOfNV90JOvA6G8rVc",
       "name": "Boys Don't Cry - Live",
       "artists": [
         {
+          "id": "7bu3H8JO7d0UbMoVzbo70s",
           "name": "The Cure"
         }
       ],
       "artistNames": "The Cure",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "1ahpXI6Bt5O4riIW0frHmR",
+        "name": "Curaetion-25: From There To Here | From Here To There (Live)",
+        "releaseDate": "2019-10-18",
+        "releaseYear": "2019"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2739245fd967146eba4fc7156a3",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048519245fd967146eba4fc7156a3",
       "durationMs": 222733,
       "durationFormatted": "3:42",
-      "previewUrl": "https://p.scdn.co/mp3-preview/2e531168672839d04adcf7dcc4d851e9c52dbba2",
       "spotifyUrl": "https://open.spotify.com/track/5FSn0rOfNV90JOvA6G8rVc",
-      "uri": "spotify:track:5FSn0rOfNV90JOvA6G8rVc"
+      "uri": "spotify:track:5FSn0rOfNV90JOvA6G8rVc",
+      "addedAt": "2024-06-25T10:52:49Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "7etojJg0JsetC3fSVpU3tX",
       "name": "Would? - Live at the Majestic Theatre, Brooklyn, NY - April 1996",
       "artists": [
         {
+          "id": "64tNsm6TnZe2zpcMVMOoHL",
           "name": "Alice In Chains"
         }
       ],
       "artistNames": "Alice In Chains",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "5PdgIAHzwDvTZRjIGSQGtN",
+        "name": "Unplugged",
+        "releaseDate": "1996-07-29",
+        "releaseYear": "1996"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273f2b6bebda774909d71e0f796",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851f2b6bebda774909d71e0f796",
       "durationMs": 223266,
       "durationFormatted": "3:43",
-      "previewUrl": "https://p.scdn.co/mp3-preview/1de2d3842926b886ad871926983074acc57953a9",
       "spotifyUrl": "https://open.spotify.com/track/7etojJg0JsetC3fSVpU3tX",
-      "uri": "spotify:track:7etojJg0JsetC3fSVpU3tX"
+      "uri": "spotify:track:7etojJg0JsetC3fSVpU3tX",
+      "addedAt": "2024-06-25T10:53:03Z",
+      "addedDate": "2024-06-25"
     },
     {
       "id": "7ndelVxF4Y8K6xg8WXUVMV",
       "name": "I Alone",
       "artists": [
         {
+          "id": "6eoJpTIlcuxJNjV5fDzDJH",
           "name": "Live"
         }
       ],
       "artistNames": "Live",
       "album": {
-        "name": "The very Best Of MTV Unplugged VOL1,2,3.",
-        "releaseYear": ""
+        "id": "3XbMeJ9zrtH806HuHWkZF2",
+        "name": "Throwing Copper",
+        "releaseDate": "1994-01-01",
+        "releaseYear": "1994"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273cf4c914bea5aba3e3066595a",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851cf4c914bea5aba3e3066595a",
       "durationMs": 231688,
       "durationFormatted": "3:51",
-      "previewUrl": "https://p.scdn.co/mp3-preview/8bc9c461c2c7eecec182883daacaf0ce7e0112bb",
       "spotifyUrl": "https://open.spotify.com/track/7ndelVxF4Y8K6xg8WXUVMV",
-      "uri": "spotify:track:7ndelVxF4Y8K6xg8WXUVMV"
+      "uri": "spotify:track:7ndelVxF4Y8K6xg8WXUVMV",
+      "addedAt": "2024-06-25T10:53:37Z",
+      "addedDate": "2024-06-25"
     }
   ]
 }

@@ -8,11 +8,11 @@
   "images": [
     {
       "height": null,
-      "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
+      "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
       "width": null
     }
   ],
-  "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
+  "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
   "owner": "MAFE 06",
   "spotifyUrl": "https://open.spotify.com/playlist/0CuGMaOjKOoGRYeJrCzPw5",
   "uri": "spotify:playlist:0CuGMaOjKOoGRYeJrCzPw5",
@@ -22,1701 +22,2289 @@
       "name": "Somebody That I Used To Know",
       "artists": [
         {
-          "name": "Gotye, Kimbra"
+          "id": "2AsusXITU8P25dlRNhcAbG",
+          "name": "Gotye"
+        },
+        {
+          "id": "6hk7Yq1DU9QcCCrz9uc0Ti",
+          "name": "Kimbra"
         }
       ],
-      "artistNames": "Gotye, Kimbra",
+      "artistNames": "Gotye, Kimbra",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "4G2rJNhsKOE6iHgtUqZ0Ye",
+        "name": "Making Mirrors",
+        "releaseDate": "2011-01-01",
+        "releaseYear": "2011"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2738ac5768205ad97df3f4f4c0e",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048518ac5768205ad97df3f4f4c0e",
       "durationMs": 244884,
       "durationFormatted": "4:04",
-      "previewUrl": "https://p.scdn.co/mp3-preview/d125c2d009d8388e01078361811e910f71966746",
       "spotifyUrl": "https://open.spotify.com/track/1qDrWA6lyx8cLECdZE7TV7",
-      "uri": "spotify:track:1qDrWA6lyx8cLECdZE7TV7"
+      "uri": "spotify:track:1qDrWA6lyx8cLECdZE7TV7",
+      "addedAt": "2024-07-25T21:50:33Z",
+      "addedDate": "2024-07-25"
     },
     {
       "id": "2d22c2vWbXxtm7QjxwP3IT",
       "name": "Morning - Live",
       "artists": [
         {
+          "id": "3tQx1LPXbsYjE9VwN1Peaa",
           "name": "Marc E. Bassy"
         }
       ],
       "artistNames": "Marc E. Bassy",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "21SSuCOiJ5372NqyNYFuJk",
+        "name": "Morning (Live)",
+        "releaseDate": "2026-11-13",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273ede43b93237b59b658ed560b",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851ede43b93237b59b658ed560b",
       "durationMs": 208269,
       "durationFormatted": "3:28",
-      "previewUrl": "https://p.scdn.co/mp3-preview/c4bd0ab566e210fffe547721258a576d127b3903",
       "spotifyUrl": "https://open.spotify.com/track/2d22c2vWbXxtm7QjxwP3IT",
-      "uri": "spotify:track:2d22c2vWbXxtm7QjxwP3IT"
+      "uri": "spotify:track:2d22c2vWbXxtm7QjxwP3IT",
+      "addedAt": "2026-11-13T16:02:59Z",
+      "addedDate": "2026-11-13"
     },
     {
       "id": "1jitlWJElKJ10yt3dKN9Xv",
       "name": "Báilame",
       "artists": [
         {
-          "name": "Reywil Alexander, Stidlmusic"
+          "id": "1ULs4RG7vSXsSF8gbFQBEc",
+          "name": "Reywil Alexander"
+        },
+        {
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
+          "name": "Stidlmusic"
         }
       ],
-      "artistNames": "Reywil Alexander, Stidlmusic",
+      "artistNames": "Reywil Alexander, Stidlmusic",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "0K6qy4RV0fE38j8PJC3PdJ",
+        "name": "El De Tus Fantasias",
+        "releaseDate": "2024-01-13",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27302d09a11b7d0381a1bb8fb0c",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485102d09a11b7d0381a1bb8fb0c",
       "durationMs": 200869,
       "durationFormatted": "3:20",
-      "previewUrl": "https://p.scdn.co/mp3-preview/56d082c11a657d5825e56f9c2718a94e7541765e",
       "spotifyUrl": "https://open.spotify.com/track/1jitlWJElKJ10yt3dKN9Xv",
-      "uri": "spotify:track:1jitlWJElKJ10yt3dKN9Xv"
+      "uri": "spotify:track:1jitlWJElKJ10yt3dKN9Xv",
+      "addedAt": "2024-09-13T14:04:07Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "6UXIIouX9xDWhkHQxWRfKZ",
       "name": "Dairy Queen Parking Lot",
       "artists": [
         {
+          "id": "06tlUDQ810M5DKdRB4GL9F",
           "name": "The Whitt Brothers and Her"
         }
       ],
       "artistNames": "The Whitt Brothers and Her",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "4lr0t9vfiEgkRVm6yTPaWd",
+        "name": "Dairy Queen Parking Lot",
+        "releaseDate": "2026-04-23",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2731a85be673154b2839eacaa4e",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048511a85be673154b2839eacaa4e",
       "durationMs": 228995,
       "durationFormatted": "3:48",
-      "previewUrl": "https://p.scdn.co/mp3-preview/1d97a8e7bb712957995b7dc9d6d39a4e32850f1a",
       "spotifyUrl": "https://open.spotify.com/track/6UXIIouX9xDWhkHQxWRfKZ",
-      "uri": "spotify:track:6UXIIouX9xDWhkHQxWRfKZ"
+      "uri": "spotify:track:6UXIIouX9xDWhkHQxWRfKZ",
+      "addedAt": "2026-11-20T14:52:54Z",
+      "addedDate": "2026-11-20"
     },
     {
       "id": "30Ibd8DfBVvHriUOdJPpHA",
       "name": "Otra Noche - Remix",
       "artists": [
         {
-          "name": "Norci Morales, Reywil Alexander, Stidlmusic"
+          "id": "6FvOeMMM4g8hr3fixOV5mh",
+          "name": "Norci Morales"
+        },
+        {
+          "id": "1ULs4RG7vSXsSF8gbFQBEc",
+          "name": "Reywil Alexander"
+        },
+        {
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
+          "name": "Stidlmusic"
         }
       ],
-      "artistNames": "Norci Morales, Reywil Alexander, Stidlmusic",
+      "artistNames": "Norci Morales, Reywil Alexander, Stidlmusic",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "0YgFoaQSThJIjdjcgX5Zbh",
+        "name": "¡Ya Tú Sabe' Cómo Va!",
+        "releaseDate": "2024-01-09",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273de12fa65b1a006c37de5cd59",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851de12fa65b1a006c37de5cd59",
       "durationMs": 181395,
       "durationFormatted": "3:01",
-      "previewUrl": "https://p.scdn.co/mp3-preview/cbf3768a8f3adeb9bd40cffb70905f2489f193ce",
       "spotifyUrl": "https://open.spotify.com/track/30Ibd8DfBVvHriUOdJPpHA",
-      "uri": "spotify:track:30Ibd8DfBVvHriUOdJPpHA"
+      "uri": "spotify:track:30Ibd8DfBVvHriUOdJPpHA",
+      "addedAt": "2026-06-16T20:08:48Z",
+      "addedDate": "2026-06-16"
     },
     {
       "id": "2EDJkuEd5tvxSAPiXCHACe",
       "name": "Somebody That I Used To Know - 4FRNT Remix",
       "artists": [
         {
-          "name": "4FRNT, Gotye, Kimbra"
+          "id": "1S8wMSqZTtMPWdwEnqCci0",
+          "name": "4FRNT"
+        },
+        {
+          "id": "2AsusXITU8P25dlRNhcAbG",
+          "name": "Gotye"
+        },
+        {
+          "id": "6hk7Yq1DU9QcCCrz9uc0Ti",
+          "name": "Kimbra"
         }
       ],
-      "artistNames": "4FRNT, Gotye, Kimbra",
+      "artistNames": "4FRNT, Gotye, Kimbra",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "4DeBuxcFGZxupZ9uUBgxp9",
+        "name": "Somebody That I Used To Know (Remixes)",
+        "releaseDate": "2012-01-01",
+        "releaseYear": "2012"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273e72715688f633bf309ce1142",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851e72715688f633bf309ce1142",
       "durationMs": 318052,
       "durationFormatted": "5:18",
-      "previewUrl": "https://p.scdn.co/mp3-preview/d47de45dad8e11cd70968da07b8d4b1781d952f6",
       "spotifyUrl": "https://open.spotify.com/track/2EDJkuEd5tvxSAPiXCHACe",
-      "uri": "spotify:track:2EDJkuEd5tvxSAPiXCHACe"
+      "uri": "spotify:track:2EDJkuEd5tvxSAPiXCHACe",
+      "addedAt": "2024-09-13T14:01:41Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "2Ue6u9y5CCF7UbL360vnv1",
       "name": "Wild Horses",
       "artists": [
         {
+          "id": "3vb0Kjs5hzGtOu21pBA6aN",
           "name": "Adam Ryder Americana"
         }
       ],
       "artistNames": "Adam Ryder Americana",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "2fBU3wPH2Lqe9pvA9zQtiz",
+        "name": "Built For The Long Haul",
+        "releaseDate": "2026-11-03",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27323957650fb4a4da92a802b9b",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485123957650fb4a4da92a802b9b",
       "durationMs": 214760,
       "durationFormatted": "3:34",
-      "previewUrl": "https://p.scdn.co/mp3-preview/7d81a24d747ddf1908fcba66d0d0578b2ae85a10",
       "spotifyUrl": "https://open.spotify.com/track/2Ue6u9y5CCF7UbL360vnv1",
-      "uri": "spotify:track:2Ue6u9y5CCF7UbL360vnv1"
+      "uri": "spotify:track:2Ue6u9y5CCF7UbL360vnv1",
+      "addedAt": "2026-12-04T22:08:40Z",
+      "addedDate": "2026-12-04"
     },
     {
       "id": "5qQRCOGEDEggAE54ZJCFfq",
       "name": "Me Supere",
       "artists": [
         {
-          "name": "Reywil Alexander, Stidlmusic"
+          "id": "1ULs4RG7vSXsSF8gbFQBEc",
+          "name": "Reywil Alexander"
+        },
+        {
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
+          "name": "Stidlmusic"
         }
       ],
-      "artistNames": "Reywil Alexander, Stidlmusic",
+      "artistNames": "Reywil Alexander, Stidlmusic",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "0K6qy4RV0fE38j8PJC3PdJ",
+        "name": "El De Tus Fantasias",
+        "releaseDate": "2024-01-13",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27302d09a11b7d0381a1bb8fb0c",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485102d09a11b7d0381a1bb8fb0c",
       "durationMs": 189130,
       "durationFormatted": "3:09",
-      "previewUrl": "https://p.scdn.co/mp3-preview/eee71c5817650743748ac7df3a8a6025cb963e47",
       "spotifyUrl": "https://open.spotify.com/track/5qQRCOGEDEggAE54ZJCFfq",
-      "uri": "spotify:track:5qQRCOGEDEggAE54ZJCFfq"
+      "uri": "spotify:track:5qQRCOGEDEggAE54ZJCFfq",
+      "addedAt": "2024-09-13T14:04:07Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "2UP6LiNL3Z70AJL7dZRe1W",
       "name": "Eyes Wide Open - Cornelius Remix",
       "artists": [
         {
-          "name": "Gotye, Keigo Oyamada"
+          "id": "2AsusXITU8P25dlRNhcAbG",
+          "name": "Gotye"
+        },
+        {
+          "id": "5bAcPMClMAW0vz2YZKNqkv",
+          "name": "Keigo Oyamada"
         }
       ],
-      "artistNames": "Gotye, Keigo Oyamada",
+      "artistNames": "Gotye, Keigo Oyamada",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "7acbwaungchNk3b326M05Q",
+        "name": "Eyes Wide Open (Remixes)",
+        "releaseDate": "2012-01-01",
+        "releaseYear": "2012"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273ad2413a3d377d831b73f9cbd",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851ad2413a3d377d831b73f9cbd",
       "durationMs": 223461,
       "durationFormatted": "3:43",
-      "previewUrl": "https://p.scdn.co/mp3-preview/cecdcf4f652e3477f11b750c6b6f84fffb0443f8",
       "spotifyUrl": "https://open.spotify.com/track/2UP6LiNL3Z70AJL7dZRe1W",
-      "uri": "spotify:track:2UP6LiNL3Z70AJL7dZRe1W"
+      "uri": "spotify:track:2UP6LiNL3Z70AJL7dZRe1W",
+      "addedAt": "2024-09-13T14:01:44Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "0agQ9vIV7NP4dntGKLcCXO",
       "name": "Somebody (2024)",
       "artists": [
         {
-          "name": "Gotye, FISHER, Chris Lake, Kimbra, Sante Sansone"
+          "id": "2AsusXITU8P25dlRNhcAbG",
+          "name": "Gotye"
+        },
+        {
+          "id": "1VJ0briNOlXRtJUAzoUJdt",
+          "name": "FISHER"
+        },
+        {
+          "id": "5Igpc9iLZ3YGtKeYfSrrOE",
+          "name": "Chris Lake"
+        },
+        {
+          "id": "6hk7Yq1DU9QcCCrz9uc0Ti",
+          "name": "Kimbra"
+        },
+        {
+          "id": "5fAwPpS78sokZdpktoSUE8",
+          "name": "Sante Sansone"
         }
       ],
-      "artistNames": "Gotye, FISHER, Chris Lake, Kimbra, Sante Sansone",
+      "artistNames": "Gotye, FISHER, Chris Lake, Kimbra, Sante Sansone",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "5eKQYtDqVmrHPZoKHG1LlH",
+        "name": "Somebody (2024)",
+        "releaseDate": "2024-02-09",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273decbf9beecb3cb749ce3a2e2",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851decbf9beecb3cb749ce3a2e2",
       "durationMs": 153518,
       "durationFormatted": "2:33",
-      "previewUrl": "https://p.scdn.co/mp3-preview/84e41be344cbbda874dcfcc803a6f39f156e9fc2",
       "spotifyUrl": "https://open.spotify.com/track/0agQ9vIV7NP4dntGKLcCXO",
-      "uri": "spotify:track:0agQ9vIV7NP4dntGKLcCXO"
+      "uri": "spotify:track:0agQ9vIV7NP4dntGKLcCXO",
+      "addedAt": "2024-07-25T21:50:34Z",
+      "addedDate": "2024-07-25"
     },
     {
       "id": "7IJWm0ljiR1rMGKrTl7s2w",
       "name": "Hearts A Mess (Live at The Songroom)",
       "artists": [
         {
-          "name": "Monty Cotton, The Basics, Gotye"
+          "id": "00BWsCgHsSw4y4YkKnfjlx",
+          "name": "Monty Cotton"
+        },
+        {
+          "id": "1jKmSnJU1nki6a6uHUSaPe",
+          "name": "The Basics"
+        },
+        {
+          "id": "2AsusXITU8P25dlRNhcAbG",
+          "name": "Gotye"
         }
       ],
-      "artistNames": "Monty Cotton, The Basics, Gotye",
+      "artistNames": "Monty Cotton, The Basics, Gotye",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "0UqiDpppceG96nRy6vmKQw",
+        "name": "Live at The Songroom S02e09",
+        "releaseDate": "2020-07-03",
+        "releaseYear": "2020"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273d601c396b2411e4c3d097d13",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851d601c396b2411e4c3d097d13",
       "durationMs": 279164,
       "durationFormatted": "4:39",
-      "previewUrl": "https://p.scdn.co/mp3-preview/42b0950badaf5fb7320dd0c212a785bcbe5e2f68",
       "spotifyUrl": "https://open.spotify.com/track/7IJWm0ljiR1rMGKrTl7s2w",
-      "uri": "spotify:track:7IJWm0ljiR1rMGKrTl7s2w"
+      "uri": "spotify:track:7IJWm0ljiR1rMGKrTl7s2w",
+      "addedAt": "2026-01-08T16:52:15Z",
+      "addedDate": "2026-01-08"
     },
     {
       "id": "5M4oMstH9c86pOMQYLZ3jX",
       "name": "Somebody That I Used To Know - Dan Aux Remix",
       "artists": [
         {
-          "name": "Dan Aux, Gotye, Kimbra"
+          "id": "16ZhfkSN82AmrB3Uiso6RK",
+          "name": "Dan Aux"
+        },
+        {
+          "id": "2AsusXITU8P25dlRNhcAbG",
+          "name": "Gotye"
+        },
+        {
+          "id": "6hk7Yq1DU9QcCCrz9uc0Ti",
+          "name": "Kimbra"
         }
       ],
-      "artistNames": "Dan Aux, Gotye, Kimbra",
+      "artistNames": "Dan Aux, Gotye, Kimbra",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "4DeBuxcFGZxupZ9uUBgxp9",
+        "name": "Somebody That I Used To Know (Remixes)",
+        "releaseDate": "2012-01-01",
+        "releaseYear": "2012"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273e72715688f633bf309ce1142",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851e72715688f633bf309ce1142",
       "durationMs": 294883,
       "durationFormatted": "4:54",
-      "previewUrl": "https://p.scdn.co/mp3-preview/bf77856edfb51337cdaefa37dbe8c69f5f2c5a78",
       "spotifyUrl": "https://open.spotify.com/track/5M4oMstH9c86pOMQYLZ3jX",
-      "uri": "spotify:track:5M4oMstH9c86pOMQYLZ3jX"
+      "uri": "spotify:track:5M4oMstH9c86pOMQYLZ3jX",
+      "addedAt": "2024-09-13T14:01:41Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "3QDgK6DSMz9QniOa8MLpn6",
       "name": "Revolution in Whisper",
       "artists": [
         {
+          "id": "6fB7andkU3TFEw4Bzfdlpc",
           "name": "Ghstflsh"
         }
       ],
       "artistNames": "Ghstflsh",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "0cdmsNLlRdIGfXfei6HpC6",
+        "name": "Revolution in Whisper",
+        "releaseDate": "2026-11-05",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27337538ab636ee161f70907c16",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485137538ab636ee161f70907c16",
       "durationMs": 233164,
       "durationFormatted": "3:53",
-      "previewUrl": "https://p.scdn.co/mp3-preview/362ffd124acabb48438e61c3e049fe5ebe4af3c3",
       "spotifyUrl": "https://open.spotify.com/track/3QDgK6DSMz9QniOa8MLpn6",
-      "uri": "spotify:track:3QDgK6DSMz9QniOa8MLpn6"
+      "uri": "spotify:track:3QDgK6DSMz9QniOa8MLpn6",
+      "addedAt": "2026-12-04T13:41:30Z",
+      "addedDate": "2026-12-04"
     },
     {
       "id": "0UtSCr8KqKDGhwHmsnrIwH",
       "name": "De Revista",
       "artists": [
         {
-          "name": "Reywil Alexander, Stidlmusic"
+          "id": "1ULs4RG7vSXsSF8gbFQBEc",
+          "name": "Reywil Alexander"
+        },
+        {
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
+          "name": "Stidlmusic"
         }
       ],
-      "artistNames": "Reywil Alexander, Stidlmusic",
+      "artistNames": "Reywil Alexander, Stidlmusic",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "0K6qy4RV0fE38j8PJC3PdJ",
+        "name": "El De Tus Fantasias",
+        "releaseDate": "2024-01-13",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27302d09a11b7d0381a1bb8fb0c",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485102d09a11b7d0381a1bb8fb0c",
       "durationMs": 177446,
       "durationFormatted": "2:57",
-      "previewUrl": "https://p.scdn.co/mp3-preview/aad54fded476946e3977e01ad0ea36d2908b599e",
       "spotifyUrl": "https://open.spotify.com/track/0UtSCr8KqKDGhwHmsnrIwH",
-      "uri": "spotify:track:0UtSCr8KqKDGhwHmsnrIwH"
+      "uri": "spotify:track:0UtSCr8KqKDGhwHmsnrIwH",
+      "addedAt": "2024-09-13T14:04:07Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "66Ln5gw710WLRCnKstrE2e",
       "name": "Somebody That I Used To Know - Faux Pas Remix",
       "artists": [
         {
-          "name": "Faux Pas, Gotye, Kimbra"
+          "id": "1Y2wWKBOulg73p1dGAIgfY",
+          "name": "Faux Pas"
+        },
+        {
+          "id": "2AsusXITU8P25dlRNhcAbG",
+          "name": "Gotye"
+        },
+        {
+          "id": "6hk7Yq1DU9QcCCrz9uc0Ti",
+          "name": "Kimbra"
         }
       ],
-      "artistNames": "Faux Pas, Gotye, Kimbra",
+      "artistNames": "Faux Pas, Gotye, Kimbra",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "4DeBuxcFGZxupZ9uUBgxp9",
+        "name": "Somebody That I Used To Know (Remixes)",
+        "releaseDate": "2012-01-01",
+        "releaseYear": "2012"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273e72715688f633bf309ce1142",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851e72715688f633bf309ce1142",
       "durationMs": 239000,
       "durationFormatted": "3:59",
-      "previewUrl": "https://p.scdn.co/mp3-preview/b68b9bd31c11cd1771a3732d164584b2d83ec7d2",
       "spotifyUrl": "https://open.spotify.com/track/66Ln5gw710WLRCnKstrE2e",
-      "uri": "spotify:track:66Ln5gw710WLRCnKstrE2e"
+      "uri": "spotify:track:66Ln5gw710WLRCnKstrE2e",
+      "addedAt": "2024-09-13T14:01:41Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "33I0daJjUGJQNsV3ZbnncM",
       "name": "Eyes Wide Open - Tanlines Remix",
       "artists": [
         {
-          "name": "Gotye, Tanlines"
+          "id": "2AsusXITU8P25dlRNhcAbG",
+          "name": "Gotye"
+        },
+        {
+          "id": "7pW390CJdmhakvtcGZIqGP",
+          "name": "Tanlines"
         }
       ],
-      "artistNames": "Gotye, Tanlines",
+      "artistNames": "Gotye, Tanlines",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "7acbwaungchNk3b326M05Q",
+        "name": "Eyes Wide Open (Remixes)",
+        "releaseDate": "2012-01-01",
+        "releaseYear": "2012"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273ad2413a3d377d831b73f9cbd",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851ad2413a3d377d831b73f9cbd",
       "durationMs": 202406,
       "durationFormatted": "3:22",
-      "previewUrl": "https://p.scdn.co/mp3-preview/d798d37eaa9e01a5c73d39107be694720b9c4f36",
       "spotifyUrl": "https://open.spotify.com/track/33I0daJjUGJQNsV3ZbnncM",
-      "uri": "spotify:track:33I0daJjUGJQNsV3ZbnncM"
+      "uri": "spotify:track:33I0daJjUGJQNsV3ZbnncM",
+      "addedAt": "2024-09-13T14:01:44Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "2oRdWoPI6XMyYYVWVqpuY8",
       "name": "Nothing Ever Stays",
       "artists": [
         {
+          "id": "6gZ54bBSr5CU9BVjD1DLEI",
           "name": "OVyre"
         }
       ],
       "artistNames": "OVyre",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "1YCqKExJbHlFzbjm9h94hE",
+        "name": "NEON GHOSTS",
+        "releaseDate": "2026-07-18",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273d54900874a7ce4af3d3f2ac1",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851d54900874a7ce4af3d3f2ac1",
       "durationMs": 224280,
       "durationFormatted": "3:44",
-      "previewUrl": "https://p.scdn.co/mp3-preview/fffca0b0751113ff50bbb460178c6e7eefa4058d",
       "spotifyUrl": "https://open.spotify.com/track/2oRdWoPI6XMyYYVWVqpuY8",
-      "uri": "spotify:track:2oRdWoPI6XMyYYVWVqpuY8"
+      "uri": "spotify:track:2oRdWoPI6XMyYYVWVqpuY8",
+      "addedAt": "2026-11-21T12:56:58Z",
+      "addedDate": "2026-11-21"
     },
     {
       "id": "5yxiUxWYuIoZjLdZgAPygR",
       "name": "Sol, Playa Y Arena",
       "artists": [
         {
-          "name": "Reywil Alexander, Norci Morales, Stidlmusic"
+          "id": "1ULs4RG7vSXsSF8gbFQBEc",
+          "name": "Reywil Alexander"
+        },
+        {
+          "id": "6FvOeMMM4g8hr3fixOV5mh",
+          "name": "Norci Morales"
+        },
+        {
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
+          "name": "Stidlmusic"
         }
       ],
-      "artistNames": "Reywil Alexander, Norci Morales, Stidlmusic",
+      "artistNames": "Reywil Alexander, Norci Morales, Stidlmusic",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "0K6qy4RV0fE38j8PJC3PdJ",
+        "name": "El De Tus Fantasias",
+        "releaseDate": "2024-01-13",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27302d09a11b7d0381a1bb8fb0c",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485102d09a11b7d0381a1bb8fb0c",
       "durationMs": 285211,
       "durationFormatted": "4:45",
-      "previewUrl": "https://p.scdn.co/mp3-preview/f3d7991c677d752a33f949230746b89a36e86e1c",
       "spotifyUrl": "https://open.spotify.com/track/5yxiUxWYuIoZjLdZgAPygR",
-      "uri": "spotify:track:5yxiUxWYuIoZjLdZgAPygR"
+      "uri": "spotify:track:5yxiUxWYuIoZjLdZgAPygR",
+      "addedAt": "2024-09-13T14:04:07Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "3neTp2db8L6qXnWtIROIjj",
       "name": "Eyes Wide Open - Alien Delon Remix",
       "artists": [
         {
-          "name": "Gotye, Alien Delon"
+          "id": "2AsusXITU8P25dlRNhcAbG",
+          "name": "Gotye"
+        },
+        {
+          "id": "5aZ9TEDXjPPvhWPqVGpp1q",
+          "name": "Alien Delon"
         }
       ],
-      "artistNames": "Gotye, Alien Delon",
+      "artistNames": "Gotye, Alien Delon",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "7acbwaungchNk3b326M05Q",
+        "name": "Eyes Wide Open (Remixes)",
+        "releaseDate": "2012-01-01",
+        "releaseYear": "2012"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273ad2413a3d377d831b73f9cbd",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851ad2413a3d377d831b73f9cbd",
       "durationMs": 351447,
       "durationFormatted": "5:51",
-      "previewUrl": "https://p.scdn.co/mp3-preview/aa3e3917a0f0672e355768b534943947a1279228",
       "spotifyUrl": "https://open.spotify.com/track/3neTp2db8L6qXnWtIROIjj",
-      "uri": "spotify:track:3neTp2db8L6qXnWtIROIjj"
+      "uri": "spotify:track:3neTp2db8L6qXnWtIROIjj",
+      "addedAt": "2024-09-13T14:01:44Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "0EGzRP5en0gxZjXTdA8CbA",
       "name": "Irresistible and irresponsible",
       "artists": [
         {
+          "id": "5soSqlhJcOSSepRKJJajjX",
           "name": "Andarnio dj"
         }
       ],
       "artistNames": "Andarnio dj",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "7jyrR5mIyLvwMMqRl9o23p",
+        "name": "Irresistible and irresponsible",
+        "releaseDate": "2026-11-16",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27372390f499e76fd1e0510e615",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485172390f499e76fd1e0510e615",
       "durationMs": 209555,
       "durationFormatted": "3:29",
-      "previewUrl": "https://p.scdn.co/mp3-preview/db497427b1aba45337cf1ce1975b84785ed5f0ff",
       "spotifyUrl": "https://open.spotify.com/track/0EGzRP5en0gxZjXTdA8CbA",
-      "uri": "spotify:track:0EGzRP5en0gxZjXTdA8CbA"
+      "uri": "spotify:track:0EGzRP5en0gxZjXTdA8CbA",
+      "addedAt": "2026-11-18T13:15:12Z",
+      "addedDate": "2026-11-18"
     },
     {
       "id": "0LbA2OXF3g21WO3vDPwHmC",
       "name": "Enero En Nueva York",
       "artists": [
         {
-          "name": "Reywil Alexander, Norci Morales, Stidlmusic"
+          "id": "1ULs4RG7vSXsSF8gbFQBEc",
+          "name": "Reywil Alexander"
+        },
+        {
+          "id": "6FvOeMMM4g8hr3fixOV5mh",
+          "name": "Norci Morales"
+        },
+        {
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
+          "name": "Stidlmusic"
         }
       ],
-      "artistNames": "Reywil Alexander, Norci Morales, Stidlmusic",
+      "artistNames": "Reywil Alexander, Norci Morales, Stidlmusic",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "1CO8uVi3XSwZX3rt7Hzg5h",
+        "name": "Enero En Nueva York",
+        "releaseDate": "2024-08-09",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2737a17e0defbfebf57348be9a7",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048517a17e0defbfebf57348be9a7",
       "durationMs": 170930,
       "durationFormatted": "2:50",
-      "previewUrl": "https://p.scdn.co/mp3-preview/1cbd006746d6a47d4ffc5474c006cab420c53a5b",
       "spotifyUrl": "https://open.spotify.com/track/0LbA2OXF3g21WO3vDPwHmC",
-      "uri": "spotify:track:0LbA2OXF3g21WO3vDPwHmC"
+      "uri": "spotify:track:0LbA2OXF3g21WO3vDPwHmC",
+      "addedAt": "2026-06-17T02:33:21Z",
+      "addedDate": "2026-06-17"
     },
     {
       "id": "5I1P5imSqhKzzvzT1ANYo7",
       "name": "In Case You Didn't Know",
       "artists": [
         {
+          "id": "0HbgMMqF4aX360PDtShYe2",
           "name": "Kiah Rogers"
         }
       ],
       "artistNames": "Kiah Rogers",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "3YMetSDr93ziAvTd9dB22x",
+        "name": "In Case You Didn't Know",
+        "releaseDate": "2026-11-08",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273eb43c71612419fb11c73c52f",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851eb43c71612419fb11c73c52f",
       "durationMs": 124421,
       "durationFormatted": "2:04",
-      "previewUrl": "https://p.scdn.co/mp3-preview/ccdd70b4d8c61096e411a99e35c0fdbd6a98fa7d",
       "spotifyUrl": "https://open.spotify.com/track/5I1P5imSqhKzzvzT1ANYo7",
-      "uri": "spotify:track:5I1P5imSqhKzzvzT1ANYo7"
+      "uri": "spotify:track:5I1P5imSqhKzzvzT1ANYo7",
+      "addedAt": "2026-11-20T14:47:14Z",
+      "addedDate": "2026-11-20"
     },
     {
       "id": "04t0G1yf4nVc5qxTb8ASQu",
       "name": "Mi Peor Error",
       "artists": [
         {
-          "name": "Norci Morales, Stidlmusic"
+          "id": "6FvOeMMM4g8hr3fixOV5mh",
+          "name": "Norci Morales"
+        },
+        {
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
+          "name": "Stidlmusic"
         }
       ],
-      "artistNames": "Norci Morales, Stidlmusic",
+      "artistNames": "Norci Morales, Stidlmusic",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "2z956U4CQEWy4cyVGgWhFh",
+        "name": "Mi Peor Error",
+        "releaseDate": "2024-08-02",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2734baed8c43470998cc9bf95ed",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048514baed8c43470998cc9bf95ed",
       "durationMs": 163571,
       "durationFormatted": "2:43",
-      "previewUrl": "https://p.scdn.co/mp3-preview/e8fb041b8dae9d78e7c06ce2eafae9e3021d37a5",
       "spotifyUrl": "https://open.spotify.com/track/04t0G1yf4nVc5qxTb8ASQu",
-      "uri": "spotify:track:04t0G1yf4nVc5qxTb8ASQu"
+      "uri": "spotify:track:04t0G1yf4nVc5qxTb8ASQu",
+      "addedAt": "2026-06-17T02:33:30Z",
+      "addedDate": "2026-06-17"
     },
     {
       "id": "7tF0g57CG25Ew3GX7wa67l",
       "name": "Smoke And Mirrors",
       "artists": [
         {
+          "id": "2AsusXITU8P25dlRNhcAbG",
           "name": "Gotye"
         }
       ],
       "artistNames": "Gotye",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "4G2rJNhsKOE6iHgtUqZ0Ye",
+        "name": "Making Mirrors",
+        "releaseDate": "2011-01-01",
+        "releaseYear": "2011"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2738ac5768205ad97df3f4f4c0e",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048518ac5768205ad97df3f4f4c0e",
       "durationMs": 313185,
       "durationFormatted": "5:13",
-      "previewUrl": "https://p.scdn.co/mp3-preview/777ab33db3089e0f843ead440ac1ad96e32f43f1",
       "spotifyUrl": "https://open.spotify.com/track/7tF0g57CG25Ew3GX7wa67l",
-      "uri": "spotify:track:7tF0g57CG25Ew3GX7wa67l"
+      "uri": "spotify:track:7tF0g57CG25Ew3GX7wa67l",
+      "addedAt": "2024-09-13T14:02:02Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "50hdV9WQSJisIpDRvyYWMf",
       "name": "i don't know if i want to be friends",
       "artists": [
         {
+          "id": "4UEYNHoYh7N7WDvJFtfMVb",
           "name": "eddie"
         }
       ],
       "artistNames": "eddie",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "2r2KqujoAs4BqgjvyxR6L0",
+        "name": "i don't know if i want to be friends",
+        "releaseDate": "2026-11-06",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27368385596f6d6e46ba39330ed",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485168385596f6d6e46ba39330ed",
       "durationMs": 231989,
       "durationFormatted": "3:51",
-      "previewUrl": "https://p.scdn.co/mp3-preview/b6479c912200db961c6b5550cd5e4269a96d2091",
       "spotifyUrl": "https://open.spotify.com/track/50hdV9WQSJisIpDRvyYWMf",
-      "uri": "spotify:track:50hdV9WQSJisIpDRvyYWMf"
+      "uri": "spotify:track:50hdV9WQSJisIpDRvyYWMf",
+      "addedAt": "2026-11-18T14:10:19Z",
+      "addedDate": "2026-11-18"
     },
     {
       "id": "5aDdG6MrOtxPiuPejIgj6F",
       "name": "El Ganador",
       "artists": [
         {
-          "name": "Norci Morales, Stidlmusic"
+          "id": "6FvOeMMM4g8hr3fixOV5mh",
+          "name": "Norci Morales"
+        },
+        {
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
+          "name": "Stidlmusic"
         }
       ],
-      "artistNames": "Norci Morales, Stidlmusic",
+      "artistNames": "Norci Morales, Stidlmusic",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "1rKDgVZ6l3Lb209onIIKFX",
+        "name": "¡Ya Tú Sabe' cómo Va!",
+        "releaseDate": "2024-01-09",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730d598eae32721822e1c6b7c2",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510d598eae32721822e1c6b7c2",
       "durationMs": 202666,
       "durationFormatted": "3:22",
-      "previewUrl": "https://p.scdn.co/mp3-preview/cbfa3e2e8f2b88a4ea3bde86d3641c772ee3d47b",
       "spotifyUrl": "https://open.spotify.com/track/5aDdG6MrOtxPiuPejIgj6F",
-      "uri": "spotify:track:5aDdG6MrOtxPiuPejIgj6F"
+      "uri": "spotify:track:5aDdG6MrOtxPiuPejIgj6F",
+      "addedAt": "2024-09-13T14:04:02Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "6dyXsCRtHY5e5cJMW9vajP",
       "name": "Shattered Grid",
       "artists": [
         {
+          "id": "1dv7kl0bDhajnaMnJgQEr9",
           "name": "Shattered Grid"
         }
       ],
       "artistNames": "Shattered Grid",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "5fb0bmLDScN9jo1MA1jS0v",
+        "name": "Shattered Grid",
+        "releaseDate": "2026-11-12",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732fda80e2cee2cfba21ae975a",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048512fda80e2cee2cfba21ae975a",
       "durationMs": 210800,
       "durationFormatted": "3:30",
-      "previewUrl": "https://p.scdn.co/mp3-preview/e86cc8e4cbc38994aa09fd055889ca40d29220b7",
       "spotifyUrl": "https://open.spotify.com/track/6dyXsCRtHY5e5cJMW9vajP",
-      "uri": "spotify:track:6dyXsCRtHY5e5cJMW9vajP"
+      "uri": "spotify:track:6dyXsCRtHY5e5cJMW9vajP",
+      "addedAt": "2026-11-17T22:46:03Z",
+      "addedDate": "2026-11-17"
     },
     {
       "id": "0nwi5cJKDYDGzXPrK1lzTO",
       "name": "Otra Noche",
       "artists": [
         {
-          "name": "Norci Morales, Stidlmusic"
+          "id": "6FvOeMMM4g8hr3fixOV5mh",
+          "name": "Norci Morales"
+        },
+        {
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
+          "name": "Stidlmusic"
         }
       ],
-      "artistNames": "Norci Morales, Stidlmusic",
+      "artistNames": "Norci Morales, Stidlmusic",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "1rKDgVZ6l3Lb209onIIKFX",
+        "name": "¡Ya Tú Sabe' cómo Va!",
+        "releaseDate": "2024-01-09",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730d598eae32721822e1c6b7c2",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510d598eae32721822e1c6b7c2",
       "durationMs": 180009,
       "durationFormatted": "3:00",
-      "previewUrl": "https://p.scdn.co/mp3-preview/3de892cc2c43eec1fbc73234c31a4ef93e8ffb0e",
       "spotifyUrl": "https://open.spotify.com/track/0nwi5cJKDYDGzXPrK1lzTO",
-      "uri": "spotify:track:0nwi5cJKDYDGzXPrK1lzTO"
+      "uri": "spotify:track:0nwi5cJKDYDGzXPrK1lzTO",
+      "addedAt": "2024-09-13T14:04:02Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "0KBJnzUxJc1tN5rB3OZoPt",
       "name": "State Of The Art",
       "artists": [
         {
+          "id": "2AsusXITU8P25dlRNhcAbG",
           "name": "Gotye"
         }
       ],
       "artistNames": "Gotye",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "4G2rJNhsKOE6iHgtUqZ0Ye",
+        "name": "Making Mirrors",
+        "releaseDate": "2011-01-01",
+        "releaseYear": "2011"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2738ac5768205ad97df3f4f4c0e",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048518ac5768205ad97df3f4f4c0e",
       "durationMs": 321931,
       "durationFormatted": "5:21",
-      "previewUrl": "https://p.scdn.co/mp3-preview/b97eda194d79a39b4e7d11e3fb992e66e746fe0b",
       "spotifyUrl": "https://open.spotify.com/track/0KBJnzUxJc1tN5rB3OZoPt",
-      "uri": "spotify:track:0KBJnzUxJc1tN5rB3OZoPt"
+      "uri": "spotify:track:0KBJnzUxJc1tN5rB3OZoPt",
+      "addedAt": "2024-09-13T14:02:02Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "0tTusvQddF4oZaI3jFiEae",
       "name": "Dear Eye",
       "artists": [
         {
+          "id": "7KZZJzOk611xQHJKKkIFWj",
           "name": "t3ba"
         }
       ],
       "artistNames": "t3ba",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "1FMO8y0IcEHZ7xqn31TtFJ",
+        "name": "Obstruction",
+        "releaseDate": "2026-11-15",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273084a438de232fde7e72a4ada",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851084a438de232fde7e72a4ada",
       "durationMs": 275027,
       "durationFormatted": "4:35",
-      "previewUrl": "https://p.scdn.co/mp3-preview/fd903368bdb7e99b3b213c7d481fe33a383ce0a5",
       "spotifyUrl": "https://open.spotify.com/track/0tTusvQddF4oZaI3jFiEae",
-      "uri": "spotify:track:0tTusvQddF4oZaI3jFiEae"
+      "uri": "spotify:track:0tTusvQddF4oZaI3jFiEae",
+      "addedAt": "2026-11-18T13:44:53Z",
+      "addedDate": "2026-11-18"
     },
     {
       "id": "07uZjrjFWEUGNEL0mGLicl",
       "name": "Nota Loca",
       "artists": [
         {
-          "name": "Norci Morales, Stidlmusic"
+          "id": "6FvOeMMM4g8hr3fixOV5mh",
+          "name": "Norci Morales"
+        },
+        {
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
+          "name": "Stidlmusic"
         }
       ],
-      "artistNames": "Norci Morales, Stidlmusic",
+      "artistNames": "Norci Morales, Stidlmusic",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "1rKDgVZ6l3Lb209onIIKFX",
+        "name": "¡Ya Tú Sabe' cómo Va!",
+        "releaseDate": "2024-01-09",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730d598eae32721822e1c6b7c2",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510d598eae32721822e1c6b7c2",
       "durationMs": 177303,
       "durationFormatted": "2:57",
-      "previewUrl": "https://p.scdn.co/mp3-preview/ebffbac895c05e1324f51fdf5c2d2d8c17faa7ab",
       "spotifyUrl": "https://open.spotify.com/track/07uZjrjFWEUGNEL0mGLicl",
-      "uri": "spotify:track:07uZjrjFWEUGNEL0mGLicl"
+      "uri": "spotify:track:07uZjrjFWEUGNEL0mGLicl",
+      "addedAt": "2024-09-13T14:04:02Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "5314ajXvFNYciMlTf4g8mB",
       "name": "STRIPPED AWAY",
       "artists": [
         {
+          "id": "19TrT7HHvfKG0DBhffPMbt",
           "name": "Saint Capella"
         }
       ],
       "artistNames": "Saint Capella",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "3LrJD2xaHHZaY2lhqj3iBX",
+        "name": "IN THE QUIET, UNDER THE STORM",
+        "releaseDate": "2026-10-09",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2735367b95785aa86b4f5544653",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048515367b95785aa86b4f5544653",
       "durationMs": 296000,
       "durationFormatted": "4:56",
-      "previewUrl": "https://p.scdn.co/mp3-preview/cbb3774c8a428167fb7f6532e96a0c36b7ffa19b",
       "spotifyUrl": "https://open.spotify.com/track/5314ajXvFNYciMlTf4g8mB",
-      "uri": "spotify:track:5314ajXvFNYciMlTf4g8mB"
+      "uri": "spotify:track:5314ajXvFNYciMlTf4g8mB",
+      "addedAt": "2026-11-09T23:06:03Z",
+      "addedDate": "2026-11-09"
     },
     {
       "id": "2uJzzd1nnuTGgTF7nSBv1G",
       "name": "Midnight Shadows",
       "artists": [
         {
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
           "name": "Stidlmusic"
         }
       ],
       "artistNames": "Stidlmusic",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "7AB5AjMD3iKDSbf3earVvc",
+        "name": "Midnight Shadows",
+        "releaseDate": "2025-05-30",
+        "releaseYear": "2025"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f70269c3c91b69402ec924d",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f70269c3c91b69402ec924d",
       "durationMs": 128307,
       "durationFormatted": "2:08",
-      "previewUrl": "https://p.scdn.co/mp3-preview/7e0fc0d740bed2eb01819f65eb1546a3f570d783",
       "spotifyUrl": "https://open.spotify.com/track/2uJzzd1nnuTGgTF7nSBv1G",
-      "uri": "spotify:track:2uJzzd1nnuTGgTF7nSBv1G"
+      "uri": "spotify:track:2uJzzd1nnuTGgTF7nSBv1G",
+      "addedAt": "2026-06-17T18:23:33Z",
+      "addedDate": "2026-06-17"
     },
     {
       "id": "0zgcjIBJHVEJdoFhJ9eHpW",
       "name": "Hollow Bones",
       "artists": [
         {
-          "name": "IAMDWX, Ben Reiner"
+          "id": "7w2jiVgHPyBIahw5NZkPHU",
+          "name": "IAMDWX"
+        },
+        {
+          "id": "1zhLPh61uzkhj7fKWFuu3Q",
+          "name": "Ben Reiner"
         }
       ],
-      "artistNames": "IAMDWX, Ben Reiner",
+      "artistNames": "IAMDWX, Ben Reiner",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "7J29hQAM09woKXChGYyG6J",
+        "name": "Love & Other Disasters",
+        "releaseDate": "2026-07-31",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2737035550cbdc0f60a55f74cdc",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048517035550cbdc0f60a55f74cdc",
       "durationMs": 231241,
       "durationFormatted": "3:51",
-      "previewUrl": "https://p.scdn.co/mp3-preview/8852a029d32cea2b9d941acd2fd3d004b7e3b762",
       "spotifyUrl": "https://open.spotify.com/track/0zgcjIBJHVEJdoFhJ9eHpW",
-      "uri": "spotify:track:0zgcjIBJHVEJdoFhJ9eHpW"
+      "uri": "spotify:track:0zgcjIBJHVEJdoFhJ9eHpW",
+      "addedAt": "2026-12-04T13:45:19Z",
+      "addedDate": "2026-12-04"
     },
     {
       "id": "2155Oaz5YBYwpYNDldh7bi",
       "name": "Midnight Shadows Slowed",
       "artists": [
         {
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
           "name": "Stidlmusic"
         }
       ],
       "artistNames": "Stidlmusic",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "0goqxBGu65sOUE7sAeKWm8",
+        "name": "Midnight Shadows Slowed",
+        "releaseDate": "2025-06-27",
+        "releaseYear": "2025"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273796557e4d1bc4b8f65a1105c",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851796557e4d1bc4b8f65a1105c",
       "durationMs": 152586,
       "durationFormatted": "2:32",
-      "previewUrl": "https://p.scdn.co/mp3-preview/cce961e3a150fef4ff63fe8384c8a3b90929ef71",
       "spotifyUrl": "https://open.spotify.com/track/2155Oaz5YBYwpYNDldh7bi",
-      "uri": "spotify:track:2155Oaz5YBYwpYNDldh7bi"
+      "uri": "spotify:track:2155Oaz5YBYwpYNDldh7bi",
+      "addedAt": "2025-06-30T18:55:07Z",
+      "addedDate": "2025-06-30"
     },
     {
       "id": "1zebrlnS8iBSOSDVCcwTK7",
       "name": "Somebody That I Used To Know - Sneaker Fox Remix",
       "artists": [
         {
-          "name": "Sneaker Fox, Gotye, Kimbra"
+          "id": "1HpbtOOKyFZuyT1jwOGDRL",
+          "name": "Sneaker Fox"
+        },
+        {
+          "id": "2AsusXITU8P25dlRNhcAbG",
+          "name": "Gotye"
+        },
+        {
+          "id": "6hk7Yq1DU9QcCCrz9uc0Ti",
+          "name": "Kimbra"
         }
       ],
-      "artistNames": "Sneaker Fox, Gotye, Kimbra",
+      "artistNames": "Sneaker Fox, Gotye, Kimbra",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "4DeBuxcFGZxupZ9uUBgxp9",
+        "name": "Somebody That I Used To Know (Remixes)",
+        "releaseDate": "2012-01-01",
+        "releaseYear": "2012"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273e72715688f633bf309ce1142",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851e72715688f633bf309ce1142",
       "durationMs": 435473,
       "durationFormatted": "7:15",
-      "previewUrl": null,
       "spotifyUrl": "https://open.spotify.com/track/1zebrlnS8iBSOSDVCcwTK7",
-      "uri": "spotify:track:1zebrlnS8iBSOSDVCcwTK7"
+      "uri": "spotify:track:1zebrlnS8iBSOSDVCcwTK7",
+      "addedAt": "2024-09-13T14:01:41Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "2lQqQrnzQEuXqTqGiVWVwM",
       "name": "Dull",
       "artists": [
         {
+          "id": "7KZZJzOk611xQHJKKkIFWj",
           "name": "t3ba"
         }
       ],
       "artistNames": "t3ba",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "1FMO8y0IcEHZ7xqn31TtFJ",
+        "name": "Obstruction",
+        "releaseDate": "2026-11-15",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273084a438de232fde7e72a4ada",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851084a438de232fde7e72a4ada",
       "durationMs": 201586,
       "durationFormatted": "3:21",
-      "previewUrl": "https://p.scdn.co/mp3-preview/35586dac809839ec8995b4acab75e3eb4a0a58b9",
       "spotifyUrl": "https://open.spotify.com/track/2lQqQrnzQEuXqTqGiVWVwM",
-      "uri": "spotify:track:2lQqQrnzQEuXqTqGiVWVwM"
+      "uri": "spotify:track:2lQqQrnzQEuXqTqGiVWVwM",
+      "addedAt": "2026-11-18T13:48:53Z",
+      "addedDate": "2026-11-18"
     },
     {
       "id": "4o35g6xblMQTdd0aejLk7Z",
       "name": "Only Fantasy",
       "artists": [
         {
-          "name": "Reywil Alexander, Stidlmusic"
+          "id": "1ULs4RG7vSXsSF8gbFQBEc",
+          "name": "Reywil Alexander"
+        },
+        {
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
+          "name": "Stidlmusic"
         }
       ],
-      "artistNames": "Reywil Alexander, Stidlmusic",
+      "artistNames": "Reywil Alexander, Stidlmusic",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "0K6qy4RV0fE38j8PJC3PdJ",
+        "name": "El De Tus Fantasias",
+        "releaseDate": "2024-01-13",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27302d09a11b7d0381a1bb8fb0c",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485102d09a11b7d0381a1bb8fb0c",
       "durationMs": 194666,
       "durationFormatted": "3:14",
-      "previewUrl": "https://p.scdn.co/mp3-preview/163947427dbeba58555e19b178846ac2c274d844",
       "spotifyUrl": "https://open.spotify.com/track/4o35g6xblMQTdd0aejLk7Z",
-      "uri": "spotify:track:4o35g6xblMQTdd0aejLk7Z"
+      "uri": "spotify:track:4o35g6xblMQTdd0aejLk7Z",
+      "addedAt": "2024-09-13T14:04:07Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "0pKTw4qlPTgZn0anwytcG6",
       "name": "Somebody That I Used To Know - Tiësto Remix",
       "artists": [
         {
-          "name": "Tiësto, Gotye, Kimbra"
+          "id": "2o5jDhtHVPhrJdv3cEQ99Z",
+          "name": "Tiësto"
+        },
+        {
+          "id": "2AsusXITU8P25dlRNhcAbG",
+          "name": "Gotye"
+        },
+        {
+          "id": "6hk7Yq1DU9QcCCrz9uc0Ti",
+          "name": "Kimbra"
         }
       ],
-      "artistNames": "Tiësto, Gotye, Kimbra",
+      "artistNames": "Tiësto, Gotye, Kimbra",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "4DeBuxcFGZxupZ9uUBgxp9",
+        "name": "Somebody That I Used To Know (Remixes)",
+        "releaseDate": "2012-01-01",
+        "releaseYear": "2012"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273e72715688f633bf309ce1142",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851e72715688f633bf309ce1142",
       "durationMs": 273095,
       "durationFormatted": "4:33",
-      "previewUrl": "https://p.scdn.co/mp3-preview/5d06a3d234bfa500b0c5a427b6b5c50cba9f1e5d",
       "spotifyUrl": "https://open.spotify.com/track/0pKTw4qlPTgZn0anwytcG6",
-      "uri": "spotify:track:0pKTw4qlPTgZn0anwytcG6"
+      "uri": "spotify:track:0pKTw4qlPTgZn0anwytcG6",
+      "addedAt": "2024-09-13T14:01:41Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "5TR6YDpnaMvvv071cjMGvs",
       "name": "From the Pit",
       "artists": [
         {
+          "id": "6G8pLYy7jrYZ3SiWn8BLuh",
           "name": "Mystic Sky Daddy"
         }
       ],
       "artistNames": "Mystic Sky Daddy",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "7iTw2zdOlQxD7ljDWxogS2",
+        "name": "From the Pit",
+        "releaseDate": "2026-03-28",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27385b49ac731042bcbfaf57c41",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485185b49ac731042bcbfaf57c41",
       "durationMs": 271872,
       "durationFormatted": "4:31",
-      "previewUrl": "https://p.scdn.co/mp3-preview/87fb37a53a2ba6a48571ff0e70e1a1cb7bb1bd0e",
       "spotifyUrl": "https://open.spotify.com/track/5TR6YDpnaMvvv071cjMGvs",
-      "uri": "spotify:track:5TR6YDpnaMvvv071cjMGvs"
+      "uri": "spotify:track:5TR6YDpnaMvvv071cjMGvs",
+      "addedAt": "2026-06-26T14:41:33Z",
+      "addedDate": "2026-06-26"
     },
     {
       "id": "5m5BogwvZSofHK26MBS2Qk",
       "name": "FORGET MY NAME",
       "artists": [
         {
+          "id": "19TrT7HHvfKG0DBhffPMbt",
           "name": "Saint Capella"
         }
       ],
       "artistNames": "Saint Capella",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "3LrJD2xaHHZaY2lhqj3iBX",
+        "name": "IN THE QUIET, UNDER THE STORM",
+        "releaseDate": "2026-10-09",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2735367b95785aa86b4f5544653",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048515367b95785aa86b4f5544653",
       "durationMs": 288000,
       "durationFormatted": "4:48",
-      "previewUrl": "https://p.scdn.co/mp3-preview/57c266da30bd5842793408e126978bdcf2d94201",
       "spotifyUrl": "https://open.spotify.com/track/5m5BogwvZSofHK26MBS2Qk",
-      "uri": "spotify:track:5m5BogwvZSofHK26MBS2Qk"
+      "uri": "spotify:track:5m5BogwvZSofHK26MBS2Qk",
+      "addedAt": "2026-11-09T23:10:17Z",
+      "addedDate": "2026-11-09"
     },
     {
       "id": "5aJuNfWZtM2jJVPot80xi9",
       "name": "Obsexivo",
       "artists": [
         {
-          "name": "Reywil Alexander, Stidlmusic"
+          "id": "1ULs4RG7vSXsSF8gbFQBEc",
+          "name": "Reywil Alexander"
+        },
+        {
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
+          "name": "Stidlmusic"
         }
       ],
-      "artistNames": "Reywil Alexander, Stidlmusic",
+      "artistNames": "Reywil Alexander, Stidlmusic",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "0K6qy4RV0fE38j8PJC3PdJ",
+        "name": "El De Tus Fantasias",
+        "releaseDate": "2024-01-13",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27302d09a11b7d0381a1bb8fb0c",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485102d09a11b7d0381a1bb8fb0c",
       "durationMs": 220408,
       "durationFormatted": "3:40",
-      "previewUrl": "https://p.scdn.co/mp3-preview/a430e9f3b7a32fa7b7e584cb2c23a694799fd488",
       "spotifyUrl": "https://open.spotify.com/track/5aJuNfWZtM2jJVPot80xi9",
-      "uri": "spotify:track:5aJuNfWZtM2jJVPot80xi9"
+      "uri": "spotify:track:5aJuNfWZtM2jJVPot80xi9",
+      "addedAt": "2024-09-13T14:04:07Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "74zLuMblZGPBZm3CHgjrC5",
       "name": "Making Mirrors",
       "artists": [
         {
+          "id": "2AsusXITU8P25dlRNhcAbG",
           "name": "Gotye"
         }
       ],
       "artistNames": "Gotye",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "4G2rJNhsKOE6iHgtUqZ0Ye",
+        "name": "Making Mirrors",
+        "releaseDate": "2011-01-01",
+        "releaseYear": "2011"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2738ac5768205ad97df3f4f4c0e",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048518ac5768205ad97df3f4f4c0e",
       "durationMs": 61086,
       "durationFormatted": "1:01",
-      "previewUrl": "https://p.scdn.co/mp3-preview/6465ca63760348de9807e305db3215076f76683a",
       "spotifyUrl": "https://open.spotify.com/track/74zLuMblZGPBZm3CHgjrC5",
-      "uri": "spotify:track:74zLuMblZGPBZm3CHgjrC5"
+      "uri": "spotify:track:74zLuMblZGPBZm3CHgjrC5",
+      "addedAt": "2024-09-13T14:02:02Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "0v42QhhAKmKXAtKT63hjkM",
       "name": "Johnny",
       "artists": [
         {
+          "id": "7hjwyt81tmesvZBT0CaIhd",
           "name": "Lawrence Long"
         }
       ],
       "artistNames": "Lawrence Long",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "7liaSI0P9ia22yOEi3lFUG",
+        "name": "Caradine Street",
+        "releaseDate": "2026-11-07",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273fd233f1ac6c2506136851b10",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851fd233f1ac6c2506136851b10",
       "durationMs": 304535,
       "durationFormatted": "5:04",
-      "previewUrl": "https://p.scdn.co/mp3-preview/2716fa3776a6862a85e26fe785a59828352fdc62",
       "spotifyUrl": "https://open.spotify.com/track/0v42QhhAKmKXAtKT63hjkM",
-      "uri": "spotify:track:0v42QhhAKmKXAtKT63hjkM"
+      "uri": "spotify:track:0v42QhhAKmKXAtKT63hjkM",
+      "addedAt": "2026-11-20T15:27:13Z",
+      "addedDate": "2026-11-20"
     },
     {
       "id": "5tvjL2T8ivK0CcLfm7RKld",
       "name": "Calientita",
       "artists": [
         {
-          "name": "Reywil Alexander, Norci Morales, Stidlmusic"
+          "id": "1ULs4RG7vSXsSF8gbFQBEc",
+          "name": "Reywil Alexander"
+        },
+        {
+          "id": "6FvOeMMM4g8hr3fixOV5mh",
+          "name": "Norci Morales"
+        },
+        {
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
+          "name": "Stidlmusic"
         }
       ],
-      "artistNames": "Reywil Alexander, Norci Morales, Stidlmusic",
+      "artistNames": "Reywil Alexander, Norci Morales, Stidlmusic",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "0K6qy4RV0fE38j8PJC3PdJ",
+        "name": "El De Tus Fantasias",
+        "releaseDate": "2024-01-13",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27302d09a11b7d0381a1bb8fb0c",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485102d09a11b7d0381a1bb8fb0c",
       "durationMs": 188297,
       "durationFormatted": "3:08",
-      "previewUrl": "https://p.scdn.co/mp3-preview/f31f243da1a5da62209f46ab61399a2456bc64b3",
       "spotifyUrl": "https://open.spotify.com/track/5tvjL2T8ivK0CcLfm7RKld",
-      "uri": "spotify:track:5tvjL2T8ivK0CcLfm7RKld"
+      "uri": "spotify:track:5tvjL2T8ivK0CcLfm7RKld",
+      "addedAt": "2024-09-13T14:04:07Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "52JMuYbqES4401sbcCUiuC",
       "name": "Easy Way Out",
       "artists": [
         {
+          "id": "2AsusXITU8P25dlRNhcAbG",
           "name": "Gotye"
         }
       ],
       "artistNames": "Gotye",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "4G2rJNhsKOE6iHgtUqZ0Ye",
+        "name": "Making Mirrors",
+        "releaseDate": "2011-01-01",
+        "releaseYear": "2011"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2738ac5768205ad97df3f4f4c0e",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048518ac5768205ad97df3f4f4c0e",
       "durationMs": 117708,
       "durationFormatted": "1:57",
-      "previewUrl": "https://p.scdn.co/mp3-preview/ed11cf1188cd68689ea30f8e1fc59fa31c5baad6",
       "spotifyUrl": "https://open.spotify.com/track/52JMuYbqES4401sbcCUiuC",
-      "uri": "spotify:track:52JMuYbqES4401sbcCUiuC"
+      "uri": "spotify:track:52JMuYbqES4401sbcCUiuC",
+      "addedAt": "2024-09-13T14:02:02Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "3UXWdcilLdzol9U787DKNd",
       "name": "Promises, Promises",
       "artists": [
         {
+          "id": "7hjwyt81tmesvZBT0CaIhd",
           "name": "Lawrence Long"
         }
       ],
       "artistNames": "Lawrence Long",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "7liaSI0P9ia22yOEi3lFUG",
+        "name": "Caradine Street",
+        "releaseDate": "2026-11-07",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273fd233f1ac6c2506136851b10",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851fd233f1ac6c2506136851b10",
       "durationMs": 193227,
       "durationFormatted": "3:13",
-      "previewUrl": "https://p.scdn.co/mp3-preview/c0aed16f90d9f8e653c13c0aa223a4411231aab5",
       "spotifyUrl": "https://open.spotify.com/track/3UXWdcilLdzol9U787DKNd",
-      "uri": "spotify:track:3UXWdcilLdzol9U787DKNd"
+      "uri": "spotify:track:3UXWdcilLdzol9U787DKNd",
+      "addedAt": "2026-11-20T15:23:48Z",
+      "addedDate": "2026-11-20"
     },
     {
       "id": "0Jg9JvS0jzSDFMnUrEWqTF",
       "name": "Prohibido Está Llorar",
       "artists": [
         {
-          "name": "Reywil Alexander, Stidlmusic"
+          "id": "1ULs4RG7vSXsSF8gbFQBEc",
+          "name": "Reywil Alexander"
+        },
+        {
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
+          "name": "Stidlmusic"
         }
       ],
-      "artistNames": "Reywil Alexander, Stidlmusic",
+      "artistNames": "Reywil Alexander, Stidlmusic",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "0K6qy4RV0fE38j8PJC3PdJ",
+        "name": "El De Tus Fantasias",
+        "releaseDate": "2024-01-13",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27302d09a11b7d0381a1bb8fb0c",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485102d09a11b7d0381a1bb8fb0c",
       "durationMs": 184916,
       "durationFormatted": "3:04",
-      "previewUrl": "https://p.scdn.co/mp3-preview/1fa671b3352a1cc2271c5c0e579fca7d92c65017",
       "spotifyUrl": "https://open.spotify.com/track/0Jg9JvS0jzSDFMnUrEWqTF",
-      "uri": "spotify:track:0Jg9JvS0jzSDFMnUrEWqTF"
+      "uri": "spotify:track:0Jg9JvS0jzSDFMnUrEWqTF",
+      "addedAt": "2024-09-13T14:04:07Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "30LiGb0Wqa2pT8ihi0rovd",
       "name": "When You Lose Sight of a Dream (For Norman Booker)",
       "artists": [
         {
+          "id": "3knd0xRzou3OKYlPKm7yfO",
           "name": "JJ Christopher"
         }
       ],
       "artistNames": "JJ Christopher",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "7gvqdI7pT7iva3Qj4e1PWI",
+        "name": "When You Lose Sight of a Dream (For Norman Booker)",
+        "releaseDate": "2026-04-13",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27396968582f684530ba35fc067",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485196968582f684530ba35fc067",
       "durationMs": 246839,
       "durationFormatted": "4:06",
-      "previewUrl": "https://p.scdn.co/mp3-preview/ac169cb0d68ddaf14e462a6e1194334d53074aa0",
       "spotifyUrl": "https://open.spotify.com/track/30LiGb0Wqa2pT8ihi0rovd",
-      "uri": "spotify:track:30LiGb0Wqa2pT8ihi0rovd"
+      "uri": "spotify:track:30LiGb0Wqa2pT8ihi0rovd",
+      "addedAt": "2026-11-21T13:12:08Z",
+      "addedDate": "2026-11-21"
     },
     {
       "id": "7xFHpC8J4EwEb1B6ySVw87",
       "name": "La Tuerca",
       "artists": [
         {
-          "name": "Reywil Alexander, Stidlmusic"
+          "id": "1ULs4RG7vSXsSF8gbFQBEc",
+          "name": "Reywil Alexander"
+        },
+        {
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
+          "name": "Stidlmusic"
         }
       ],
-      "artistNames": "Reywil Alexander, Stidlmusic",
+      "artistNames": "Reywil Alexander, Stidlmusic",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "0K6qy4RV0fE38j8PJC3PdJ",
+        "name": "El De Tus Fantasias",
+        "releaseDate": "2024-01-13",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27302d09a11b7d0381a1bb8fb0c",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485102d09a11b7d0381a1bb8fb0c",
       "durationMs": 123130,
       "durationFormatted": "2:03",
-      "previewUrl": "https://p.scdn.co/mp3-preview/c0a6692b7d85582ff58f2842241fdc059d287f12",
       "spotifyUrl": "https://open.spotify.com/track/7xFHpC8J4EwEb1B6ySVw87",
-      "uri": "spotify:track:7xFHpC8J4EwEb1B6ySVw87"
+      "uri": "spotify:track:7xFHpC8J4EwEb1B6ySVw87",
+      "addedAt": "2024-09-13T14:04:07Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "6hTMy7udtSJGAPYOJAAg4I",
       "name": "STAY HERE",
       "artists": [
         {
+          "id": "15n465JYsWzF8jHsigpYbh",
           "name": "cello"
         }
       ],
       "artistNames": "cello",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "5XsAbyQ4j8JK2ahUFaRLqj",
+        "name": "Singing to Serpents, by cello",
+        "releaseDate": "2026-03-01",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2734983eee0aaa975a4b1c73644",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048514983eee0aaa975a4b1c73644",
       "durationMs": 192000,
       "durationFormatted": "3:12",
-      "previewUrl": "https://p.scdn.co/mp3-preview/8df36b8491dfed6a35b93ea958ac96f37eadec2b",
       "spotifyUrl": "https://open.spotify.com/track/6hTMy7udtSJGAPYOJAAg4I",
-      "uri": "spotify:track:6hTMy7udtSJGAPYOJAAg4I"
+      "uri": "spotify:track:6hTMy7udtSJGAPYOJAAg4I",
+      "addedAt": "2026-11-23T20:04:19Z",
+      "addedDate": "2026-11-23"
     },
     {
       "id": "7BLdwcYz4cCgm5KsySAznb",
       "name": "El Strike",
       "artists": [
         {
-          "name": "Norci Morales, Stidlmusic"
+          "id": "6FvOeMMM4g8hr3fixOV5mh",
+          "name": "Norci Morales"
+        },
+        {
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
+          "name": "Stidlmusic"
         }
       ],
-      "artistNames": "Norci Morales, Stidlmusic",
+      "artistNames": "Norci Morales, Stidlmusic",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "1rKDgVZ6l3Lb209onIIKFX",
+        "name": "¡Ya Tú Sabe' cómo Va!",
+        "releaseDate": "2024-01-09",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730d598eae32721822e1c6b7c2",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510d598eae32721822e1c6b7c2",
       "durationMs": 162666,
       "durationFormatted": "2:42",
-      "previewUrl": "https://p.scdn.co/mp3-preview/6e822d76d5fb97c8e7c8a4ea1f2e0969e4217d17",
       "spotifyUrl": "https://open.spotify.com/track/7BLdwcYz4cCgm5KsySAznb",
-      "uri": "spotify:track:7BLdwcYz4cCgm5KsySAznb"
+      "uri": "spotify:track:7BLdwcYz4cCgm5KsySAznb",
+      "addedAt": "2024-09-13T14:04:02Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "4gpLkVdnsdetFI17uXmkNY",
       "name": "Back in the Tailgate Lot",
       "artists": [
         {
+          "id": "2MZFYDEhPOQojVGZd4wi4s",
           "name": "Ash Insley"
         }
       ],
       "artistNames": "Ash Insley",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "3yqdUjGUB6pq98eWqFx8ov",
+        "name": "Back in the Tailgate Lot",
+        "releaseDate": "2026-11-11",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273719fa617f2ab4963b3fcf633",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851719fa617f2ab4963b3fcf633",
       "durationMs": 198520,
       "durationFormatted": "3:18",
-      "previewUrl": "https://p.scdn.co/mp3-preview/e7d988b08c1992e78eed72f5622a4e99a69423a2",
       "spotifyUrl": "https://open.spotify.com/track/4gpLkVdnsdetFI17uXmkNY",
-      "uri": "spotify:track:4gpLkVdnsdetFI17uXmkNY"
+      "uri": "spotify:track:4gpLkVdnsdetFI17uXmkNY",
+      "addedAt": "2026-11-20T16:17:37Z",
+      "addedDate": "2026-11-20"
     },
     {
       "id": "3OfNXAA1M3hmyjCAScsKwQ",
       "name": "Mi Melodía Favorita",
       "artists": [
         {
-          "name": "Reywil Alexander, Norci Morales, Stidlmusic"
+          "id": "1ULs4RG7vSXsSF8gbFQBEc",
+          "name": "Reywil Alexander"
+        },
+        {
+          "id": "6FvOeMMM4g8hr3fixOV5mh",
+          "name": "Norci Morales"
+        },
+        {
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
+          "name": "Stidlmusic"
         }
       ],
-      "artistNames": "Reywil Alexander, Norci Morales, Stidlmusic",
+      "artistNames": "Reywil Alexander, Norci Morales, Stidlmusic",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "0K6qy4RV0fE38j8PJC3PdJ",
+        "name": "El De Tus Fantasias",
+        "releaseDate": "2024-01-13",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27302d09a11b7d0381a1bb8fb0c",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485102d09a11b7d0381a1bb8fb0c",
       "durationMs": 224842,
       "durationFormatted": "3:44",
-      "previewUrl": "https://p.scdn.co/mp3-preview/651c074899b9e893fa7ee2008b303232944d34d6",
       "spotifyUrl": "https://open.spotify.com/track/3OfNXAA1M3hmyjCAScsKwQ",
-      "uri": "spotify:track:3OfNXAA1M3hmyjCAScsKwQ"
+      "uri": "spotify:track:3OfNXAA1M3hmyjCAScsKwQ",
+      "addedAt": "2024-09-13T14:04:07Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "5fYBOVdmGKEsqK3u5pk2j5",
       "name": "Bronte",
       "artists": [
         {
+          "id": "2AsusXITU8P25dlRNhcAbG",
           "name": "Gotye"
         }
       ],
       "artistNames": "Gotye",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "4G2rJNhsKOE6iHgtUqZ0Ye",
+        "name": "Making Mirrors",
+        "releaseDate": "2011-01-01",
+        "releaseYear": "2011"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2738ac5768205ad97df3f4f4c0e",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048518ac5768205ad97df3f4f4c0e",
       "durationMs": 193943,
       "durationFormatted": "3:13",
-      "previewUrl": "https://p.scdn.co/mp3-preview/9eb0c783d17e897b762b4d1029c5d3cb5a9ba91e",
       "spotifyUrl": "https://open.spotify.com/track/5fYBOVdmGKEsqK3u5pk2j5",
-      "uri": "spotify:track:5fYBOVdmGKEsqK3u5pk2j5"
+      "uri": "spotify:track:5fYBOVdmGKEsqK3u5pk2j5",
+      "addedAt": "2024-09-13T14:02:02Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "4NLP2BqrMCPZ4dcVHiWyY6",
       "name": "Fantasy",
       "artists": [
         {
+          "id": "0oxfBYRg92iOJNoLcIt5GN",
           "name": "Joseph Trem"
         }
       ],
       "artistNames": "Joseph Trem",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "7Be6MV2ZCuY4LJ1ssMzels",
+        "name": "Fantasy",
+        "releaseDate": "2026-10-09",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273169684838c7a3d39786e451d",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851169684838c7a3d39786e451d",
       "durationMs": 169351,
       "durationFormatted": "2:49",
-      "previewUrl": "https://p.scdn.co/mp3-preview/8a776ae6268887d6852bf3f09b50579a31da57e0",
       "spotifyUrl": "https://open.spotify.com/track/4NLP2BqrMCPZ4dcVHiWyY6",
-      "uri": "spotify:track:4NLP2BqrMCPZ4dcVHiWyY6"
+      "uri": "spotify:track:4NLP2BqrMCPZ4dcVHiWyY6",
+      "addedAt": "2026-11-18T19:12:55Z",
+      "addedDate": "2026-11-18"
     },
     {
       "id": "0tCLEnxwsUH9z82uDF9ZGA",
       "name": "Mil Botellas Destapar",
       "artists": [
         {
-          "name": "Reywil Alexander, Stidlmusic"
+          "id": "1ULs4RG7vSXsSF8gbFQBEc",
+          "name": "Reywil Alexander"
+        },
+        {
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
+          "name": "Stidlmusic"
         }
       ],
-      "artistNames": "Reywil Alexander, Stidlmusic",
+      "artistNames": "Reywil Alexander, Stidlmusic",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "0K6qy4RV0fE38j8PJC3PdJ",
+        "name": "El De Tus Fantasias",
+        "releaseDate": "2024-01-13",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27302d09a11b7d0381a1bb8fb0c",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485102d09a11b7d0381a1bb8fb0c",
       "durationMs": 209658,
       "durationFormatted": "3:29",
-      "previewUrl": "https://p.scdn.co/mp3-preview/56552efbca5162f9b8d1847fb3f0cb274fadf928",
       "spotifyUrl": "https://open.spotify.com/track/0tCLEnxwsUH9z82uDF9ZGA",
-      "uri": "spotify:track:0tCLEnxwsUH9z82uDF9ZGA"
+      "uri": "spotify:track:0tCLEnxwsUH9z82uDF9ZGA",
+      "addedAt": "2024-09-13T14:04:07Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "3VzywF2Vd3ejMsREBNp0tj",
       "name": "Somebody That I Used To Know - Bibio Remix",
       "artists": [
         {
-          "name": "Bibio, Gotye, Kimbra"
+          "id": "0qzzGu8qpbXYpzgV52wOFT",
+          "name": "Bibio"
+        },
+        {
+          "id": "2AsusXITU8P25dlRNhcAbG",
+          "name": "Gotye"
+        },
+        {
+          "id": "6hk7Yq1DU9QcCCrz9uc0Ti",
+          "name": "Kimbra"
         }
       ],
-      "artistNames": "Bibio, Gotye, Kimbra",
+      "artistNames": "Bibio, Gotye, Kimbra",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "4DeBuxcFGZxupZ9uUBgxp9",
+        "name": "Somebody That I Used To Know (Remixes)",
+        "releaseDate": "2012-01-01",
+        "releaseYear": "2012"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273e72715688f633bf309ce1142",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851e72715688f633bf309ce1142",
       "durationMs": 294961,
       "durationFormatted": "4:54",
-      "previewUrl": "https://p.scdn.co/mp3-preview/06ea5968a8c1cca11674e57ff9399a9d0f80110f",
       "spotifyUrl": "https://open.spotify.com/track/3VzywF2Vd3ejMsREBNp0tj",
-      "uri": "spotify:track:3VzywF2Vd3ejMsREBNp0tj"
+      "uri": "spotify:track:3VzywF2Vd3ejMsREBNp0tj",
+      "addedAt": "2024-09-13T14:01:41Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "56hqTkNrduuBtLilKwmTQB",
       "name": "Too Much",
       "artists": [
         {
+          "id": "10LBfcS3SRojvj2bYyXUf9",
           "name": "Uby"
         }
       ],
       "artistNames": "Uby",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "4JeRisuUQFK4IkGSxq9S0d",
+        "name": "Too Much",
+        "releaseDate": "2026-06-12",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273f71c8863de60b7185e445b5c",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851f71c8863de60b7185e445b5c",
       "durationMs": 192440,
       "durationFormatted": "3:12",
-      "previewUrl": "https://p.scdn.co/mp3-preview/44d21f7432898a5cedf7df977d1c536661ed2ddd",
       "spotifyUrl": "https://open.spotify.com/track/56hqTkNrduuBtLilKwmTQB",
-      "uri": "spotify:track:56hqTkNrduuBtLilKwmTQB"
+      "uri": "spotify:track:56hqTkNrduuBtLilKwmTQB",
+      "addedAt": "2026-11-24T22:00:07Z",
+      "addedDate": "2026-11-24"
     },
     {
       "id": "3vkYspVLTTaeJhAsBXh491",
       "name": "Twerking Black",
       "artists": [
         {
-          "name": "Stidlmusic, Reywil Alexander, Norci Morales"
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
+          "name": "Stidlmusic"
+        },
+        {
+          "id": "1ULs4RG7vSXsSF8gbFQBEc",
+          "name": "Reywil Alexander"
+        },
+        {
+          "id": "6FvOeMMM4g8hr3fixOV5mh",
+          "name": "Norci Morales"
         }
       ],
-      "artistNames": "Stidlmusic, Reywil Alexander, Norci Morales",
+      "artistNames": "Stidlmusic, Reywil Alexander, Norci Morales",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "0JHvmcPHIEGy1O9Mwy8Vjg",
+        "name": "Twerking Black",
+        "releaseDate": "2024-07-19",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2735fca85f3d224d7e9cd553c8c",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048515fca85f3d224d7e9cd553c8c",
       "durationMs": 135002,
       "durationFormatted": "2:15",
-      "previewUrl": "https://p.scdn.co/mp3-preview/fe45f4b515181a525e89d13e3c8bf5df8d232cef",
       "spotifyUrl": "https://open.spotify.com/track/3vkYspVLTTaeJhAsBXh491",
-      "uri": "spotify:track:3vkYspVLTTaeJhAsBXh491"
+      "uri": "spotify:track:3vkYspVLTTaeJhAsBXh491",
+      "addedAt": "2024-09-13T14:03:55Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "3Tk2ZXpzzb6hLUfK9IIBRm",
       "name": "Battle Cry",
       "artists": [
         {
+          "id": "0E8fHh9XSpIDP7K45aquA3",
           "name": "Seraphina"
         }
       ],
       "artistNames": "Seraphina",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "3poZds6d6RHLXKsjWitExX",
+        "name": "Battle Cry",
+        "releaseDate": "2026-11-27",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273b5e1ac93dd7b887f440dabda",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851b5e1ac93dd7b887f440dabda",
       "durationMs": 225635,
       "durationFormatted": "3:45",
-      "previewUrl": "https://p.scdn.co/mp3-preview/8b964f445458619a40ea1ebc2881d55baf1c5453",
       "spotifyUrl": "https://open.spotify.com/track/3Tk2ZXpzzb6hLUfK9IIBRm",
-      "uri": "spotify:track:3Tk2ZXpzzb6hLUfK9IIBRm"
+      "uri": "spotify:track:3Tk2ZXpzzb6hLUfK9IIBRm",
+      "addedAt": "2026-12-07T15:39:38Z",
+      "addedDate": "2026-12-07"
     },
     {
       "id": "78n0OeThTl9hDHcq3EVjrh",
       "name": "Around The World",
       "artists": [
         {
-          "name": "CosmicJelly, Dinoella, KipxyLove"
+          "id": "2qMrBxRkhQrdCRSSHRCy4s",
+          "name": "CosmicJelly"
+        },
+        {
+          "id": "0Ihtdy14nWI9WFxFDpz53a",
+          "name": "Dinoella"
+        },
+        {
+          "id": "19yeuCtPTsESbhNZIecQHU",
+          "name": "KipxyLove"
         }
       ],
-      "artistNames": "CosmicJelly, Dinoella, KipxyLove",
+      "artistNames": "CosmicJelly, Dinoella, KipxyLove",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "6wxX3s2qLpt1IQIfi5mRpD",
+        "name": "Around The World",
+        "releaseDate": "2023-11-22",
+        "releaseYear": "2023"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c641892f3199346c6fa81a82",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c641892f3199346c6fa81a82",
       "durationMs": 167749,
       "durationFormatted": "2:47",
-      "previewUrl": "https://p.scdn.co/mp3-preview/896ea6555decfffe2aea132ea52980e4ba54e857",
       "spotifyUrl": "https://open.spotify.com/track/78n0OeThTl9hDHcq3EVjrh",
-      "uri": "spotify:track:78n0OeThTl9hDHcq3EVjrh"
+      "uri": "spotify:track:78n0OeThTl9hDHcq3EVjrh",
+      "addedAt": "2024-07-25T21:51:54Z",
+      "addedDate": "2024-07-25"
     },
     {
       "id": "013CED9qUgt808UQr9jSPm",
       "name": "Somebody I Used to Know - Tiësto Remix",
       "artists": [
         {
-          "name": "Gotye, Kimbra"
+          "id": "2AsusXITU8P25dlRNhcAbG",
+          "name": "Gotye"
+        },
+        {
+          "id": "6hk7Yq1DU9QcCCrz9uc0Ti",
+          "name": "Kimbra"
         }
       ],
-      "artistNames": "Gotye, Kimbra",
+      "artistNames": "Gotye, Kimbra",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "2BwI9hLyadMsWhWNVCkQMO",
+        "name": "Club Life: Vol. Two Miami",
+        "releaseDate": "2012-04-23",
+        "releaseYear": "2012"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2733746107b5a640fd577ff4f75",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048513746107b5a640fd577ff4f75",
       "durationMs": 273095,
       "durationFormatted": "4:33",
-      "previewUrl": "https://p.scdn.co/mp3-preview/5d06a3d234bfa500b0c5a427b6b5c50cba9f1e5d",
       "spotifyUrl": "https://open.spotify.com/track/013CED9qUgt808UQr9jSPm",
-      "uri": "spotify:track:013CED9qUgt808UQr9jSPm"
+      "uri": "spotify:track:013CED9qUgt808UQr9jSPm",
+      "addedAt": "2024-07-25T21:50:36Z",
+      "addedDate": "2024-07-25"
     },
     {
       "id": "7u1PK6VeDCNHzztGJtqqPF",
       "name": "Somebody That I Used To Know - Gang Colours Remix",
       "artists": [
         {
-          "name": "Gang Colours, Gotye, Kimbra"
+          "id": "4L94lx80QBByxCJ3ZUHIEL",
+          "name": "Gang Colours"
+        },
+        {
+          "id": "2AsusXITU8P25dlRNhcAbG",
+          "name": "Gotye"
+        },
+        {
+          "id": "6hk7Yq1DU9QcCCrz9uc0Ti",
+          "name": "Kimbra"
         }
       ],
-      "artistNames": "Gang Colours, Gotye, Kimbra",
+      "artistNames": "Gang Colours, Gotye, Kimbra",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "4DeBuxcFGZxupZ9uUBgxp9",
+        "name": "Somebody That I Used To Know (Remixes)",
+        "releaseDate": "2012-01-01",
+        "releaseYear": "2012"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273e72715688f633bf309ce1142",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851e72715688f633bf309ce1142",
       "durationMs": 199460,
       "durationFormatted": "3:19",
-      "previewUrl": "https://p.scdn.co/mp3-preview/be44b24449471f6b18d4d027e461db0a5c9f7c16",
       "spotifyUrl": "https://open.spotify.com/track/7u1PK6VeDCNHzztGJtqqPF",
-      "uri": "spotify:track:7u1PK6VeDCNHzztGJtqqPF"
+      "uri": "spotify:track:7u1PK6VeDCNHzztGJtqqPF",
+      "addedAt": "2024-09-13T14:01:41Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "2uY0pTBtMm9C8eNYU5mhGI",
       "name": "Gettin Lit Tonight",
       "artists": [
         {
+          "id": "06tlUDQ810M5DKdRB4GL9F",
           "name": "The Whitt Brothers and Her"
         }
       ],
       "artistNames": "The Whitt Brothers and Her",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "5YeJ6lqFCxzTKKraBtz89l",
+        "name": "Gettin Lit Tonight",
+        "releaseDate": "2026-11-12",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27358be67a1e3b4583f5b8f8f9b",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485158be67a1e3b4583f5b8f8f9b",
       "durationMs": 259959,
       "durationFormatted": "4:19",
-      "previewUrl": "https://p.scdn.co/mp3-preview/28732c422aa7ce3bb2a882338eede2f1adad072e",
       "spotifyUrl": "https://open.spotify.com/track/2uY0pTBtMm9C8eNYU5mhGI",
-      "uri": "spotify:track:2uY0pTBtMm9C8eNYU5mhGI"
+      "uri": "spotify:track:2uY0pTBtMm9C8eNYU5mhGI",
+      "addedAt": "2026-11-18T16:16:31Z",
+      "addedDate": "2026-11-18"
     },
     {
       "id": "0Bq7UQv3bdHZX7NhNKlJCJ",
       "name": "Otro Día",
       "artists": [
         {
-          "name": "Reywil Alexander, Norci Morales, Stidlmusic"
+          "id": "1ULs4RG7vSXsSF8gbFQBEc",
+          "name": "Reywil Alexander"
+        },
+        {
+          "id": "6FvOeMMM4g8hr3fixOV5mh",
+          "name": "Norci Morales"
+        },
+        {
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
+          "name": "Stidlmusic"
         }
       ],
-      "artistNames": "Reywil Alexander, Norci Morales, Stidlmusic",
+      "artistNames": "Reywil Alexander, Norci Morales, Stidlmusic",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "6ppseCFXwrpt9z8Zt2mmjY",
+        "name": "Otro Día",
+        "releaseDate": "2024-07-26",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273b689b945b4547bc47caa1fb7",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851b689b945b4547bc47caa1fb7",
       "durationMs": 149347,
       "durationFormatted": "2:29",
-      "previewUrl": "https://p.scdn.co/mp3-preview/7845a280a3b94e106c781e73689bc2b6c5ceb362",
       "spotifyUrl": "https://open.spotify.com/track/0Bq7UQv3bdHZX7NhNKlJCJ",
-      "uri": "spotify:track:0Bq7UQv3bdHZX7NhNKlJCJ"
+      "uri": "spotify:track:0Bq7UQv3bdHZX7NhNKlJCJ",
+      "addedAt": "2024-09-13T14:03:57Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "4f88pWvf9LmXIWB1B7UvRI",
       "name": "Ghosts",
       "artists": [
         {
-          "name": "Yum Cha Sessions, Gotye"
+          "id": "06GgAG3N8XU1X67mHIBLZs",
+          "name": "Yum Cha Sessions"
+        },
+        {
+          "id": "2AsusXITU8P25dlRNhcAbG",
+          "name": "Gotye"
         }
       ],
-      "artistNames": "Yum Cha Sessions, Gotye",
+      "artistNames": "Yum Cha Sessions, Gotye",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "4P58leexrpTL3j35VwKemw",
+        "name": "Ghosts",
+        "releaseDate": "2013-02-12",
+        "releaseYear": "2013"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273718aa909f2d5449236725937",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851718aa909f2d5449236725937",
       "durationMs": 221973,
       "durationFormatted": "3:41",
-      "previewUrl": "https://p.scdn.co/mp3-preview/6d95ef6a0e02c9feeaf18ff2b4accf49c88ab89e",
       "spotifyUrl": "https://open.spotify.com/track/4f88pWvf9LmXIWB1B7UvRI",
-      "uri": "spotify:track:4f88pWvf9LmXIWB1B7UvRI"
+      "uri": "spotify:track:4f88pWvf9LmXIWB1B7UvRI",
+      "addedAt": "2024-09-13T14:01:40Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "6SOn22bbdAeUVoM5ro5OLN",
       "name": "Last Train",
       "artists": [
         {
+          "id": "20zO2EPptHqoKy1ME1QgoZ",
           "name": "Harmony Highway VDC"
         }
       ],
       "artistNames": "Harmony Highway VDC",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "04DdJ8nvA66cYNv9hZo2hJ",
+        "name": "Last Train",
+        "releaseDate": "2026-11-13",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c780733988f10a2ef96625fc",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c780733988f10a2ef96625fc",
       "durationMs": 241760,
       "durationFormatted": "4:01",
-      "previewUrl": "https://p.scdn.co/mp3-preview/2ee5326e49a696f0ef41661bfcd8f0066d13a43c",
       "spotifyUrl": "https://open.spotify.com/track/6SOn22bbdAeUVoM5ro5OLN",
-      "uri": "spotify:track:6SOn22bbdAeUVoM5ro5OLN"
+      "uri": "spotify:track:6SOn22bbdAeUVoM5ro5OLN",
+      "addedAt": "2026-11-18T16:44:27Z",
+      "addedDate": "2026-11-18"
     },
     {
       "id": "5PvQ94rMWihogUjW95JXjq",
       "name": "Mi Loba",
       "artists": [
         {
-          "name": "Reywil Alexander, Stidlmusic"
+          "id": "1ULs4RG7vSXsSF8gbFQBEc",
+          "name": "Reywil Alexander"
+        },
+        {
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
+          "name": "Stidlmusic"
         }
       ],
-      "artistNames": "Reywil Alexander, Stidlmusic",
+      "artistNames": "Reywil Alexander, Stidlmusic",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "0K6qy4RV0fE38j8PJC3PdJ",
+        "name": "El De Tus Fantasias",
+        "releaseDate": "2024-01-13",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27302d09a11b7d0381a1bb8fb0c",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485102d09a11b7d0381a1bb8fb0c",
       "durationMs": 174000,
       "durationFormatted": "2:54",
-      "previewUrl": "https://p.scdn.co/mp3-preview/36f3e550a0fab6d5de023f89efb4bf6d2a56cad2",
       "spotifyUrl": "https://open.spotify.com/track/5PvQ94rMWihogUjW95JXjq",
-      "uri": "spotify:track:5PvQ94rMWihogUjW95JXjq"
+      "uri": "spotify:track:5PvQ94rMWihogUjW95JXjq",
+      "addedAt": "2024-09-13T14:04:07Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "4owl2i90ghyFD8igV0N3R0",
       "name": "Reborn",
       "artists": [
         {
+          "id": "04KyV5udJvQiuD9j9gD2ZC",
           "name": "Our Silent Voice"
         }
       ],
       "artistNames": "Our Silent Voice",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "5y1YJmSxv4HmyilmMb9a58",
+        "name": "Reborn",
+        "releaseDate": "2022-11-11",
+        "releaseYear": "2022"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273d3694d6a86fb50a16fc36968",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851d3694d6a86fb50a16fc36968",
       "durationMs": 316333,
       "durationFormatted": "5:16",
-      "previewUrl": "https://p.scdn.co/mp3-preview/ebccf9c9fd2c2b60bd87ac57ec67bd8f8ac2fe34",
       "spotifyUrl": "https://open.spotify.com/track/4owl2i90ghyFD8igV0N3R0",
-      "uri": "spotify:track:4owl2i90ghyFD8igV0N3R0"
+      "uri": "spotify:track:4owl2i90ghyFD8igV0N3R0",
+      "addedAt": "2026-11-23T20:13:15Z",
+      "addedDate": "2026-11-23"
     },
     {
       "id": "3q1dv1JPbzRMwFi6DErh3u",
       "name": "Modo Sad",
       "artists": [
         {
-          "name": "Norci Morales, Stidlmusic, Reywil Alexander"
+          "id": "6FvOeMMM4g8hr3fixOV5mh",
+          "name": "Norci Morales"
+        },
+        {
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
+          "name": "Stidlmusic"
+        },
+        {
+          "id": "1ULs4RG7vSXsSF8gbFQBEc",
+          "name": "Reywil Alexander"
         }
       ],
-      "artistNames": "Norci Morales, Stidlmusic, Reywil Alexander",
+      "artistNames": "Norci Morales, Stidlmusic, Reywil Alexander",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "1rKDgVZ6l3Lb209onIIKFX",
+        "name": "¡Ya Tú Sabe' cómo Va!",
+        "releaseDate": "2024-01-09",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730d598eae32721822e1c6b7c2",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510d598eae32721822e1c6b7c2",
       "durationMs": 197647,
       "durationFormatted": "3:17",
-      "previewUrl": "https://p.scdn.co/mp3-preview/acdfe73cf77e225c43f53e53ac314356589dc830",
       "spotifyUrl": "https://open.spotify.com/track/3q1dv1JPbzRMwFi6DErh3u",
-      "uri": "spotify:track:3q1dv1JPbzRMwFi6DErh3u"
+      "uri": "spotify:track:3q1dv1JPbzRMwFi6DErh3u",
+      "addedAt": "2024-09-13T14:04:02Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "78jzsYFfOkfp1gXO7tr08B",
       "name": "Na You (My African Queen)",
       "artists": [
         {
+          "id": "2pbxPNdGL0f9vv08Ry41Qa",
           "name": "Eliel Arrey"
         }
       ],
       "artistNames": "Eliel Arrey",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "3xaxOtX8Z1NDTvkQiGSggt",
+        "name": "Na You (My African Queen)",
+        "releaseDate": "2026-11-09",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2739a370bd223153cdb1d5c3815",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048519a370bd223153cdb1d5c3815",
       "durationMs": 166800,
       "durationFormatted": "2:46",
-      "previewUrl": "https://p.scdn.co/mp3-preview/e9af6cc04c69205e1ab3d3c6ba850ecd38a92641",
       "spotifyUrl": "https://open.spotify.com/track/78jzsYFfOkfp1gXO7tr08B",
-      "uri": "spotify:track:78jzsYFfOkfp1gXO7tr08B"
+      "uri": "spotify:track:78jzsYFfOkfp1gXO7tr08B",
+      "addedAt": "2026-11-23T20:04:21Z",
+      "addedDate": "2026-11-23"
     },
     {
       "id": "5hPaDzRIdbZD7Fy3tledhM",
       "name": "In The Name Of Luck",
       "artists": [
         {
-          "name": "CosmicJelly, Dinoella"
+          "id": "2qMrBxRkhQrdCRSSHRCy4s",
+          "name": "CosmicJelly"
+        },
+        {
+          "id": "0Ihtdy14nWI9WFxFDpz53a",
+          "name": "Dinoella"
         }
       ],
-      "artistNames": "CosmicJelly, Dinoella",
+      "artistNames": "CosmicJelly, Dinoella",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "024EVTNoXWGJAoRz61u5Vf",
+        "name": "In The Name Of Luck",
+        "releaseDate": "2023-11-22",
+        "releaseYear": "2023"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27347cc5d1108b9524b6031ee5f",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485147cc5d1108b9524b6031ee5f",
       "durationMs": 179682,
       "durationFormatted": "2:59",
-      "previewUrl": "https://p.scdn.co/mp3-preview/4533ff4ecd68bfee94a4e346cc42b4c913b2b73a",
       "spotifyUrl": "https://open.spotify.com/track/5hPaDzRIdbZD7Fy3tledhM",
-      "uri": "spotify:track:5hPaDzRIdbZD7Fy3tledhM"
+      "uri": "spotify:track:5hPaDzRIdbZD7Fy3tledhM",
+      "addedAt": "2024-09-13T14:01:14Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "32OlwWuMpZ6b0aN2RZOeMS",
       "name": "Uptown Funk (feat. Bruno Mars)",
       "artists": [
         {
-          "name": "Mark Ronson, Bruno Mars"
+          "id": "3hv9jJF3adDNsBSIQDqcjp",
+          "name": "Mark Ronson"
+        },
+        {
+          "id": "0du5cEVh5yTK9QJze8zA0C",
+          "name": "Bruno Mars"
         }
       ],
-      "artistNames": "Mark Ronson, Bruno Mars",
+      "artistNames": "Mark Ronson, Bruno Mars",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "3vLaOYCNCzngDf8QdBg2V1",
+        "name": "Uptown Special",
+        "releaseDate": "2015-01-12",
+        "releaseYear": "2015"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2739860171ddfee17f77a570cf6",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048519860171ddfee17f77a570cf6",
       "durationMs": 269658,
       "durationFormatted": "4:29",
-      "previewUrl": "https://p.scdn.co/mp3-preview/67ea20051d23a47d74becbe982285c5320dbe577",
       "spotifyUrl": "https://open.spotify.com/track/32OlwWuMpZ6b0aN2RZOeMS",
-      "uri": "spotify:track:32OlwWuMpZ6b0aN2RZOeMS"
+      "uri": "spotify:track:32OlwWuMpZ6b0aN2RZOeMS",
+      "addedAt": "2026-01-15T19:00:18Z",
+      "addedDate": "2026-01-15"
     },
     {
       "id": "6MXpmFPbKlNggYem23CMDo",
       "name": "Power - Radio Edit",
       "artists": [
         {
+          "id": "0YQudlvTdmdkoRePdfcQqq",
           "name": "Natalia Wohler"
         }
       ],
       "artistNames": "Natalia Wohler",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "7AEkLMUELpLMgXTFYd587a",
+        "name": "Power (Original Motion Picture Soundtrack)",
+        "releaseDate": "2026-11-13",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273d947d6b743ae56f61cbb1694",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851d947d6b743ae56f61cbb1694",
       "durationMs": 143000,
       "durationFormatted": "2:23",
-      "previewUrl": "https://p.scdn.co/mp3-preview/40aa1a2eb4bbafc0ff7a7aafca23f8c054ddb56b",
       "spotifyUrl": "https://open.spotify.com/track/6MXpmFPbKlNggYem23CMDo",
-      "uri": "spotify:track:6MXpmFPbKlNggYem23CMDo"
+      "uri": "spotify:track:6MXpmFPbKlNggYem23CMDo",
+      "addedAt": "2026-12-07T16:14:51Z",
+      "addedDate": "2026-12-07"
     },
     {
       "id": "4tkBcDeidexyxGik6H1lhK",
       "name": "One In A Million",
       "artists": [
         {
-          "name": "CosmicJelly, KipxyLove"
+          "id": "2qMrBxRkhQrdCRSSHRCy4s",
+          "name": "CosmicJelly"
+        },
+        {
+          "id": "6hp6BIafC3cI3MZaxtpyI8",
+          "name": "KipxyLove"
         }
       ],
-      "artistNames": "CosmicJelly, KipxyLove",
+      "artistNames": "CosmicJelly, KipxyLove",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "0BQ3mra9ayeCyK4RfF0ZJ7",
+        "name": "One In A Million",
+        "releaseDate": "2023-10-15",
+        "releaseYear": "2023"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2734c766f02490f97ca1dc51fa7",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048514c766f02490f97ca1dc51fa7",
       "durationMs": 145865,
       "durationFormatted": "2:25",
-      "previewUrl": "https://p.scdn.co/mp3-preview/69b98b165411b00ce15ada302779b7f646557930",
       "spotifyUrl": "https://open.spotify.com/track/4tkBcDeidexyxGik6H1lhK",
-      "uri": "spotify:track:4tkBcDeidexyxGik6H1lhK"
+      "uri": "spotify:track:4tkBcDeidexyxGik6H1lhK",
+      "addedAt": "2024-07-25T21:51:53Z",
+      "addedDate": "2024-07-25"
     },
     {
       "id": "6NGRPL3AYwMAYkJh4EsZEU",
       "name": "Hearts A Mess",
       "artists": [
         {
+          "id": "2AsusXITU8P25dlRNhcAbG",
           "name": "Gotye"
         }
       ],
       "artistNames": "Gotye",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "2aIOtxVtxyj41d9US6iqWs",
+        "name": "Like Drawing Blood",
+        "releaseDate": "2008-08-17",
+        "releaseYear": "2008"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2734c5780ff1634838adb4583e4",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048514c5780ff1634838adb4583e4",
       "durationMs": 363093,
       "durationFormatted": "6:03",
-      "previewUrl": "https://p.scdn.co/mp3-preview/2e7a72d8ca924a4c81d0e29b5a0e194d60f0dc41",
       "spotifyUrl": "https://open.spotify.com/track/6NGRPL3AYwMAYkJh4EsZEU",
-      "uri": "spotify:track:6NGRPL3AYwMAYkJh4EsZEU"
+      "uri": "spotify:track:6NGRPL3AYwMAYkJh4EsZEU",
+      "addedAt": "2026-01-03T23:22:14Z",
+      "addedDate": "2026-01-03"
     },
     {
       "id": "4HYSBUR88sZqBYuFEbHByM",
       "name": "Somebody That I Used To Know - M-Phazes Remix",
       "artists": [
         {
-          "name": "M-Phazes, Gotye, Kimbra"
+          "id": "4B1CeNsCcLfOvRBJ34UUSX",
+          "name": "M-Phazes"
+        },
+        {
+          "id": "2AsusXITU8P25dlRNhcAbG",
+          "name": "Gotye"
+        },
+        {
+          "id": "6hk7Yq1DU9QcCCrz9uc0Ti",
+          "name": "Kimbra"
         }
       ],
-      "artistNames": "M-Phazes, Gotye, Kimbra",
+      "artistNames": "M-Phazes, Gotye, Kimbra",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "4DeBuxcFGZxupZ9uUBgxp9",
+        "name": "Somebody That I Used To Know (Remixes)",
+        "releaseDate": "2012-01-01",
+        "releaseYear": "2012"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273e72715688f633bf309ce1142",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851e72715688f633bf309ce1142",
       "durationMs": 302414,
       "durationFormatted": "5:02",
-      "previewUrl": "https://p.scdn.co/mp3-preview/4028be09b558e3d9251d271a4faead01866ccbf0",
       "spotifyUrl": "https://open.spotify.com/track/4HYSBUR88sZqBYuFEbHByM",
-      "uri": "spotify:track:4HYSBUR88sZqBYuFEbHByM"
+      "uri": "spotify:track:4HYSBUR88sZqBYuFEbHByM",
+      "addedAt": "2024-09-13T14:01:41Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "46azUu7muADonzRP4DWwtr",
       "name": "IN2U",
       "artists": [
         {
+          "id": "6VkTXM4qLG3lTIgavw7I5U",
           "name": "Stoker"
         }
       ],
       "artistNames": "Stoker",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "1U5Vo2YIKG16I8fydR8Hnd",
+        "name": "IN2U",
+        "releaseDate": "2026-09-18",
+        "releaseYear": "2026"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2734a592e68f0ef7e0379705b76",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048514a592e68f0ef7e0379705b76",
       "durationMs": 194991,
       "durationFormatted": "3:14",
-      "previewUrl": "https://p.scdn.co/mp3-preview/3e28f9076d9da83b900fe428097ffcb456efeb00",
       "spotifyUrl": "https://open.spotify.com/track/46azUu7muADonzRP4DWwtr",
-      "uri": "spotify:track:46azUu7muADonzRP4DWwtr"
+      "uri": "spotify:track:46azUu7muADonzRP4DWwtr",
+      "addedAt": "2026-11-27T14:16:49Z",
+      "addedDate": "2026-11-27"
     },
     {
       "id": "4sP5CGdDRGTyMqsl2J5cW4",
       "name": "Boomerang",
       "artists": [
         {
-          "name": "Norci Morales, Stidlmusic"
+          "id": "6FvOeMMM4g8hr3fixOV5mh",
+          "name": "Norci Morales"
+        },
+        {
+          "id": "0xLrCvJATAv6Zw5ealVQlH",
+          "name": "Stidlmusic"
         }
       ],
-      "artistNames": "Norci Morales, Stidlmusic",
+      "artistNames": "Norci Morales, Stidlmusic",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "1rKDgVZ6l3Lb209onIIKFX",
+        "name": "¡Ya Tú Sabe' cómo Va!",
+        "releaseDate": "2024-01-09",
+        "releaseYear": "2024"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730d598eae32721822e1c6b7c2",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510d598eae32721822e1c6b7c2",
       "durationMs": 120988,
       "durationFormatted": "2:00",
-      "previewUrl": "https://p.scdn.co/mp3-preview/715f495ecb377a9ea7f9f3bd1cac35f2e879f9cb",
       "spotifyUrl": "https://open.spotify.com/track/4sP5CGdDRGTyMqsl2J5cW4",
-      "uri": "spotify:track:4sP5CGdDRGTyMqsl2J5cW4"
+      "uri": "spotify:track:4sP5CGdDRGTyMqsl2J5cW4",
+      "addedAt": "2024-09-13T14:04:02Z",
+      "addedDate": "2024-09-13"
     },
     {
       "id": "5cs0Afd9DczjM5uKNAot2D",
       "name": "Eyes Wide Open - PVT Remix",
       "artists": [
         {
-          "name": "Gotye, PVT"
+          "id": "2AsusXITU8P25dlRNhcAbG",
+          "name": "Gotye"
+        },
+        {
+          "id": "6wG77Rz1cQYuKSoW7gaZkL",
+          "name": "PVT"
         }
       ],
-      "artistNames": "Gotye, PVT",
+      "artistNames": "Gotye, PVT",
       "album": {
-        "name": "Somebody That I Used to Know (feat. Kimbra) Gotye Somebody Somebody But you didn't have to cut me of",
-        "releaseYear": ""
+        "id": "7acbwaungchNk3b326M05Q",
+        "name": "Eyes Wide Open (Remixes)",
+        "releaseDate": "2012-01-01",
+        "releaseYear": "2012"
       },
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
-      "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273ad2413a3d377d831b73f9cbd",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851ad2413a3d377d831b73f9cbd",
       "durationMs": 249902,
       "durationFormatted": "4:09",
-      "previewUrl": "https://p.scdn.co/mp3-preview/56698af58cd71062354689d2bdd7dcf77ec359d4",
       "spotifyUrl": "https://open.spotify.com/track/5cs0Afd9DczjM5uKNAot2D",
-      "uri": "spotify:track:5cs0Afd9DczjM5uKNAot2D"
+      "uri": "spotify:track:5cs0Afd9DczjM5uKNAot2D",
+      "addedAt": "2024-09-13T14:01:44Z",
+      "addedDate": "2024-09-13"
     }
   ]
 }

@@ -32,1428 +32,1844 @@
       "name": "Let Me Go",
       "artists": [
         {
+          "id": "1vAJpM2vpDaNYWg0e96CB2",
           "name": "No Method"
         }
       ],
       "artistNames": "No Method",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "6R6x2wYq9onBWIHfRUQPHB",
+        "name": "Let Me Go",
+        "releaseDate": "2017-03-10",
+        "releaseYear": "2017"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27372c44a5485b0a4b666e58068",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485172c44a5485b0a4b666e58068",
       "durationMs": 211252,
       "durationFormatted": "3:31",
-      "previewUrl": "https://p.scdn.co/mp3-preview/dfb651ed856cb0effeda7061b235a647e50544cf",
       "spotifyUrl": "https://open.spotify.com/track/12UuHoc1ZI6rWVCM7gwUsi",
-      "uri": "spotify:track:12UuHoc1ZI6rWVCM7gwUsi"
+      "uri": "spotify:track:12UuHoc1ZI6rWVCM7gwUsi",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "3EfugazgSddQvzZpkof5I4",
       "name": "Ciao Adios",
       "artists": [
         {
+          "id": "1zNqDE7qDGCsyzJwohVaoX",
           "name": "Anne-Marie"
         }
       ],
       "artistNames": "Anne-Marie",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "7BaS787qIlgKTMOFR2e91E",
+        "name": "Ciao Adios",
+        "releaseDate": "2017-02-10",
+        "releaseYear": "2017"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27319f06fd0fc43d3ebed4f041d",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485119f06fd0fc43d3ebed4f041d",
       "durationMs": 200104,
       "durationFormatted": "3:20",
-      "previewUrl": "https://p.scdn.co/mp3-preview/34a82f1ffa581dcab005deed60a44ffdb779b8ea",
       "spotifyUrl": "https://open.spotify.com/track/3EfugazgSddQvzZpkof5I4",
-      "uri": "spotify:track:3EfugazgSddQvzZpkof5I4"
+      "uri": "spotify:track:3EfugazgSddQvzZpkof5I4",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "1JO2oS5Gv04NoUQsR2GtZc",
       "name": "Taped up Heart (feat. Clara Mae) - Acoustic",
       "artists": [
         {
-          "name": "KREAM, Clara Mae"
+          "id": "0DdDnziut7wOo6cAYWVZC5",
+          "name": "KREAM"
+        },
+        {
+          "id": "6RHKEd9dpzQ4c09x8Zdaxu",
+          "name": "Clara Mae"
         }
       ],
-      "artistNames": "KREAM, Clara Mae",
+      "artistNames": "KREAM, Clara Mae",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "4yTzydzF5VR14iw0iAIHdn",
+        "name": "Taped Up Heart (feat. Clara Mae) [Acoustic]",
+        "releaseDate": "2017-03-10",
+        "releaseYear": "2017"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2733d18cec22e0ea98bc74e7cb0",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048513d18cec22e0ea98bc74e7cb0",
       "durationMs": 226379,
       "durationFormatted": "3:46",
-      "previewUrl": "https://p.scdn.co/mp3-preview/c7ca6b0eb500fa18fa2c53419d84062495d5f093",
       "spotifyUrl": "https://open.spotify.com/track/1JO2oS5Gv04NoUQsR2GtZc",
-      "uri": "spotify:track:1JO2oS5Gv04NoUQsR2GtZc"
+      "uri": "spotify:track:1JO2oS5Gv04NoUQsR2GtZc",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "0IJ1ijo3uoJzy6ZE5wxJio",
       "name": "Grizzly Bear",
       "artists": [
         {
+          "id": "4tvKz56Tr39bkhcQUTO0Xr",
           "name": "Angus & Julia Stone"
         }
       ],
       "artistNames": "Angus & Julia Stone",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "4DnMkBr1AH6IMP5wORp7Ag",
+        "name": "Angus & Julia Stone (Deluxe)",
+        "releaseDate": "2014-08-01",
+        "releaseYear": "2014"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2738a4409496dc76a5637e40840",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048518a4409496dc76a5637e40840",
       "durationMs": 248520,
       "durationFormatted": "4:08",
-      "previewUrl": "https://p.scdn.co/mp3-preview/874689ed50faeda8494aec352dd788f8f0002b28",
       "spotifyUrl": "https://open.spotify.com/track/0IJ1ijo3uoJzy6ZE5wxJio",
-      "uri": "spotify:track:0IJ1ijo3uoJzy6ZE5wxJio"
+      "uri": "spotify:track:0IJ1ijo3uoJzy6ZE5wxJio",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "3nj43eJ93sld7RHsIegCUI",
       "name": "Smooth Operator",
       "artists": [
         {
+          "id": "47zz7sob9NUcODy0BTDvKx",
           "name": "Sade"
         }
       ],
       "artistNames": "Sade",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "5TTXVCaXtdie8SehZ7R4Sa",
+        "name": "Diamond Life",
+        "releaseDate": "1984",
+        "releaseYear": "1984"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2737fd8582b2de6ef70f19ec226",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048517fd8582b2de6ef70f19ec226",
       "durationMs": 298893,
       "durationFormatted": "4:58",
-      "previewUrl": "https://p.scdn.co/mp3-preview/7cd5501c4e39b8c44336d20e139252f25a8ddf04",
       "spotifyUrl": "https://open.spotify.com/track/3nj43eJ93sld7RHsIegCUI",
-      "uri": "spotify:track:3nj43eJ93sld7RHsIegCUI"
+      "uri": "spotify:track:3nj43eJ93sld7RHsIegCUI",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "3s5waV2HFTDvPUafdL13Au",
       "name": "Bad and Boujee (feat. Lil Uzi Vert) - Radio Version",
       "artists": [
         {
-          "name": "Migos, Lil Uzi Vert"
+          "id": "6oMuImdp5ZcFhWP0ESe6mG",
+          "name": "Migos"
+        },
+        {
+          "id": "4O15NlyKLIASxsJ0PrXPfz",
+          "name": "Lil Uzi Vert"
         }
       ],
-      "artistNames": "Migos, Lil Uzi Vert",
+      "artistNames": "Migos, Lil Uzi Vert",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "00JrBmyCdGkMLE9MyPKIEq",
+        "name": "Bad and Boujee (feat. Lil Uzi Vert) [Radio Version]",
+        "releaseDate": "2017",
+        "releaseYear": "2017"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273132c62698d0f15838b76baee",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851132c62698d0f15838b76baee",
       "durationMs": 207869,
       "durationFormatted": "3:27",
-      "previewUrl": null,
       "spotifyUrl": "https://open.spotify.com/track/3s5waV2HFTDvPUafdL13Au",
-      "uri": "spotify:track:3s5waV2HFTDvPUafdL13Au"
+      "uri": "spotify:track:3s5waV2HFTDvPUafdL13Au",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "76t5B0ttSAje5KHmQbv88t",
       "name": "Treat You Better",
       "artists": [
         {
+          "id": "7n2wHs1TKAczGzO7Dd2rGr",
           "name": "Shawn Mendes"
         }
       ],
       "artistNames": "Shawn Mendes",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "0S9QJQiRmG9JYYfJfKqhDF",
+        "name": "Illuminate (Deluxe)",
+        "releaseDate": "2016-09-23",
+        "releaseYear": "2016"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2738a24ed638eedd60514a789ef",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048518a24ed638eedd60514a789ef",
       "durationMs": 187973,
       "durationFormatted": "3:07",
-      "previewUrl": "https://p.scdn.co/mp3-preview/964acb3eecee3568fb10baf97d094b34887fb292",
       "spotifyUrl": "https://open.spotify.com/track/76t5B0ttSAje5KHmQbv88t",
-      "uri": "spotify:track:76t5B0ttSAje5KHmQbv88t"
+      "uri": "spotify:track:76t5B0ttSAje5KHmQbv88t",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "6swQNgqYQmtBlUT7VydnxU",
       "name": "Lose Control",
       "artists": [
         {
+          "id": "1g0fXhQMHAxlRyIBkCbuE7",
           "name": "Matt Simons"
         }
       ],
       "artistNames": "Matt Simons",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "19EklIEq4hXaKt6jNBTvXm",
+        "name": "When The Lights Go Down",
+        "releaseDate": "2015-09-30",
+        "releaseYear": "2015"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273099202a9ae23e92288c0fda0",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851099202a9ae23e92288c0fda0",
       "durationMs": 193493,
       "durationFormatted": "3:13",
-      "previewUrl": "https://p.scdn.co/mp3-preview/d37f74a04d4f81d9283a11629a6c13dd3771e7ae",
       "spotifyUrl": "https://open.spotify.com/track/6swQNgqYQmtBlUT7VydnxU",
-      "uri": "spotify:track:6swQNgqYQmtBlUT7VydnxU"
+      "uri": "spotify:track:6swQNgqYQmtBlUT7VydnxU",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "5Oh3cW5gnEEKPsHb1WrVWm",
       "name": "Lights Out (Too Drunk) [feat. Hayla]",
       "artists": [
         {
-          "name": "DJ Katch, HAYLA"
+          "id": "1AAfkmCFRTSDg18GQ3itgl",
+          "name": "DJ Katch"
+        },
+        {
+          "id": "4yX6mpMyBGf9UfvBB8JJrc",
+          "name": "HAYLA"
         }
       ],
-      "artistNames": "DJ Katch, HAYLA",
+      "artistNames": "DJ Katch, HAYLA",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "3gujEKX1HxZdW8Bx5WLU7v",
+        "name": "Lights Out (Too Drunk) [feat. Hayla]",
+        "releaseDate": "2016-12-16",
+        "releaseYear": "2016"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273acb2fc89f40f545d7d334b5e",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851acb2fc89f40f545d7d334b5e",
       "durationMs": 197000,
       "durationFormatted": "3:17",
-      "previewUrl": "https://p.scdn.co/mp3-preview/57e3b613d5143fb48bbebeb3e8e44f82b17e9ce4",
       "spotifyUrl": "https://open.spotify.com/track/5Oh3cW5gnEEKPsHb1WrVWm",
-      "uri": "spotify:track:5Oh3cW5gnEEKPsHb1WrVWm"
+      "uri": "spotify:track:5Oh3cW5gnEEKPsHb1WrVWm",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "1adsIqHxkDNYvsQYsX9x8I",
       "name": "Vallee Des Larmes - Radio Edit",
       "artists": [
         {
+          "id": "0tW744hCcblrcREtDPwE3Y",
           "name": "Luc Margeaux"
         }
       ],
       "artistNames": "Luc Margeaux",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "10O5ZtNB3Ef6jawBLzPG2T",
+        "name": "ToCo Dance Party, Vol. 7",
+        "releaseDate": "2006-03-14",
+        "releaseYear": "2006"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c02f805257a949e15ba80723",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c02f805257a949e15ba80723",
       "durationMs": 188746,
       "durationFormatted": "3:08",
-      "previewUrl": "https://p.scdn.co/mp3-preview/7b2a3457cf07d5c678c5366a6ef86ce670bd728c",
       "spotifyUrl": "https://open.spotify.com/track/1adsIqHxkDNYvsQYsX9x8I",
-      "uri": "spotify:track:1adsIqHxkDNYvsQYsX9x8I"
+      "uri": "spotify:track:1adsIqHxkDNYvsQYsX9x8I",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "3Md4WAeVbgzTpqBPJqmAFM",
       "name": "Higher Love (feat. Grace Grundy)",
       "artists": [
         {
-          "name": "Charming Horses, Grace Grundy"
+          "id": "5rr0CMtvn1p9Be8ICfkTc3",
+          "name": "Charming Horses"
+        },
+        {
+          "id": "3pFPBG84k5bQVbL9apf2PD",
+          "name": "Grace Grundy"
         }
       ],
-      "artistNames": "Charming Horses, Grace Grundy",
+      "artistNames": "Charming Horses, Grace Grundy",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "7kPghnXLF1b8R8BcLKQp2F",
+        "name": "Higher Love (feat. Grace Grundy)",
+        "releaseDate": "2016-04-22",
+        "releaseYear": "2016"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732a77f61e7b0aacb977cbd8b0",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048512a77f61e7b0aacb977cbd8b0",
       "durationMs": 149706,
       "durationFormatted": "2:29",
-      "previewUrl": "https://p.scdn.co/mp3-preview/2d1964a1d9ab6e597a464b8013e61dc1c9140855",
       "spotifyUrl": "https://open.spotify.com/track/3Md4WAeVbgzTpqBPJqmAFM",
-      "uri": "spotify:track:3Md4WAeVbgzTpqBPJqmAFM"
+      "uri": "spotify:track:3Md4WAeVbgzTpqBPJqmAFM",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "7piSkCWDRFySzQOycwsFCI",
       "name": "Good Vibe (feat. Nyla)",
       "artists": [
         {
-          "name": "Strobe!, Nyla"
+          "id": "27OSkNp2jNWP9ftZ1ALrkm",
+          "name": "Strobe!"
+        },
+        {
+          "id": "4VZY0nxYMSNotbS7WjNVQy",
+          "name": "Nyla"
         }
       ],
-      "artistNames": "Strobe!, Nyla",
+      "artistNames": "Strobe!, Nyla",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "7zUBqTWtQ8TtKuXjVpLKvg",
+        "name": "Good Vibe (feat. Nyla)",
+        "releaseDate": "2016-11-11",
+        "releaseYear": "2016"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27324d6b7ccd69b9bdf948c3184",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485124d6b7ccd69b9bdf948c3184",
       "durationMs": 203428,
       "durationFormatted": "3:23",
-      "previewUrl": "https://p.scdn.co/mp3-preview/ef77caec1d5c7246be3a2feb396191bc448070f0",
       "spotifyUrl": "https://open.spotify.com/track/7piSkCWDRFySzQOycwsFCI",
-      "uri": "spotify:track:7piSkCWDRFySzQOycwsFCI"
+      "uri": "spotify:track:7piSkCWDRFySzQOycwsFCI",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "2KklXplRtxMsBYo474Es0w",
       "name": "Be Mine",
       "artists": [
         {
+          "id": "4AKwRarlmsUlLjIwt38NLw",
           "name": "Ofenbach"
         }
       ],
       "artistNames": "Ofenbach",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "3tD94EmwfRLAX1SaZQvDhC",
+        "name": "Be Mine",
+        "releaseDate": "2016-11-25",
+        "releaseYear": "2016"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27344f3e3c7176d27db273ea2ae",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485144f3e3c7176d27db273ea2ae",
       "durationMs": 161322,
       "durationFormatted": "2:41",
-      "previewUrl": "https://p.scdn.co/mp3-preview/75802cd657ad13acf3eb372204cc32b1e9eb2b9f",
       "spotifyUrl": "https://open.spotify.com/track/2KklXplRtxMsBYo474Es0w",
-      "uri": "spotify:track:2KklXplRtxMsBYo474Es0w"
+      "uri": "spotify:track:2KklXplRtxMsBYo474Es0w",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "73Mfgc0HTZeNCoNrDI46sJ",
       "name": "Move Your Body",
       "artists": [
         {
+          "id": "5WUlDfRSoLAfcVSX1WnrxN",
           "name": "Sia"
         }
       ],
       "artistNames": "Sia",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "2eV6DIPDnGl1idcjww6xyX",
+        "name": "This Is Acting (Deluxe Version)",
+        "releaseDate": "2016-10-21",
+        "releaseYear": "2016"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27309fc2936525fc269032451c9",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485109fc2936525fc269032451c9",
       "durationMs": 247213,
       "durationFormatted": "4:07",
-      "previewUrl": "https://p.scdn.co/mp3-preview/2dbe70fb18e5621da2714e7b2820d3d7aafb70a3",
       "spotifyUrl": "https://open.spotify.com/track/73Mfgc0HTZeNCoNrDI46sJ",
-      "uri": "spotify:track:73Mfgc0HTZeNCoNrDI46sJ"
+      "uri": "spotify:track:73Mfgc0HTZeNCoNrDI46sJ",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "6IHQYCcVjN6byEKKsx5n1K",
       "name": "Crapa pelada",
       "artists": [
         {
+          "id": "25ZBunkfzzZnPqVFHRnB74",
           "name": "Quartetto Cetra"
         }
       ],
       "artistNames": "Quartetto Cetra",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "0nbBNnsT812BRXIt8b36Ro",
+        "name": "Nella vecchia fattoria",
+        "releaseDate": "2011-08-04",
+        "releaseYear": "2011"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273a5c12e25bc4f24fe17c32cc8",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851a5c12e25bc4f24fe17c32cc8",
       "durationMs": 156933,
       "durationFormatted": "2:36",
-      "previewUrl": "https://p.scdn.co/mp3-preview/533cc71d6407b06007b4ccd5f28c1cd16e7db431",
       "spotifyUrl": "https://open.spotify.com/track/6IHQYCcVjN6byEKKsx5n1K",
-      "uri": "spotify:track:6IHQYCcVjN6byEKKsx5n1K"
+      "uri": "spotify:track:6IHQYCcVjN6byEKKsx5n1K",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "2SZy40PLDk3vFucXUGFCFA",
       "name": "You Don't Know Me",
       "artists": [
         {
-          "name": "Jax Jones, RAYE"
+          "id": "4Q6nIcaBED8qUel8bBx6Cr",
+          "name": "Jax Jones"
+        },
+        {
+          "id": "5KKpBU5eC2tJDzf0wmlRp2",
+          "name": "RAYE"
         }
       ],
-      "artistNames": "Jax Jones, RAYE",
+      "artistNames": "Jax Jones, RAYE",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "2zokzeE9RuFgdnqrPUFn50",
+        "name": "You Don't Know Me",
+        "releaseDate": "2016-12-09",
+        "releaseYear": "2016"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273d0b385b018106f165b74fc21",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851d0b385b018106f165b74fc21",
       "durationMs": 213946,
       "durationFormatted": "3:33",
-      "previewUrl": "https://p.scdn.co/mp3-preview/2f01414c58bd8fcbfe4d26e643fc7d18a4380ea3",
       "spotifyUrl": "https://open.spotify.com/track/2SZy40PLDk3vFucXUGFCFA",
-      "uri": "spotify:track:2SZy40PLDk3vFucXUGFCFA"
+      "uri": "spotify:track:2SZy40PLDk3vFucXUGFCFA",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "3bDKCuFzwuQmhioPLPap7r",
       "name": "I Never Felt so Right - Original Mix",
       "artists": [
         {
+          "id": "1GedScfXwlE0mqLZzzliN2",
           "name": "Ben Delay"
         }
       ],
       "artistNames": "Ben Delay",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "6Ew4Yfrp9XuVSprW7rCbn1",
+        "name": "Enormous Tunes - Amsterdam Nights 2015",
+        "releaseDate": "2015-10-26",
+        "releaseYear": "2015"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273197bff71d9befd08ffd5e3de",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851197bff71d9befd08ffd5e3de",
       "durationMs": 410322,
       "durationFormatted": "6:50",
-      "previewUrl": "https://p.scdn.co/mp3-preview/c6aa0521c54ee8ff61f23250915334846aea48eb",
       "spotifyUrl": "https://open.spotify.com/track/3bDKCuFzwuQmhioPLPap7r",
-      "uri": "spotify:track:3bDKCuFzwuQmhioPLPap7r"
+      "uri": "spotify:track:3bDKCuFzwuQmhioPLPap7r",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "6b8Be6ljOzmkOmFslEb23P",
       "name": "24K Magic",
       "artists": [
         {
+          "id": "0du5cEVh5yTK9QJze8zA0C",
           "name": "Bruno Mars"
         }
       ],
       "artistNames": "Bruno Mars",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "4PgleR09JVnm3zY1fW3XBA",
+        "name": "24K Magic",
+        "releaseDate": "2016-11-18",
+        "releaseYear": "2016"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273232711f7d66a1e19e89e28c5",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851232711f7d66a1e19e89e28c5",
       "durationMs": 225983,
       "durationFormatted": "3:45",
-      "previewUrl": "https://p.scdn.co/mp3-preview/3a76820d510fa5f84abb413e9d13815bcc86da0f",
       "spotifyUrl": "https://open.spotify.com/track/6b8Be6ljOzmkOmFslEb23P",
-      "uri": "spotify:track:6b8Be6ljOzmkOmFslEb23P"
+      "uri": "spotify:track:6b8Be6ljOzmkOmFslEb23P",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "5uUWqvKVm8tmgD3t7IIguP",
       "name": "Ateşler İçinde",
       "artists": [
         {
-          "name": "Keremcem, Imba"
+          "id": "3GfMoNg8qvtTuarY4ILTzm",
+          "name": "Keremcem"
+        },
+        {
+          "id": "7kQ90r6jLszHzVC2EG3QNo",
+          "name": "Imba"
         }
       ],
-      "artistNames": "Keremcem, Imba",
+      "artistNames": "Keremcem, Imba",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "6mT9ROcN52z3lX45XMjXst",
+        "name": "Best of Keremcem",
+        "releaseDate": "2014-10-06",
+        "releaseYear": "2014"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273715ba8e257fa511f01ae9856",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851715ba8e257fa511f01ae9856",
       "durationMs": 219428,
       "durationFormatted": "3:39",
-      "previewUrl": "https://p.scdn.co/mp3-preview/e6e2a82c6f619d0637497884433527720c972738",
       "spotifyUrl": "https://open.spotify.com/track/5uUWqvKVm8tmgD3t7IIguP",
-      "uri": "spotify:track:5uUWqvKVm8tmgD3t7IIguP"
+      "uri": "spotify:track:5uUWqvKVm8tmgD3t7IIguP",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "5uUWqvKVm8tmgD3t7IIguP",
       "name": "Ateşler İçinde",
       "artists": [
         {
-          "name": "Keremcem, Imba"
+          "id": "3GfMoNg8qvtTuarY4ILTzm",
+          "name": "Keremcem"
+        },
+        {
+          "id": "7kQ90r6jLszHzVC2EG3QNo",
+          "name": "Imba"
         }
       ],
-      "artistNames": "Keremcem, Imba",
+      "artistNames": "Keremcem, Imba",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "6mT9ROcN52z3lX45XMjXst",
+        "name": "Best of Keremcem",
+        "releaseDate": "2014-10-06",
+        "releaseYear": "2014"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273715ba8e257fa511f01ae9856",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851715ba8e257fa511f01ae9856",
       "durationMs": 219428,
       "durationFormatted": "3:39",
-      "previewUrl": "https://p.scdn.co/mp3-preview/e6e2a82c6f619d0637497884433527720c972738",
       "spotifyUrl": "https://open.spotify.com/track/5uUWqvKVm8tmgD3t7IIguP",
-      "uri": "spotify:track:5uUWqvKVm8tmgD3t7IIguP"
+      "uri": "spotify:track:5uUWqvKVm8tmgD3t7IIguP",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "5UNwwU4P7ySsqqVGf9uxS7",
       "name": "Sound of Freedom",
       "artists": [
         {
-          "name": "Gary Pine, DollarMan, Bob Sinclar, Sly & Robbie"
+          "id": "2cSQyZg5t274Y3Nv0uuwjd",
+          "name": "Gary Pine"
+        },
+        {
+          "id": "0TsTesOYlZmHOLnFPLPKLZ",
+          "name": "DollarMan"
+        },
+        {
+          "id": "5YFS41yoX0YuFY39fq21oN",
+          "name": "Bob Sinclar"
+        },
+        {
+          "id": "6jJG408jz8VayohX86nuTt",
+          "name": "Sly & Robbie"
         }
       ],
-      "artistNames": "Gary Pine, DollarMan, Bob Sinclar, Sly & Robbie",
+      "artistNames": "Gary Pine, DollarMan, Bob Sinclar, Sly & Robbie",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "7atpCIRD2I30akBgNYkhAM",
+        "name": "Made In Jamaica",
+        "releaseDate": "2010-01-01",
+        "releaseYear": "2010"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27348ac65d7282df510e54d6f08",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485148ac65d7282df510e54d6f08",
       "durationMs": 283880,
       "durationFormatted": "4:43",
-      "previewUrl": "https://p.scdn.co/mp3-preview/28a2aad6aa97034716a7c41b66659e4268cd48ba",
       "spotifyUrl": "https://open.spotify.com/track/5UNwwU4P7ySsqqVGf9uxS7",
-      "uri": "spotify:track:5UNwwU4P7ySsqqVGf9uxS7"
+      "uri": "spotify:track:5UNwwU4P7ySsqqVGf9uxS7",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "4XnTz61bLlapgYdfNiAsct",
       "name": "Rise Up - Original Mix",
       "artists": [
         {
+          "id": "5F7kEWLrn0OnJtHUnT90An",
           "name": "Yves Larock feat. Jaba"
         }
       ],
       "artistNames": "Yves Larock feat. Jaba",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "5Xt4B3hA9Ok4F3G6BrXLiJ",
+        "name": "Yves Larock Classics",
+        "releaseDate": "2013-06-07",
+        "releaseYear": "2013"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273b5eae67779b9a997f8afc674",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851b5eae67779b9a997f8afc674",
       "durationMs": 454704,
       "durationFormatted": "7:34",
-      "previewUrl": "https://p.scdn.co/mp3-preview/7c31e579ef3474b7f5b1583c356b2c46301150fd",
       "spotifyUrl": "https://open.spotify.com/track/4XnTz61bLlapgYdfNiAsct",
-      "uri": "spotify:track:4XnTz61bLlapgYdfNiAsct"
+      "uri": "spotify:track:4XnTz61bLlapgYdfNiAsct",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "5uUWqvKVm8tmgD3t7IIguP",
       "name": "Ateşler İçinde",
       "artists": [
         {
-          "name": "Keremcem, Imba"
+          "id": "3GfMoNg8qvtTuarY4ILTzm",
+          "name": "Keremcem"
+        },
+        {
+          "id": "7kQ90r6jLszHzVC2EG3QNo",
+          "name": "Imba"
         }
       ],
-      "artistNames": "Keremcem, Imba",
+      "artistNames": "Keremcem, Imba",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "6mT9ROcN52z3lX45XMjXst",
+        "name": "Best of Keremcem",
+        "releaseDate": "2014-10-06",
+        "releaseYear": "2014"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273715ba8e257fa511f01ae9856",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851715ba8e257fa511f01ae9856",
       "durationMs": 219428,
       "durationFormatted": "3:39",
-      "previewUrl": "https://p.scdn.co/mp3-preview/e6e2a82c6f619d0637497884433527720c972738",
       "spotifyUrl": "https://open.spotify.com/track/5uUWqvKVm8tmgD3t7IIguP",
-      "uri": "spotify:track:5uUWqvKVm8tmgD3t7IIguP"
+      "uri": "spotify:track:5uUWqvKVm8tmgD3t7IIguP",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "1aISWWWGUZo0zxRzPxtcbt",
       "name": "Change",
       "artists": [
         {
+          "id": "5UEdalZXwxU3mzNl1xWr5y",
           "name": "The Spooks"
         }
       ],
       "artistNames": "The Spooks",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "78g02dGDYqLlRX7VymGRn9",
+        "name": "Faster Than You Know",
+        "releaseDate": "2003-09-23",
+        "releaseYear": "2003"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c30ef2bd79b4d51db92c2c66",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c30ef2bd79b4d51db92c2c66",
       "durationMs": 261266,
       "durationFormatted": "4:21",
-      "previewUrl": "https://p.scdn.co/mp3-preview/4a47b2931afb1da5f8528106937ba835bb80da1f",
       "spotifyUrl": "https://open.spotify.com/track/1aISWWWGUZo0zxRzPxtcbt",
-      "uri": "spotify:track:1aISWWWGUZo0zxRzPxtcbt"
+      "uri": "spotify:track:1aISWWWGUZo0zxRzPxtcbt",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "7M13UypmYfwGN3pE7aSdux",
       "name": "Se una regola c'è",
       "artists": [
         {
+          "id": "5mXMQJHLLfym1KyNcDrhoZ",
           "name": "Nek"
         }
       ],
       "artistNames": "Nek",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "2OXv5X4J2y9CQ7eVSNEHad",
+        "name": "Greatest Hits 1992-2010 E da qui",
+        "releaseDate": "2010-11-16",
+        "releaseYear": "2010"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273233582badfe6e0e685c38328",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851233582badfe6e0e685c38328",
       "durationMs": 215722,
       "durationFormatted": "3:35",
-      "previewUrl": "https://p.scdn.co/mp3-preview/fd1128a3dd9e02e04e7d51b485caaf685979c729",
       "spotifyUrl": "https://open.spotify.com/track/7M13UypmYfwGN3pE7aSdux",
-      "uri": "spotify:track:7M13UypmYfwGN3pE7aSdux"
+      "uri": "spotify:track:7M13UypmYfwGN3pE7aSdux",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "3GhuNU58hVUuzKY7LHmFRB",
       "name": "4 My People (feat. Eve)",
       "artists": [
         {
-          "name": "Missy Elliott, Eve"
+          "id": "2wIVse2owClT7go1WT98tk",
+          "name": "Missy Elliott"
+        },
+        {
+          "id": "4d3yvTptO48nOYTPBcPFZC",
+          "name": "Eve"
         }
       ],
-      "artistNames": "Missy Elliott, Eve",
+      "artistNames": "Missy Elliott, Eve",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "20t54K6C80QQH7vbcpfJcP",
+        "name": "Miss E... So Addictive",
+        "releaseDate": "2001-05-14",
+        "releaseYear": "2001"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732e3969990abe1229c0879a7b",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048512e3969990abe1229c0879a7b",
       "durationMs": 289373,
       "durationFormatted": "4:49",
-      "previewUrl": "https://p.scdn.co/mp3-preview/1a263b313ea2a1243d093a63565976ebf991e963",
       "spotifyUrl": "https://open.spotify.com/track/3GhuNU58hVUuzKY7LHmFRB",
-      "uri": "spotify:track:3GhuNU58hVUuzKY7LHmFRB"
+      "uri": "spotify:track:3GhuNU58hVUuzKY7LHmFRB",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "2Z8WUj0LXwV3FT6D3hJ7Dc",
       "name": "Best Of My Love",
       "artists": [
         {
+          "id": "55lBhGBhCmUzgSJzv2aubP",
           "name": "Javine"
         }
       ],
       "artistNames": "Javine",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "2YS02XrrO7PNUJoqrFzvfO",
+        "name": "Surrender",
+        "releaseDate": "2004-01-01",
+        "releaseYear": "2004"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273e30c5dd391393a5d3c727520",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851e30c5dd391393a5d3c727520",
       "durationMs": 204000,
       "durationFormatted": "3:24",
-      "previewUrl": "https://p.scdn.co/mp3-preview/20822bd08481d68ba6490975b1044383c328c8a3",
       "spotifyUrl": "https://open.spotify.com/track/2Z8WUj0LXwV3FT6D3hJ7Dc",
-      "uri": "spotify:track:2Z8WUj0LXwV3FT6D3hJ7Dc"
+      "uri": "spotify:track:2Z8WUj0LXwV3FT6D3hJ7Dc",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "4fTr7J9vEIm2FYCok8E5rQ",
       "name": "I'm Sorry 2016 - Extended Mix",
       "artists": [
         {
-          "name": "Just a man, Chester Page"
+          "id": "3YplXMSkXgAnx9Xyu0L3U9",
+          "name": "Just a man"
+        },
+        {
+          "id": "03xT9MbtegktLgtep4mWwG",
+          "name": "Chester Page"
         }
       ],
-      "artistNames": "Just a man, Chester Page",
+      "artistNames": "Just a man, Chester Page",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "0ffmwSLlgeBqB9kzDZxiB2",
+        "name": "I'm Sorry 2016",
+        "releaseDate": "2016-07-01",
+        "releaseYear": "2016"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273db2b80612f064f7eb7253e66",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851db2b80612f064f7eb7253e66",
       "durationMs": 232501,
       "durationFormatted": "3:52",
-      "previewUrl": "https://p.scdn.co/mp3-preview/4910d59989a185bb2e403dbbf48a522ad5475292",
       "spotifyUrl": "https://open.spotify.com/track/4fTr7J9vEIm2FYCok8E5rQ",
-      "uri": "spotify:track:4fTr7J9vEIm2FYCok8E5rQ"
+      "uri": "spotify:track:4fTr7J9vEIm2FYCok8E5rQ",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "06taLPh9efELnSEQGiBdWt",
       "name": "Kardia Mou Min Anisihis (Kardia Mou Min Anisihis)",
       "artists": [
         {
+          "id": "6s26Q38Zqc4hY3xe7jrEBG",
           "name": "Antonis Remos"
         }
       ],
       "artistNames": "Antonis Remos",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "6M8FxLUKH9kQ2mSq7aGmEA",
+        "name": "Kardia Mou Min Anisihis",
+        "releaseDate": "2002-04-24",
+        "releaseYear": "2002"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273d16160f85ceb2a6724ec2070",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851d16160f85ceb2a6724ec2070",
       "durationMs": 232133,
       "durationFormatted": "3:52",
-      "previewUrl": "https://p.scdn.co/mp3-preview/b3b527880556fc130360341cfb95d2dec1735de3",
       "spotifyUrl": "https://open.spotify.com/track/06taLPh9efELnSEQGiBdWt",
-      "uri": "spotify:track:06taLPh9efELnSEQGiBdWt"
+      "uri": "spotify:track:06taLPh9efELnSEQGiBdWt",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "72tluODkZH8jq8TJ3fONZR",
       "name": "Space Melody - Radio Version",
       "artists": [
         {
+          "id": "1sazsYHFXaXMxUHY88hzrX",
           "name": "Luna Park"
         }
       ],
       "artistNames": "Luna Park",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "4z1UYdtnWVUB2w4TdlzrBz",
+        "name": "Ten Top10 90s Hits",
+        "releaseDate": "2017-02-06",
+        "releaseYear": "2017"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27314b7082e74dec251afa354ec",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485114b7082e74dec251afa354ec",
       "durationMs": 199533,
       "durationFormatted": "3:19",
-      "previewUrl": "https://p.scdn.co/mp3-preview/619f1266125e6b0f92c8de4bb9cad4f1603bb1a6",
       "spotifyUrl": "https://open.spotify.com/track/72tluODkZH8jq8TJ3fONZR",
-      "uri": "spotify:track:72tluODkZH8jq8TJ3fONZR"
+      "uri": "spotify:track:72tluODkZH8jq8TJ3fONZR",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "4IagqziFYWBHqwl0oDpWXO",
       "name": "Party People - Radio Mix",
       "artists": [
         {
+          "id": "0PuUW2tjrfKNEPhTit9ReU",
           "name": "Christian Dio"
         }
       ],
       "artistNames": "Christian Dio",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "7IVKLadbZ3e8Elc4YIGzya",
+        "name": "Chris Diodati Greatest Hits: Nu Disco & House",
+        "releaseDate": "2015-04-28",
+        "releaseYear": "2015"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27369814716568a997d876c92bc",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485169814716568a997d876c92bc",
       "durationMs": 228973,
       "durationFormatted": "3:48",
-      "previewUrl": "https://p.scdn.co/mp3-preview/b424cc6fc46b88c3c2a468edd25683007f3891db",
       "spotifyUrl": "https://open.spotify.com/track/4IagqziFYWBHqwl0oDpWXO",
-      "uri": "spotify:track:4IagqziFYWBHqwl0oDpWXO"
+      "uri": "spotify:track:4IagqziFYWBHqwl0oDpWXO",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "3pBSNPj4A0EQxtYDQMtSJQ",
       "name": "Radio edit",
       "artists": [
         {
+          "id": "6raaHJXd3aoB2F16ZAtLO0",
           "name": "De-Javu"
         }
       ],
       "artistNames": "De-Javu",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "2OtqPcOy1166KXVbhyBJdV",
+        "name": "I can't stop",
+        "releaseDate": "2001-01-01",
+        "releaseYear": "2001"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27311c781d27ce46b0373c22ddc",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485111c781d27ce46b0373c22ddc",
       "durationMs": 239186,
       "durationFormatted": "3:59",
-      "previewUrl": null,
       "spotifyUrl": "https://open.spotify.com/track/3pBSNPj4A0EQxtYDQMtSJQ",
-      "uri": "spotify:track:3pBSNPj4A0EQxtYDQMtSJQ"
+      "uri": "spotify:track:3pBSNPj4A0EQxtYDQMtSJQ",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "1D6lIY6kxQJvZojiU4k8ti",
       "name": "Love Generation",
       "artists": [
         {
-          "name": "Gary Pine Participação Super Dragões, Bob Sinclar"
+          "id": "0Ng3FSf8BnGlAyydkOeb3j",
+          "name": "Gary Pine Participação Super Dragões"
+        },
+        {
+          "id": "5YFS41yoX0YuFY39fq21oN",
+          "name": "Bob Sinclar"
         }
       ],
-      "artistNames": "Gary Pine Participação Super Dragões, Bob Sinclar",
+      "artistNames": "Gary Pine Participação Super Dragões, Bob Sinclar",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "4OtZbiZeSLWVGcLcK7vqhF",
+        "name": "Tripeiro Eu Sou",
+        "releaseDate": "2006",
+        "releaseYear": "2006"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2731073b83b9e63a6dc7d63c813",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048511073b83b9e63a6dc7d63c813",
       "durationMs": 251933,
       "durationFormatted": "4:11",
-      "previewUrl": "https://p.scdn.co/mp3-preview/8a6bdca0542802539e7234645d5e90014933028b",
       "spotifyUrl": "https://open.spotify.com/track/1D6lIY6kxQJvZojiU4k8ti",
-      "uri": "spotify:track:1D6lIY6kxQJvZojiU4k8ti"
+      "uri": "spotify:track:1D6lIY6kxQJvZojiU4k8ti",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "5TfzDMZJVlN6DNWhNSD8GY",
       "name": "Let The Drums Speak - Original Mix",
       "artists": [
         {
+          "id": "0tOB8FBc9x40nYR1k3e8pZ",
           "name": "Mighty Dub Katz"
         }
       ],
       "artistNames": "Mighty Dub Katz",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "0KSJMuK18zOvGmRHX4873B",
+        "name": "Deeptown Music Spring Sampler 2012",
+        "releaseDate": "2012-06-14",
+        "releaseYear": "2012"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2735a01a86bda4a983aee75d13e",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048515a01a86bda4a983aee75d13e",
       "durationMs": 511320,
       "durationFormatted": "8:31",
-      "previewUrl": "https://p.scdn.co/mp3-preview/75c4eb177d70fd935858f36ff58896c06ed0fb9a",
       "spotifyUrl": "https://open.spotify.com/track/5TfzDMZJVlN6DNWhNSD8GY",
-      "uri": "spotify:track:5TfzDMZJVlN6DNWhNSD8GY"
+      "uri": "spotify:track:5TfzDMZJVlN6DNWhNSD8GY",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "22HYEJveCvykVDHDiEEmjZ",
       "name": "Tubthumping",
       "artists": [
         {
+          "id": "0TcYeHEK9sBtv7xPbKhzHz",
           "name": "Chumbawamba"
         }
       ],
       "artistNames": "Chumbawamba",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "5yaumQgV6xGqCy014aOREt",
+        "name": "Tubthumper",
+        "releaseDate": "1997-09-01",
+        "releaseYear": "1997"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2736cfc470251e23a7bb6a38d66",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048516cfc470251e23a7bb6a38d66",
       "durationMs": 278778,
       "durationFormatted": "4:38",
-      "previewUrl": "https://p.scdn.co/mp3-preview/135ed2e5aff4240f7a3ee668a303eb87c2c01898",
       "spotifyUrl": "https://open.spotify.com/track/22HYEJveCvykVDHDiEEmjZ",
-      "uri": "spotify:track:22HYEJveCvykVDHDiEEmjZ"
+      "uri": "spotify:track:22HYEJveCvykVDHDiEEmjZ",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "13z6reE8328KHoXoO0OMJN",
       "name": "Like a Prayer",
       "artists": [
         {
+          "id": "7rDxVQk6CXMHnCXqeA9RG4",
           "name": "MadHouse"
         }
       ],
       "artistNames": "MadHouse",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "1lSgyorAqshnw1PM6vlFce",
+        "name": "Bonne Année 2014 (Nouvel an ch'ti & dance réussi)",
+        "releaseDate": "2013-12-12",
+        "releaseYear": "2013"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273e1fdd59eb6f323502a074f0e",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851e1fdd59eb6f323502a074f0e",
       "durationMs": 264293,
       "durationFormatted": "4:24",
-      "previewUrl": "https://p.scdn.co/mp3-preview/1c34b03c1098494eb70324f6ed0b0a30297c0f8b",
       "spotifyUrl": "https://open.spotify.com/track/13z6reE8328KHoXoO0OMJN",
-      "uri": "spotify:track:13z6reE8328KHoXoO0OMJN"
+      "uri": "spotify:track:13z6reE8328KHoXoO0OMJN",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "2JgLS3CJLyBffCUrJaFgdM",
       "name": "In These Shadows (feat. Carmen Forbes)",
       "artists": [
         {
-          "name": "Fytch, Carmen Forbes"
+          "id": "4A18NGfdKU0HrkmvVlPO7I",
+          "name": "Fytch"
+        },
+        {
+          "id": "4XY6mCv2cLDP5bSYILeHk5",
+          "name": "Carmen Forbes"
         }
       ],
-      "artistNames": "Fytch, Carmen Forbes",
+      "artistNames": "Fytch, Carmen Forbes",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "7H4zJ2b6RWHooRVtOxMlUz",
+        "name": "In These Shadows",
+        "releaseDate": "2014-09-05",
+        "releaseYear": "2014"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273f39a83f87752fbfe18757079",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851f39a83f87752fbfe18757079",
       "durationMs": 329142,
       "durationFormatted": "5:29",
-      "previewUrl": "https://p.scdn.co/mp3-preview/c02b09720f4eafbebfd3b4fc31fb28b58f325142",
       "spotifyUrl": "https://open.spotify.com/track/2JgLS3CJLyBffCUrJaFgdM",
-      "uri": "spotify:track:2JgLS3CJLyBffCUrJaFgdM"
+      "uri": "spotify:track:2JgLS3CJLyBffCUrJaFgdM",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "0IJ1ijo3uoJzy6ZE5wxJio",
       "name": "Grizzly Bear",
       "artists": [
         {
+          "id": "4tvKz56Tr39bkhcQUTO0Xr",
           "name": "Angus & Julia Stone"
         }
       ],
       "artistNames": "Angus & Julia Stone",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "4DnMkBr1AH6IMP5wORp7Ag",
+        "name": "Angus & Julia Stone (Deluxe)",
+        "releaseDate": "2014-08-01",
+        "releaseYear": "2014"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2738a4409496dc76a5637e40840",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048518a4409496dc76a5637e40840",
       "durationMs": 248520,
       "durationFormatted": "4:08",
-      "previewUrl": "https://p.scdn.co/mp3-preview/874689ed50faeda8494aec352dd788f8f0002b28",
       "spotifyUrl": "https://open.spotify.com/track/0IJ1ijo3uoJzy6ZE5wxJio",
-      "uri": "spotify:track:0IJ1ijo3uoJzy6ZE5wxJio"
+      "uri": "spotify:track:0IJ1ijo3uoJzy6ZE5wxJio",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "1LVYzYJ23UuS4R2C4X8ov8",
       "name": "Remember Me - Original Mix",
       "artists": [
         {
-          "name": "Roger Sanchez, Stealth"
+          "id": "1HT9k1ZSUL9IczSstOAgWJ",
+          "name": "Roger Sanchez"
+        },
+        {
+          "id": "6f3R3mqKR3kHp1KBNMUn80",
+          "name": "Stealth"
         }
       ],
-      "artistNames": "Roger Sanchez, Stealth",
+      "artistNames": "Roger Sanchez, Stealth",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "4XyosE3yl0j0U8vFR1FRCQ",
+        "name": "Remember Me",
+        "releaseDate": "2015-06-15",
+        "releaseYear": "2015"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2737fb971e41f2c432eac570e7b",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048517fb971e41f2c432eac570e7b",
       "durationMs": 413316,
       "durationFormatted": "6:53",
-      "previewUrl": "https://p.scdn.co/mp3-preview/88c1d97d8ad814c5defda4148da1596b21b74325",
       "spotifyUrl": "https://open.spotify.com/track/1LVYzYJ23UuS4R2C4X8ov8",
-      "uri": "spotify:track:1LVYzYJ23UuS4R2C4X8ov8"
+      "uri": "spotify:track:1LVYzYJ23UuS4R2C4X8ov8",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "42ydLwx4i5V49RXHOozJZq",
       "name": "Scars To Your Beautiful",
       "artists": [
         {
+          "id": "2wUjUUtkb5lvLKcGKsKqsR",
           "name": "Alessia Cara"
         }
       ],
       "artistNames": "Alessia Cara",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "2AGNF8r2y8HL85yVk2bwmS",
+        "name": "Know-It-All (Deluxe)",
+        "releaseDate": "2016-03-11",
+        "releaseYear": "2016"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730a48794d471447a030998815",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510a48794d471447a030998815",
       "durationMs": 230226,
       "durationFormatted": "3:50",
-      "previewUrl": "https://p.scdn.co/mp3-preview/da7510a6987187086774a17a3f79cf6752ff1f87",
       "spotifyUrl": "https://open.spotify.com/track/42ydLwx4i5V49RXHOozJZq",
-      "uri": "spotify:track:42ydLwx4i5V49RXHOozJZq"
+      "uri": "spotify:track:42ydLwx4i5V49RXHOozJZq",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "0ek0iml4wRfudYNSvryrbx",
       "name": "Halite",
       "artists": [
         {
+          "id": "6Wv60Ia6xpfZG3WEazWwLo",
           "name": "Shahram Solati"
         }
       ],
       "artistNames": "Shahram Solati",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "4J9r4QJJRmQGbWQsHoZppa",
+        "name": "Halite",
+        "releaseDate": "2014-03-01",
+        "releaseYear": "2014"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2731e701fa056940eb4e70f7999",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048511e701fa056940eb4e70f7999",
       "durationMs": 262817,
       "durationFormatted": "4:22",
-      "previewUrl": "https://p.scdn.co/mp3-preview/37eda9f5761e1d44d9251b0d63113f825fe2858b",
       "spotifyUrl": "https://open.spotify.com/track/0ek0iml4wRfudYNSvryrbx",
-      "uri": "spotify:track:0ek0iml4wRfudYNSvryrbx"
+      "uri": "spotify:track:0ek0iml4wRfudYNSvryrbx",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "0uEftEHpAjuL2V6NScCs4n",
       "name": "My Love",
       "artists": [
         {
+          "id": "62peb1sKdVJQD00xYvMCKF",
           "name": "Kovacs"
         }
       ],
       "artistNames": "Kovacs",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "4PeMtEPy5qM3yWiJ0iQvM6",
+        "name": "Shades of Black",
+        "releaseDate": "2015-04-24",
+        "releaseYear": "2015"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2736f95b11aa4ef492bab6b7a0f",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048516f95b11aa4ef492bab6b7a0f",
       "durationMs": 235626,
       "durationFormatted": "3:55",
-      "previewUrl": "https://p.scdn.co/mp3-preview/033899e5cf7939b4f067c4b65aa7856e40e9efcd",
       "spotifyUrl": "https://open.spotify.com/track/0uEftEHpAjuL2V6NScCs4n",
-      "uri": "spotify:track:0uEftEHpAjuL2V6NScCs4n"
+      "uri": "spotify:track:0uEftEHpAjuL2V6NScCs4n",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "1qDrWA6lyx8cLECdZE7TV7",
       "name": "Somebody That I Used To Know",
       "artists": [
         {
-          "name": "Gotye, Kimbra"
+          "id": "2AsusXITU8P25dlRNhcAbG",
+          "name": "Gotye"
+        },
+        {
+          "id": "6hk7Yq1DU9QcCCrz9uc0Ti",
+          "name": "Kimbra"
         }
       ],
-      "artistNames": "Gotye, Kimbra",
+      "artistNames": "Gotye, Kimbra",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "4G2rJNhsKOE6iHgtUqZ0Ye",
+        "name": "Making Mirrors",
+        "releaseDate": "2011-01-01",
+        "releaseYear": "2011"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2738ac5768205ad97df3f4f4c0e",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048518ac5768205ad97df3f4f4c0e",
       "durationMs": 244884,
       "durationFormatted": "4:04",
-      "previewUrl": "https://p.scdn.co/mp3-preview/d125c2d009d8388e01078361811e910f71966746",
       "spotifyUrl": "https://open.spotify.com/track/1qDrWA6lyx8cLECdZE7TV7",
-      "uri": "spotify:track:1qDrWA6lyx8cLECdZE7TV7"
+      "uri": "spotify:track:1qDrWA6lyx8cLECdZE7TV7",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "5MFzQMkrl1FOOng9tq6R9r",
       "name": "Don't Wanna Know",
       "artists": [
         {
-          "name": "Maroon 5, Kendrick Lamar"
+          "id": "04gDigrS5kc9YWfZHwBETP",
+          "name": "Maroon 5"
+        },
+        {
+          "id": "2YZyLoL8N0Wb9xBt1NhZWg",
+          "name": "Kendrick Lamar"
         }
       ],
-      "artistNames": "Maroon 5, Kendrick Lamar",
+      "artistNames": "Maroon 5, Kendrick Lamar",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "0fvTn3WXF39kQs9i3bnNpP",
+        "name": "Don't Wanna Know",
+        "releaseDate": "2016-10-11",
+        "releaseYear": "2016"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273eec1912bbc2ff74b8203fe5f",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851eec1912bbc2ff74b8203fe5f",
       "durationMs": 214480,
       "durationFormatted": "3:34",
-      "previewUrl": "https://p.scdn.co/mp3-preview/7e9c77a2e24e979397d07e24be75e4e3148670e0",
       "spotifyUrl": "https://open.spotify.com/track/5MFzQMkrl1FOOng9tq6R9r",
-      "uri": "spotify:track:5MFzQMkrl1FOOng9tq6R9r"
+      "uri": "spotify:track:5MFzQMkrl1FOOng9tq6R9r",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "0sHnZNTPbyAFqoN67JbGo5",
       "name": "Just Say (feat. Tinashe)",
       "artists": [
         {
-          "name": "KDA, Tinashe"
+          "id": "3EK3opK9Hp93HJjBPupzfg",
+          "name": "KDA"
+        },
+        {
+          "id": "0NIIxcxNHmOoyBx03SfTCD",
+          "name": "Tinashe"
         }
       ],
-      "artistNames": "KDA, Tinashe",
+      "artistNames": "KDA, Tinashe",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "6varHOHHpMhaneFD6Whp8D",
+        "name": "Just Say (feat. Tinashe)",
+        "releaseDate": "2016-11-04",
+        "releaseYear": "2016"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273d877cd4c55d815260eddcef8",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851d877cd4c55d815260eddcef8",
       "durationMs": 232089,
       "durationFormatted": "3:52",
-      "previewUrl": "https://p.scdn.co/mp3-preview/7e3a674a1c69fa5411ab6a6b341b703d19010d02",
       "spotifyUrl": "https://open.spotify.com/track/0sHnZNTPbyAFqoN67JbGo5",
-      "uri": "spotify:track:0sHnZNTPbyAFqoN67JbGo5"
+      "uri": "spotify:track:0sHnZNTPbyAFqoN67JbGo5",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "0sbEUxUKmdD3dTSgBNTO0r",
       "name": "Missing - Radio Edit",
       "artists": [
         {
-          "name": "Rebel, Brooklyn Rose"
+          "id": "1kSjwr8nLOXkyK550hKY19",
+          "name": "Rebel"
+        },
+        {
+          "id": "3gDPzdGMffhO0FmJjTrPM7",
+          "name": "Brooklyn Rose"
         }
       ],
-      "artistNames": "Rebel, Brooklyn Rose",
+      "artistNames": "Rebel, Brooklyn Rose",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "4POJhW9Uq201OZvxCMYGAn",
+        "name": "Missing",
+        "releaseDate": "2016-02-01",
+        "releaseYear": "2016"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2738a40e22e0a141b8b4b1af607",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048518a40e22e0a141b8b4b1af607",
       "durationMs": 224648,
       "durationFormatted": "3:44",
-      "previewUrl": "https://p.scdn.co/mp3-preview/c6343e89e0511681641d5b3a1bd0926a83f73bb9",
       "spotifyUrl": "https://open.spotify.com/track/0sbEUxUKmdD3dTSgBNTO0r",
-      "uri": "spotify:track:0sbEUxUKmdD3dTSgBNTO0r"
+      "uri": "spotify:track:0sbEUxUKmdD3dTSgBNTO0r",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "0zgV7B2prmMVkff1CCJNlJ",
       "name": "Aja Mara",
       "artists": [
         {
-          "name": "Iana, Alessandra"
+          "id": "00cZXJT6LXDkczp7SpdxGf",
+          "name": "Iana"
+        },
+        {
+          "id": "70vx3HiFmZozTbVXsBoOiV",
+          "name": "Alessandra"
         }
       ],
-      "artistNames": "Iana, Alessandra",
+      "artistNames": "Iana, Alessandra",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "5MX3gCeunErh6bvpOCpfyv",
+        "name": "Aja Mara",
+        "releaseDate": "2016-03-18",
+        "releaseYear": "2016"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730fcb684540dca38d846ac77b",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510fcb684540dca38d846ac77b",
       "durationMs": 187111,
       "durationFormatted": "3:07",
-      "previewUrl": "https://p.scdn.co/mp3-preview/ae532373edc1b5c6a5391fdce2f3e8cbd96dc995",
       "spotifyUrl": "https://open.spotify.com/track/0zgV7B2prmMVkff1CCJNlJ",
-      "uri": "spotify:track:0zgV7B2prmMVkff1CCJNlJ"
+      "uri": "spotify:track:0zgV7B2prmMVkff1CCJNlJ",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "70JLyMnOeUYolQOECv6Oht",
       "name": "Firoozeh",
       "artists": [
         {
+          "id": "0L2xFm9NOT8alkoXmVl8BL",
           "name": "Abbas Ghaderi"
         }
       ],
       "artistNames": "Abbas Ghaderi",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "6ty9wueouCOlza1rPmQr1Y",
+        "name": "Rose Flower",
+        "releaseDate": "2010-03-29",
+        "releaseYear": "2010"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273cf9719d88ee797ff4a822b3a",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851cf9719d88ee797ff4a822b3a",
       "durationMs": 250600,
       "durationFormatted": "4:10",
-      "previewUrl": "https://p.scdn.co/mp3-preview/2e012f1b62f3b30789eb5619e4b4752330d9c3ce",
       "spotifyUrl": "https://open.spotify.com/track/70JLyMnOeUYolQOECv6Oht",
-      "uri": "spotify:track:70JLyMnOeUYolQOECv6Oht"
+      "uri": "spotify:track:70JLyMnOeUYolQOECv6Oht",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "0XS86sZvBKYrwVwMuSVBXq",
       "name": "You Can Have It All - Radio Edit",
       "artists": [
         {
+          "id": "4AazcvreJg9bRpZUZdCHPB",
           "name": "Jackie Tech"
         }
       ],
       "artistNames": "Jackie Tech",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "7H5X79OUkUyQGKbgtXds8M",
+        "name": "You Can Have It All (Radio Edit)",
+        "releaseDate": "2016-08-19",
+        "releaseYear": "2016"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2736e7b75eb176503532312ed2f",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048516e7b75eb176503532312ed2f",
       "durationMs": 168435,
       "durationFormatted": "2:48",
-      "previewUrl": "https://p.scdn.co/mp3-preview/a63ec85afc71f019e0d82f1835c189d7b5e4f372",
       "spotifyUrl": "https://open.spotify.com/track/0XS86sZvBKYrwVwMuSVBXq",
-      "uri": "spotify:track:0XS86sZvBKYrwVwMuSVBXq"
+      "uri": "spotify:track:0XS86sZvBKYrwVwMuSVBXq",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "3BSuigcsSDa8rcMj6152wJ",
       "name": "I See Fire - Remastered",
       "artists": [
         {
-          "name": "Ed Sheeran, The Highend Cover"
+          "id": "6eUKZXaKkcviH0Ku9w2n3V",
+          "name": "Ed Sheeran"
+        },
+        {
+          "id": "3ucP9SVWbWtSKl7XErp65W",
+          "name": "The Highend Cover"
         }
       ],
-      "artistNames": "Ed Sheeran, The Highend Cover",
+      "artistNames": "Ed Sheeran, The Highend Cover",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "49rjjYK1sfpBH1BPu1TQle",
+        "name": "Autumn Colours (Music for Listening in Peace and Quiet)",
+        "releaseDate": "2015-10-08",
+        "releaseYear": "2015"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27305f35efd6901ca037b7b596b",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485105f35efd6901ca037b7b596b",
       "durationMs": 300808,
       "durationFormatted": "5:00",
-      "previewUrl": "https://p.scdn.co/mp3-preview/ebc55d28f1c8c35a512fdcf6700f89a32b5ba122",
       "spotifyUrl": "https://open.spotify.com/track/3BSuigcsSDa8rcMj6152wJ",
-      "uri": "spotify:track:3BSuigcsSDa8rcMj6152wJ"
+      "uri": "spotify:track:3BSuigcsSDa8rcMj6152wJ",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "0sHnZNTPbyAFqoN67JbGo5",
       "name": "Just Say (feat. Tinashe)",
       "artists": [
         {
-          "name": "KDA, Tinashe"
+          "id": "3EK3opK9Hp93HJjBPupzfg",
+          "name": "KDA"
+        },
+        {
+          "id": "0NIIxcxNHmOoyBx03SfTCD",
+          "name": "Tinashe"
         }
       ],
-      "artistNames": "KDA, Tinashe",
+      "artistNames": "KDA, Tinashe",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "6varHOHHpMhaneFD6Whp8D",
+        "name": "Just Say (feat. Tinashe)",
+        "releaseDate": "2016-11-04",
+        "releaseYear": "2016"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273d877cd4c55d815260eddcef8",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851d877cd4c55d815260eddcef8",
       "durationMs": 232089,
       "durationFormatted": "3:52",
-      "previewUrl": "https://p.scdn.co/mp3-preview/7e3a674a1c69fa5411ab6a6b341b703d19010d02",
       "spotifyUrl": "https://open.spotify.com/track/0sHnZNTPbyAFqoN67JbGo5",
-      "uri": "spotify:track:0sHnZNTPbyAFqoN67JbGo5"
+      "uri": "spotify:track:0sHnZNTPbyAFqoN67JbGo5",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "29NjaVT0UIw4Jc4HK21C0Y",
       "name": "Black Beatles",
       "artists": [
         {
-          "name": "Rae Sremmurd, Gucci Mane"
+          "id": "7iZtZyCzp3LItcw1wtPI3D",
+          "name": "Rae Sremmurd"
+        },
+        {
+          "id": "13y7CgLHjMVRMDqxdx0Xdo",
+          "name": "Gucci Mane"
         }
       ],
-      "artistNames": "Rae Sremmurd, Gucci Mane",
+      "artistNames": "Rae Sremmurd, Gucci Mane",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "6o9cU073G5UT45CHqkkyYV",
+        "name": "SremmLife 2",
+        "releaseDate": "2016-08-12",
+        "releaseYear": "2016"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c0f36d3c8d9bc834934118e4",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c0f36d3c8d9bc834934118e4",
       "durationMs": 291866,
       "durationFormatted": "4:51",
-      "previewUrl": "https://p.scdn.co/mp3-preview/e77b0a991277e06733cfcccabc72fc0281a4d676",
       "spotifyUrl": "https://open.spotify.com/track/29NjaVT0UIw4Jc4HK21C0Y",
-      "uri": "spotify:track:29NjaVT0UIw4Jc4HK21C0Y"
+      "uri": "spotify:track:29NjaVT0UIw4Jc4HK21C0Y",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "21x3daASXbdJMklA1j9SKI",
       "name": "Breaking Their Hearts",
       "artists": [
         {
+          "id": "5Zlqaf4odhiu8Ao4FczUk0",
           "name": "Tom Aris"
         }
       ],
       "artistNames": "Tom Aris",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "3jXVoPu6nii1x4C7S9ZTnJ",
+        "name": "Tom Aris",
+        "releaseDate": "2008-01-15",
+        "releaseYear": "2008"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273ffbc734ea15fb0be327e3fac",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851ffbc734ea15fb0be327e3fac",
       "durationMs": 183773,
       "durationFormatted": "3:03",
-      "previewUrl": "https://p.scdn.co/mp3-preview/ac754e8713a6b98107ebd9556853ddde69b22ab0",
       "spotifyUrl": "https://open.spotify.com/track/21x3daASXbdJMklA1j9SKI",
-      "uri": "spotify:track:21x3daASXbdJMklA1j9SKI"
+      "uri": "spotify:track:21x3daASXbdJMklA1j9SKI",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "2aW5z2LFsJwWl7gAPQCap8",
       "name": "Save Me (feat. Alden Jacob)",
       "artists": [
         {
-          "name": "The Parakit, Alden Jacob"
+          "id": "72hN7cwaC3Q01MVty2dti7",
+          "name": "The Parakit"
+        },
+        {
+          "id": "0AIPSjkq4BxSgS0NGBzi9O",
+          "name": "Alden Jacob"
         }
       ],
-      "artistNames": "The Parakit, Alden Jacob",
+      "artistNames": "The Parakit, Alden Jacob",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "3PvpgtlDWzsoeIILwhV7bM",
+        "name": "Save Me (feat. Alden Jacob)",
+        "releaseDate": "2016-05-20",
+        "releaseYear": "2016"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273cde3b2a0b75ab10b4596914d",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851cde3b2a0b75ab10b4596914d",
       "durationMs": 177931,
       "durationFormatted": "2:57",
-      "previewUrl": "https://p.scdn.co/mp3-preview/6c75d3212f1ed00e01822b9d5f4d3a585d41ffec",
       "spotifyUrl": "https://open.spotify.com/track/2aW5z2LFsJwWl7gAPQCap8",
-      "uri": "spotify:track:2aW5z2LFsJwWl7gAPQCap8"
+      "uri": "spotify:track:2aW5z2LFsJwWl7gAPQCap8",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "3up1uPuvL5vkfJ6aOeSRtD",
       "name": "Loin (feat. Dany Synthé & soFLY & Nius) - Pilule violette",
       "artists": [
         {
-          "name": "GIMS, Dany Synthé, SoFLY & Nius"
+          "id": "0GOx72r5AAEKRGQFn3xqXK",
+          "name": "GIMS"
+        },
+        {
+          "id": "2zTuJejwDNORTLRCkQPbHy",
+          "name": "Dany Synthé"
+        },
+        {
+          "id": "09M7zqUroSleD8V1Yifl4a",
+          "name": "SoFLY & Nius"
         }
       ],
-      "artistNames": "GIMS, Dany Synthé, SoFLY & Nius",
+      "artistNames": "GIMS, Dany Synthé, SoFLY & Nius",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "5CaOs4jZnKs70jLmQYce7j",
+        "name": "À contrecoeur (Mon coeur avait raison) [Réédition]",
+        "releaseDate": "2016-08-26",
+        "releaseYear": "2016"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273a5f00deff9a75e229b7936be",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851a5f00deff9a75e229b7936be",
       "durationMs": 188040,
       "durationFormatted": "3:08",
-      "previewUrl": "https://p.scdn.co/mp3-preview/f3976683975f1fd90d111986a842f38b7b8aea62",
       "spotifyUrl": "https://open.spotify.com/track/3up1uPuvL5vkfJ6aOeSRtD",
-      "uri": "spotify:track:3up1uPuvL5vkfJ6aOeSRtD"
+      "uri": "spotify:track:3up1uPuvL5vkfJ6aOeSRtD",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "6roEbeXiBuGiZsGEGwmQmr",
       "name": "Waves feat. Chris Brown & T.I (feat. Chris Brown & T.I.) - Robin Schulz Remix",
       "artists": [
         {
-          "name": "Mr. Probz, Chris Brown, T.I., Robin Schulz"
+          "id": "33W1pnW9zScZtYTnAoWnOT",
+          "name": "Mr. Probz"
+        },
+        {
+          "id": "7bXgB6jMjp9ATFy66eO08Z",
+          "name": "Chris Brown"
+        },
+        {
+          "id": "4OBJLual30L7gRl5UkeRcT",
+          "name": "T.I."
+        },
+        {
+          "id": "3t5xRXzsuZmMDkQzgOX35S",
+          "name": "Robin Schulz"
         }
       ],
-      "artistNames": "Mr. Probz, Chris Brown, T.I., Robin Schulz",
+      "artistNames": "Mr. Probz, Chris Brown, T.I., Robin Schulz",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "4guJf8moReLdu1igdfdPmp",
+        "name": "Waves [feat. Chris Brown & T.I. (Robin Schulz Remix)]",
+        "releaseDate": "2014-11-13",
+        "releaseYear": "2014"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c5fe06a1264356c8c997e032",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c5fe06a1264356c8c997e032",
       "durationMs": 190846,
       "durationFormatted": "3:10",
-      "previewUrl": "https://p.scdn.co/mp3-preview/31c46d969461082362a6855e41f8d2f28c3ddf38",
       "spotifyUrl": "https://open.spotify.com/track/6roEbeXiBuGiZsGEGwmQmr",
-      "uri": "spotify:track:6roEbeXiBuGiZsGEGwmQmr"
+      "uri": "spotify:track:6roEbeXiBuGiZsGEGwmQmr",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "7xHWNBFm6ObGEQPaUxHuKO",
       "name": "The Greatest (feat. Kendrick Lamar)",
       "artists": [
         {
-          "name": "Sia, Kendrick Lamar"
+          "id": "5WUlDfRSoLAfcVSX1WnrxN",
+          "name": "Sia"
+        },
+        {
+          "id": "2YZyLoL8N0Wb9xBt1NhZWg",
+          "name": "Kendrick Lamar"
         }
       ],
-      "artistNames": "Sia, Kendrick Lamar",
+      "artistNames": "Sia, Kendrick Lamar",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "2eV6DIPDnGl1idcjww6xyX",
+        "name": "This Is Acting (Deluxe Version)",
+        "releaseDate": "2016-10-21",
+        "releaseYear": "2016"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27309fc2936525fc269032451c9",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485109fc2936525fc269032451c9",
       "durationMs": 210226,
       "durationFormatted": "3:30",
-      "previewUrl": "https://p.scdn.co/mp3-preview/bf4367f4a9537c7d533723c22368a9e968de0a3a",
       "spotifyUrl": "https://open.spotify.com/track/7xHWNBFm6ObGEQPaUxHuKO",
-      "uri": "spotify:track:7xHWNBFm6ObGEQPaUxHuKO"
+      "uri": "spotify:track:7xHWNBFm6ObGEQPaUxHuKO",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "20RO66E2YhxDEM75kEQg5R",
       "name": "Madan",
       "artists": [
         {
+          "id": "0VVnWF3KNaa5O7ESohKhAx",
           "name": "Salif Keita"
         }
       ],
       "artistNames": "Salif Keita",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "1112B8aeJedHJvuYhJ8BV2",
+        "name": "Moffou",
+        "releaseDate": "2002-01-01",
+        "releaseYear": "2002"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c7e378297776e34c079fc704",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c7e378297776e34c079fc704",
       "durationMs": 359733,
       "durationFormatted": "5:59",
-      "previewUrl": "https://p.scdn.co/mp3-preview/2214d9ed42c0d575760b4c63a7dfa13947f99aad",
       "spotifyUrl": "https://open.spotify.com/track/20RO66E2YhxDEM75kEQg5R",
-      "uri": "spotify:track:20RO66E2YhxDEM75kEQg5R"
+      "uri": "spotify:track:20RO66E2YhxDEM75kEQg5R",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "3m5WQZeRfYjm0KlvXqOOX8",
       "name": "Far l'amore",
       "artists": [
         {
-          "name": "Bob Sinclar, Raffaella Carrà"
+          "id": "5YFS41yoX0YuFY39fq21oN",
+          "name": "Bob Sinclar"
+        },
+        {
+          "id": "6EVyI0S0b1Ld2nm37m5x85",
+          "name": "Raffaella Carrà"
         }
       ],
-      "artistNames": "Bob Sinclar, Raffaella Carrà",
+      "artistNames": "Bob Sinclar, Raffaella Carrà",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "12mDtYncYuHHwqgvnBdyow",
+        "name": "Disco Crash",
+        "releaseDate": "2011-01-01",
+        "releaseYear": "2011"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273a470b4379a80530774c13e8f",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851a470b4379a80530774c13e8f",
       "durationMs": 181693,
       "durationFormatted": "3:01",
-      "previewUrl": "https://p.scdn.co/mp3-preview/e082693f04c51580389e04542a0e3600718c4ab8",
       "spotifyUrl": "https://open.spotify.com/track/3m5WQZeRfYjm0KlvXqOOX8",
-      "uri": "spotify:track:3m5WQZeRfYjm0KlvXqOOX8"
+      "uri": "spotify:track:3m5WQZeRfYjm0KlvXqOOX8",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "0cAuqPI1R8RlFsXXWWO039",
       "name": "Don't You Know - Radio Edit",
       "artists": [
         {
-          "name": "Kungs, Jamie N Commons"
+          "id": "7keGfmQR4X5w0two1xKZ7d",
+          "name": "Kungs"
+        },
+        {
+          "id": "2FsZnS8gQ8jG1HGnPYNlm9",
+          "name": "Jamie N Commons"
         }
       ],
-      "artistNames": "Kungs, Jamie N Commons",
+      "artistNames": "Kungs, Jamie N Commons",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "3nxlM2DFwij3JVP55yNRya",
+        "name": "Layers",
+        "releaseDate": "2016-11-04",
+        "releaseYear": "2016"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273f504cc56f3bd99bc61929272",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851f504cc56f3bd99bc61929272",
       "durationMs": 184986,
       "durationFormatted": "3:04",
-      "previewUrl": "https://p.scdn.co/mp3-preview/e38f33875e51dc281e2b69ee6b7b0067a0bfaa72",
       "spotifyUrl": "https://open.spotify.com/track/0cAuqPI1R8RlFsXXWWO039",
-      "uri": "spotify:track:0cAuqPI1R8RlFsXXWWO039"
+      "uri": "spotify:track:0cAuqPI1R8RlFsXXWWO039",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "7KhrxbRmgecCVcwYyyHdRY",
       "name": "I Was Wrong - Acoustic",
       "artists": [
         {
+          "id": "7hOGhpa8RMSuDOWntGIAJt",
           "name": "A R I Z O N A"
         }
       ],
       "artistNames": "A R I Z O N A",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "1Iqj8W4JuB74I32deT1t95",
+        "name": "I Was Wrong (Acoustic)",
+        "releaseDate": "2016-09-30",
+        "releaseYear": "2016"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273ce6bf53f066964116b360ed7",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851ce6bf53f066964116b360ed7",
       "durationMs": 211525,
       "durationFormatted": "3:31",
-      "previewUrl": "https://p.scdn.co/mp3-preview/97b9c7db3b749091acd497260c84566e6ee4b9cc",
       "spotifyUrl": "https://open.spotify.com/track/7KhrxbRmgecCVcwYyyHdRY",
-      "uri": "spotify:track:7KhrxbRmgecCVcwYyyHdRY"
+      "uri": "spotify:track:7KhrxbRmgecCVcwYyyHdRY",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "5MIsgmxWOaftT7WXKznmZ7",
       "name": "Böyle Gelmiş Böyle Geçer Dünya",
       "artists": [
         {
+          "id": "5UNzYWTYkESx4sHCbVJRvG",
           "name": "Gönül Akkor"
         }
       ],
       "artistNames": "Gönül Akkor",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "0wlCaIwucfuYxXRqCDcGUS",
+        "name": "Yeşilçam Şarkıları Vol. 3 / Yıldızların Altında",
+        "releaseDate": "2007-04-19",
+        "releaseYear": "2007"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27372a0e0efd5cfe87816e862a0",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485172a0e0efd5cfe87816e862a0",
       "durationMs": 184830,
       "durationFormatted": "3:04",
-      "previewUrl": "https://p.scdn.co/mp3-preview/e08c0a8af9441332fd634526c9683d4ae538236a",
       "spotifyUrl": "https://open.spotify.com/track/5MIsgmxWOaftT7WXKznmZ7",
-      "uri": "spotify:track:5MIsgmxWOaftT7WXKznmZ7"
+      "uri": "spotify:track:5MIsgmxWOaftT7WXKznmZ7",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "1YLaJsTeBcKMaPkvgG0uSK",
       "name": "Hate Street Dialogue",
       "artists": [
         {
+          "id": "5PrHzxc3kFm4hIrGNmelpX",
           "name": "Rodríguez"
         }
       ],
       "artistNames": "Rodríguez",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "2Yhh7nipzwL5mftJcsV8SQ",
+        "name": "Cold Fact",
+        "releaseDate": "2008-08-19",
+        "releaseYear": "2008"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273220243bc0bdb1effaf45246e",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851220243bc0bdb1effaf45246e",
       "durationMs": 153653,
       "durationFormatted": "2:33",
-      "previewUrl": "https://p.scdn.co/mp3-preview/342c68134bcfbfc81ef48460d6d51f3a13f16176",
       "spotifyUrl": "https://open.spotify.com/track/1YLaJsTeBcKMaPkvgG0uSK",
-      "uri": "spotify:track:1YLaJsTeBcKMaPkvgG0uSK"
+      "uri": "spotify:track:1YLaJsTeBcKMaPkvgG0uSK",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "5XZyIOvleZYTh0DD399M90",
       "name": "tous les mêmes",
       "artists": [
         {
+          "id": "5j4HeCoUlzhfWtjAfM1acR",
           "name": "Stromae"
         }
       ],
       "artistNames": "Stromae",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "4WW3ME0M2dUoAK5hmbXsN7",
+        "name": "racine carrée",
+        "releaseDate": "2013-01-01",
+        "releaseYear": "2013"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2738a6bb98baff4c9b15f9972fc",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048518a6bb98baff4c9b15f9972fc",
       "durationMs": 210933,
       "durationFormatted": "3:30",
-      "previewUrl": "https://p.scdn.co/mp3-preview/e4c71b477a5c3f992b34bb57eabf6e1b94e69147",
       "spotifyUrl": "https://open.spotify.com/track/5XZyIOvleZYTh0DD399M90",
-      "uri": "spotify:track:5XZyIOvleZYTh0DD399M90"
+      "uri": "spotify:track:5XZyIOvleZYTh0DD399M90",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "6GyFP1nfCDB8lbD2bG0Hq9",
       "name": "Midnight City",
       "artists": [
         {
+          "id": "63MQldklfxkjYDoUE4Tppz",
           "name": "M83"
         }
       ],
       "artistNames": "M83",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "6EB14IXV5oyOiItGBv7mtG",
+        "name": "Hurry up, We're Dreaming",
+        "releaseDate": "2011-10-17",
+        "releaseYear": "2011"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27362100064780b1d919a95fcf4",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485162100064780b1d919a95fcf4",
       "durationMs": 243960,
       "durationFormatted": "4:03",
-      "previewUrl": "https://p.scdn.co/mp3-preview/7390c5b0499fa45b3c1e11e99075849b798675dd",
       "spotifyUrl": "https://open.spotify.com/track/6GyFP1nfCDB8lbD2bG0Hq9",
-      "uri": "spotify:track:6GyFP1nfCDB8lbD2bG0Hq9"
+      "uri": "spotify:track:6GyFP1nfCDB8lbD2bG0Hq9",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "0jSP6F0jRuCDwb1xOocgi6",
       "name": "Kek",
       "artists": [
         {
+          "id": "6j4NrXhIPC0abk489mzlJc",
           "name": "Yavuz Akyazıcı"
         }
       ],
       "artistNames": "Yavuz Akyazıcı",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "1znXjFj4VSPTH5zeiCTBVj",
+        "name": "Turkish Standards, Vol. 1",
+        "releaseDate": "2011-06-24",
+        "releaseYear": "2011"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2735ee69842b6a194d83c9770f9",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048515ee69842b6a194d83c9770f9",
       "durationMs": 355360,
       "durationFormatted": "5:55",
-      "previewUrl": "https://p.scdn.co/mp3-preview/e5a3ae7cabf4eacade96a06f4bf20e7f6bad46dc",
       "spotifyUrl": "https://open.spotify.com/track/0jSP6F0jRuCDwb1xOocgi6",
-      "uri": "spotify:track:0jSP6F0jRuCDwb1xOocgi6"
+      "uri": "spotify:track:0jSP6F0jRuCDwb1xOocgi6",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "5GmY5DDPOm2rf8IXP5jZDK",
       "name": "La Mordidita (feat. Yotuel) - Brian Cross Remix",
       "artists": [
         {
-          "name": "Ricky Martin, Yotuel, Brian Cross"
+          "id": "7slfeZO9LsJbWgpkIoXBUJ",
+          "name": "Ricky Martin"
+        },
+        {
+          "id": "3IzFiozYX6N0Qoz0drX8w8",
+          "name": "Yotuel"
+        },
+        {
+          "id": "6hKA4fRHqmcL8WYEmJfCaY",
+          "name": "Brian Cross"
         }
       ],
-      "artistNames": "Ricky Martin, Yotuel, Brian Cross",
+      "artistNames": "Ricky Martin, Yotuel, Brian Cross",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "01awfLFcYIjIhSCNEiGzQH",
+        "name": "La Mordidita (feat. Yotuel) [Brian Cross Remix]",
+        "releaseDate": "2015-06-02",
+        "releaseYear": "2015"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273ce5ebba972e01ae7a3e901ef",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851ce5ebba972e01ae7a3e901ef",
       "durationMs": 214153,
       "durationFormatted": "3:34",
-      "previewUrl": "https://p.scdn.co/mp3-preview/6ef34cb3669b70180acb9baa15da4cce5b7a0777",
       "spotifyUrl": "https://open.spotify.com/track/5GmY5DDPOm2rf8IXP5jZDK",
-      "uri": "spotify:track:5GmY5DDPOm2rf8IXP5jZDK"
+      "uri": "spotify:track:5GmY5DDPOm2rf8IXP5jZDK",
+      "addedAt": "2017-03-26T15:32:28Z",
+      "addedDate": "2017-03-26"
     },
     {
       "id": "0lc9D8qKdwqzfuPisIMSHL",
       "name": "Summer Dream",
       "artists": [
         {
+          "id": "0ACR3EfxpxBzV9srECTtae",
           "name": "Gary Owen"
         }
       ],
       "artistNames": "Gary Owen",
       "album": {
-        "name": "Shazam Şarkılarım",
-        "releaseYear": ""
+        "id": "5dVlIIomNFVkpKmkCmBq6Y",
+        "name": "Summer",
+        "releaseDate": "2006-08-29",
+        "releaseYear": "2006"
       },
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
-      "thumbnailUrl": "https://mosaic.scdn.co/60/ab67616d00001e0219f06fd0fc43d3ebed4f041dab67616d00001e023d18cec22e0ea98bc74e7cb0ab67616d00001e0272c44a5485b0a4b666e58068ab67616d00001e028a4409496dc76a5637e40840",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27363d5d41c6541ce3073beafcb",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485163d5d41c6541ce3073beafcb",
       "durationMs": 246080,
       "durationFormatted": "4:06",
-      "previewUrl": "https://p.scdn.co/mp3-preview/759f1cac00285481bc219940a2357f8ec0e23eef",
       "spotifyUrl": "https://open.spotify.com/track/0lc9D8qKdwqzfuPisIMSHL",
-      "uri": "spotify:track:0lc9D8qKdwqzfuPisIMSHL"
+      "uri": "spotify:track:0lc9D8qKdwqzfuPisIMSHL",
+      "addedAt": "2017-11-27T19:14:17Z",
+      "addedDate": "2017-11-27"
     }
   ]
 }
