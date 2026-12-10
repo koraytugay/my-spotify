@@ -4,7 +4,7 @@
   "description": "Somebody Somebody But you didn&#x27;t have to cut me off Make out like it never happened and that we were nothing And I don&#x27;t even need your lov",
   "public": true,
   "collaborative": false,
-  "tracksTotal": 81,
+  "tracksTotal": 79,
   "images": [
     {
       "height": null,
@@ -909,31 +909,6 @@
       "addedDate": "2024-09-13"
     },
     {
-      "id": "5314ajXvFNYciMlTf4g8mB",
-      "name": "STRIPPED AWAY",
-      "artists": [
-        {
-          "id": "19TrT7HHvfKG0DBhffPMbt",
-          "name": "Saint Capella"
-        }
-      ],
-      "artistNames": "Saint Capella",
-      "album": {
-        "id": "3LrJD2xaHHZaY2lhqj3iBX",
-        "name": "IN THE QUIET, UNDER THE STORM",
-        "releaseDate": "2026-10-09",
-        "releaseYear": "2026"
-      },
-      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2735367b95785aa86b4f5544653",
-      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048515367b95785aa86b4f5544653",
-      "durationMs": 296000,
-      "durationFormatted": "4:56",
-      "spotifyUrl": "https://open.spotify.com/track/5314ajXvFNYciMlTf4g8mB",
-      "uri": "spotify:track:5314ajXvFNYciMlTf4g8mB",
-      "addedAt": "2026-11-09T23:06:03Z",
-      "addedDate": "2026-11-09"
-    },
-    {
       "id": "2uJzzd1nnuTGgTF7nSBv1G",
       "name": "Midnight Shadows",
       "artists": [
@@ -1156,31 +1131,6 @@
       "uri": "spotify:track:5TR6YDpnaMvvv071cjMGvs",
       "addedAt": "2026-06-26T14:41:33Z",
       "addedDate": "2026-06-26"
-    },
-    {
-      "id": "5m5BogwvZSofHK26MBS2Qk",
-      "name": "FORGET MY NAME",
-      "artists": [
-        {
-          "id": "19TrT7HHvfKG0DBhffPMbt",
-          "name": "Saint Capella"
-        }
-      ],
-      "artistNames": "Saint Capella",
-      "album": {
-        "id": "3LrJD2xaHHZaY2lhqj3iBX",
-        "name": "IN THE QUIET, UNDER THE STORM",
-        "releaseDate": "2026-10-09",
-        "releaseYear": "2026"
-      },
-      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2735367b95785aa86b4f5544653",
-      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048515367b95785aa86b4f5544653",
-      "durationMs": 288000,
-      "durationFormatted": "4:48",
-      "spotifyUrl": "https://open.spotify.com/track/5m5BogwvZSofHK26MBS2Qk",
-      "uri": "spotify:track:5m5BogwvZSofHK26MBS2Qk",
-      "addedAt": "2026-11-09T23:10:17Z",
-      "addedDate": "2026-11-09"
     },
     {
       "id": "5aJuNfWZtM2jJVPot80xi9",
