@@ -5,7 +5,7 @@
     "description": "Somebody Somebody But you didn&#x27;t have to cut me off Make out like it never happened and that we were nothing And I don&#x27;t even need your lov",
     "public": true,
     "collaborative": false,
-    "tracksTotal": 79,
+    "tracksTotal": 81,
     "images": [
       {
         "height": null,
@@ -910,6 +910,31 @@
         "addedDate": "2024-09-13"
       },
       {
+        "id": "6WGOqYN8ZcFaAezmNpYie0",
+        "name": "Psychopathic",
+        "artists": [
+          {
+            "id": "7uPkytiMDojH3dZqEjfqYr",
+            "name": "The Rancho Park Devils"
+          }
+        ],
+        "artistNames": "The Rancho Park Devils",
+        "album": {
+          "id": "4rfABwYbaVdQWxxkxNRNzZ",
+          "name": "Baby",
+          "releaseDate": "2026-05-08",
+          "releaseYear": "2026"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c94f6852ad38eec451edf2fa",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c94f6852ad38eec451edf2fa",
+        "durationMs": 189546,
+        "durationFormatted": "3:09",
+        "spotifyUrl": "https://open.spotify.com/track/6WGOqYN8ZcFaAezmNpYie0",
+        "uri": "spotify:track:6WGOqYN8ZcFaAezmNpYie0",
+        "addedAt": "2026-12-10T15:08:29Z",
+        "addedDate": "2026-12-10"
+      },
+      {
         "id": "2uJzzd1nnuTGgTF7nSBv1G",
         "name": "Midnight Shadows",
         "artists": [
@@ -1132,6 +1157,35 @@
         "uri": "spotify:track:5TR6YDpnaMvvv071cjMGvs",
         "addedAt": "2026-06-26T14:41:33Z",
         "addedDate": "2026-06-26"
+      },
+      {
+        "id": "7G3DzlA8qBLglWcKJMMCN0",
+        "name": "Weightless",
+        "artists": [
+          {
+            "id": "6hyMWKbNA2fCZ9XsK0fdyg",
+            "name": "Stunned By A Wolf"
+          },
+          {
+            "id": "0RiYOz1B1brV2ksGLpITX1",
+            "name": "Warren Layne"
+          }
+        ],
+        "artistNames": "Stunned By A Wolf, Warren Layne",
+        "album": {
+          "id": "2TUqK2SH44oI9pJWMwhjSr",
+          "name": "Weightless",
+          "releaseDate": "2026-12-03",
+          "releaseYear": "2026"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c0abc0269d6c67a6531637e1",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c0abc0269d6c67a6531637e1",
+        "durationMs": 275920,
+        "durationFormatted": "4:35",
+        "spotifyUrl": "https://open.spotify.com/track/7G3DzlA8qBLglWcKJMMCN0",
+        "uri": "spotify:track:7G3DzlA8qBLglWcKJMMCN0",
+        "addedAt": "2026-12-10T16:14:11Z",
+        "addedDate": "2026-12-10"
       },
       {
         "id": "5aJuNfWZtM2jJVPot80xi9",
@@ -3582,11 +3636,11 @@
     "images": [
       {
         "height": null,
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
         "width": null
       }
     ],
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
     "owner": "ToggleNation",
     "spotifyUrl": "https://open.spotify.com/playlist/6bXGXE71qgLUWgdBDJ4qxF",
     "uri": "spotify:playlist:6bXGXE71qgLUWgdBDJ4qxF",
