@@ -55,21 +55,21 @@
   },
   {
     "rank": 7,
-    "id": "3N1B1g6JtIgd6ClRkzD4yT",
-    "name": "Savatage",
-    "genres": [],
-    "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebb91b8bd7d0db56c0b5779312",
-    "followers": 0,
-    "spotifyUrl": "https://open.spotify.com/artist/3N1B1g6JtIgd6ClRkzD4yT"
-  },
-  {
-    "rank": 8,
     "id": "4li4dx5mFgZlMVeHlARBHP",
     "name": "Nazan Öncel",
     "genres": [],
     "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb7b192fb14f8831b642d0b1aa",
     "followers": 0,
     "spotifyUrl": "https://open.spotify.com/artist/4li4dx5mFgZlMVeHlARBHP"
+  },
+  {
+    "rank": 8,
+    "id": "3N1B1g6JtIgd6ClRkzD4yT",
+    "name": "Savatage",
+    "genres": [],
+    "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebb91b8bd7d0db56c0b5779312",
+    "followers": 0,
+    "spotifyUrl": "https://open.spotify.com/artist/3N1B1g6JtIgd6ClRkzD4yT"
   },
   {
     "rank": 9,
