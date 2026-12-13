@@ -253,21 +253,21 @@
   },
   {
     "rank": 29,
-    "id": "0VsS7WKuNEsKGNIWuiwSyZ",
-    "name": "Gaye Su Akyol",
-    "genres": [],
-    "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebc5a67d643ea8a8e4e196b28e",
-    "followers": 0,
-    "spotifyUrl": "https://open.spotify.com/artist/0VsS7WKuNEsKGNIWuiwSyZ"
-  },
-  {
-    "rank": 30,
     "id": "4uGB0nZ5d1iCXS3sHR3pzm",
     "name": "Gökhan Türkmen",
     "genres": [],
     "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebecc4a1c2a6a66ac658f71e2c",
     "followers": 0,
     "spotifyUrl": "https://open.spotify.com/artist/4uGB0nZ5d1iCXS3sHR3pzm"
+  },
+  {
+    "rank": 30,
+    "id": "0VsS7WKuNEsKGNIWuiwSyZ",
+    "name": "Gaye Su Akyol",
+    "genres": [],
+    "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebc5a67d643ea8a8e4e196b28e",
+    "followers": 0,
+    "spotifyUrl": "https://open.spotify.com/artist/0VsS7WKuNEsKGNIWuiwSyZ"
   },
   {
     "rank": 31,
