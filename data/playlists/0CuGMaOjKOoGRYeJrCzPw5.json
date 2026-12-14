@@ -4,15 +4,15 @@
   "description": "Somebody Somebody But you didn&#x27;t have to cut me off Make out like it never happened and that we were nothing And I don&#x27;t even need your lov",
   "public": true,
   "collaborative": false,
-  "tracksTotal": 81,
+  "tracksTotal": 79,
   "images": [
     {
       "height": null,
-      "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
       "width": null
     }
   ],
-  "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+  "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
   "owner": "MAFE 06",
   "spotifyUrl": "https://open.spotify.com/playlist/0CuGMaOjKOoGRYeJrCzPw5",
   "uri": "spotify:playlist:0CuGMaOjKOoGRYeJrCzPw5",
@@ -45,31 +45,6 @@
       "uri": "spotify:track:1qDrWA6lyx8cLECdZE7TV7",
       "addedAt": "2024-07-25T21:50:33Z",
       "addedDate": "2024-07-25"
-    },
-    {
-      "id": "2d22c2vWbXxtm7QjxwP3IT",
-      "name": "Morning - Live",
-      "artists": [
-        {
-          "id": "3tQx1LPXbsYjE9VwN1Peaa",
-          "name": "Marc E. Bassy"
-        }
-      ],
-      "artistNames": "Marc E. Bassy",
-      "album": {
-        "id": "21SSuCOiJ5372NqyNYFuJk",
-        "name": "Morning (Live)",
-        "releaseDate": "2026-11-13",
-        "releaseYear": "2026"
-      },
-      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273ede43b93237b59b658ed560b",
-      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851ede43b93237b59b658ed560b",
-      "durationMs": 208269,
-      "durationFormatted": "3:28",
-      "spotifyUrl": "https://open.spotify.com/track/2d22c2vWbXxtm7QjxwP3IT",
-      "uri": "spotify:track:2d22c2vWbXxtm7QjxwP3IT",
-      "addedAt": "2026-11-13T16:02:59Z",
-      "addedDate": "2026-11-13"
     },
     {
       "id": "1jitlWJElKJ10yt3dKN9Xv",
@@ -1567,31 +1542,6 @@
       "uri": "spotify:track:5fYBOVdmGKEsqK3u5pk2j5",
       "addedAt": "2024-09-13T14:02:02Z",
       "addedDate": "2024-09-13"
-    },
-    {
-      "id": "4NLP2BqrMCPZ4dcVHiWyY6",
-      "name": "Fantasy",
-      "artists": [
-        {
-          "id": "0oxfBYRg92iOJNoLcIt5GN",
-          "name": "Joseph Trem"
-        }
-      ],
-      "artistNames": "Joseph Trem",
-      "album": {
-        "id": "7Be6MV2ZCuY4LJ1ssMzels",
-        "name": "Fantasy",
-        "releaseDate": "2026-10-09",
-        "releaseYear": "2026"
-      },
-      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273169684838c7a3d39786e451d",
-      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851169684838c7a3d39786e451d",
-      "durationMs": 169351,
-      "durationFormatted": "2:49",
-      "spotifyUrl": "https://open.spotify.com/track/4NLP2BqrMCPZ4dcVHiWyY6",
-      "uri": "spotify:track:4NLP2BqrMCPZ4dcVHiWyY6",
-      "addedAt": "2026-11-18T19:12:55Z",
-      "addedDate": "2026-11-18"
     },
     {
       "id": "0tCLEnxwsUH9z82uDF9ZGA",
