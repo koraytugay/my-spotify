@@ -4,15 +4,15 @@
   "description": "Somebody Somebody But you didn&#x27;t have to cut me off Make out like it never happened and that we were nothing And I don&#x27;t even need your lov",
   "public": true,
   "collaborative": false,
-  "tracksTotal": 79,
+  "tracksTotal": 81,
   "images": [
     {
       "height": null,
-      "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
+      "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
       "width": null
     }
   ],
-  "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
+  "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
   "owner": "MAFE 06",
   "spotifyUrl": "https://open.spotify.com/playlist/0CuGMaOjKOoGRYeJrCzPw5",
   "uri": "spotify:playlist:0CuGMaOjKOoGRYeJrCzPw5",
@@ -45,6 +45,31 @@
       "uri": "spotify:track:1qDrWA6lyx8cLECdZE7TV7",
       "addedAt": "2024-07-25T21:50:33Z",
       "addedDate": "2024-07-25"
+    },
+    {
+      "id": "0YuyWX0zIFDmlt7TLbcb87",
+      "name": "Black Pearl Summer",
+      "artists": [
+        {
+          "id": "0OBgzNzxjVAGrqGjHnXwGa",
+          "name": "Fanny Alexandra"
+        }
+      ],
+      "artistNames": "Fanny Alexandra",
+      "album": {
+        "id": "2UNpLyCy9kQ9S2DM9WGoXE",
+        "name": "Black Pearl Summer",
+        "releaseDate": "2026-09-11",
+        "releaseYear": "2026"
+      },
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2734839eb23523cd768545d7baa",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048514839eb23523cd768545d7baa",
+      "durationMs": 329906,
+      "durationFormatted": "5:29",
+      "spotifyUrl": "https://open.spotify.com/track/0YuyWX0zIFDmlt7TLbcb87",
+      "uri": "spotify:track:0YuyWX0zIFDmlt7TLbcb87",
+      "addedAt": "2026-12-14T13:12:34Z",
+      "addedDate": "2026-12-14"
     },
     {
       "id": "1jitlWJElKJ10yt3dKN9Xv",
@@ -1542,6 +1567,31 @@
       "uri": "spotify:track:5fYBOVdmGKEsqK3u5pk2j5",
       "addedAt": "2024-09-13T14:02:02Z",
       "addedDate": "2024-09-13"
+    },
+    {
+      "id": "0UyjfPqzCKI1VWrdXMyI8g",
+      "name": "Feloncholy",
+      "artists": [
+        {
+          "id": "3j6ZTLub4b9G6huqfRDIIM",
+          "name": "Franky Fugazi"
+        }
+      ],
+      "artistNames": "Franky Fugazi",
+      "album": {
+        "id": "2hCnzF24TLqykYFYx0LcvC",
+        "name": "Feloncholy",
+        "releaseDate": "2025-04-25",
+        "releaseYear": "2025"
+      },
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273692e2487f25a9d8bd492bf98",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851692e2487f25a9d8bd492bf98",
+      "durationMs": 222461,
+      "durationFormatted": "3:42",
+      "spotifyUrl": "https://open.spotify.com/track/0UyjfPqzCKI1VWrdXMyI8g",
+      "uri": "spotify:track:0UyjfPqzCKI1VWrdXMyI8g",
+      "addedAt": "2026-12-14T13:41:25Z",
+      "addedDate": "2026-12-14"
     },
     {
       "id": "0tCLEnxwsUH9z82uDF9ZGA",
