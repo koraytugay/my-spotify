@@ -4,7 +4,7 @@
   "description": "Somebody Somebody But you didn&#x27;t have to cut me off Make out like it never happened and that we were nothing And I don&#x27;t even need your lov",
   "public": true,
   "collaborative": false,
-  "tracksTotal": 74,
+  "tracksTotal": 76,
   "images": [
     {
       "height": null,
@@ -99,31 +99,6 @@
       "uri": "spotify:track:1jitlWJElKJ10yt3dKN9Xv",
       "addedAt": "2024-09-13T14:04:07Z",
       "addedDate": "2024-09-13"
-    },
-    {
-      "id": "6UXIIouX9xDWhkHQxWRfKZ",
-      "name": "Dairy Queen Parking Lot",
-      "artists": [
-        {
-          "id": "06tlUDQ810M5DKdRB4GL9F",
-          "name": "The Whitt Brothers and Her"
-        }
-      ],
-      "artistNames": "The Whitt Brothers and Her",
-      "album": {
-        "id": "4lr0t9vfiEgkRVm6yTPaWd",
-        "name": "Dairy Queen Parking Lot",
-        "releaseDate": "2026-04-23",
-        "releaseYear": "2026"
-      },
-      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2731a85be673154b2839eacaa4e",
-      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048511a85be673154b2839eacaa4e",
-      "durationMs": 228995,
-      "durationFormatted": "3:48",
-      "spotifyUrl": "https://open.spotify.com/track/6UXIIouX9xDWhkHQxWRfKZ",
-      "uri": "spotify:track:6UXIIouX9xDWhkHQxWRfKZ",
-      "addedAt": "2026-11-20T14:52:54Z",
-      "addedDate": "2026-11-20"
     },
     {
       "id": "30Ibd8DfBVvHriUOdJPpHA",
@@ -585,6 +560,31 @@
       "addedDate": "2024-09-13"
     },
     {
+      "id": "1g0BgaweAxDeb5H4Jx3L7R",
+      "name": "Foolish Things",
+      "artists": [
+        {
+          "id": "6bBLszPA3sl3UOzEnBBG06",
+          "name": "Novangogh"
+        }
+      ],
+      "artistNames": "Novangogh",
+      "album": {
+        "id": "07AKcdxUo37wvekfB4gPYs",
+        "name": "Foolish Things",
+        "releaseDate": "2026-04-11",
+        "releaseYear": "2026"
+      },
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273e805d33cb5469ed0b2f8561c",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851e805d33cb5469ed0b2f8561c",
+      "durationMs": 265688,
+      "durationFormatted": "4:25",
+      "spotifyUrl": "https://open.spotify.com/track/1g0BgaweAxDeb5H4Jx3L7R",
+      "uri": "spotify:track:1g0BgaweAxDeb5H4Jx3L7R",
+      "addedAt": "2026-12-16T14:59:07Z",
+      "addedDate": "2026-12-16"
+    },
+    {
       "id": "0LbA2OXF3g21WO3vDPwHmC",
       "name": "Enero En Nueva York",
       "artists": [
@@ -616,31 +616,6 @@
       "uri": "spotify:track:0LbA2OXF3g21WO3vDPwHmC",
       "addedAt": "2026-06-17T02:33:21Z",
       "addedDate": "2026-06-17"
-    },
-    {
-      "id": "5I1P5imSqhKzzvzT1ANYo7",
-      "name": "In Case You Didn't Know",
-      "artists": [
-        {
-          "id": "0HbgMMqF4aX360PDtShYe2",
-          "name": "Kiah Rogers"
-        }
-      ],
-      "artistNames": "Kiah Rogers",
-      "album": {
-        "id": "3YMetSDr93ziAvTd9dB22x",
-        "name": "In Case You Didn't Know",
-        "releaseDate": "2026-11-08",
-        "releaseYear": "2026"
-      },
-      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273eb43c71612419fb11c73c52f",
-      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851eb43c71612419fb11c73c52f",
-      "durationMs": 124421,
-      "durationFormatted": "2:04",
-      "spotifyUrl": "https://open.spotify.com/track/5I1P5imSqhKzzvzT1ANYo7",
-      "uri": "spotify:track:5I1P5imSqhKzzvzT1ANYo7",
-      "addedAt": "2026-11-20T14:47:14Z",
-      "addedDate": "2026-11-20"
     },
     {
       "id": "04t0G1yf4nVc5qxTb8ASQu",
@@ -697,6 +672,31 @@
       "addedDate": "2024-09-13"
     },
     {
+      "id": "504kbK9yDP0AYF96Ea6gEt",
+      "name": "The Beast I'm Meant to Be",
+      "artists": [
+        {
+          "id": "5raxbmyz3nrUvTltDWpfEh",
+          "name": "Matt Wolejsza"
+        }
+      ],
+      "artistNames": "Matt Wolejsza",
+      "album": {
+        "id": "45ngM3YXRV8BrswDJZEhAN",
+        "name": "The Beast I'm Meant to Be",
+        "releaseDate": "2025-04-18",
+        "releaseYear": "2025"
+      },
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730d0b6bb24ab5ec6ea76d0c8e",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510d0b6bb24ab5ec6ea76d0c8e",
+      "durationMs": 285357,
+      "durationFormatted": "4:45",
+      "spotifyUrl": "https://open.spotify.com/track/504kbK9yDP0AYF96Ea6gEt",
+      "uri": "spotify:track:504kbK9yDP0AYF96Ea6gEt",
+      "addedAt": "2026-12-16T16:33:06Z",
+      "addedDate": "2026-12-16"
+    },
+    {
       "id": "5aDdG6MrOtxPiuPejIgj6F",
       "name": "El Ganador",
       "artists": [
@@ -724,6 +724,31 @@
       "uri": "spotify:track:5aDdG6MrOtxPiuPejIgj6F",
       "addedAt": "2024-09-13T14:04:02Z",
       "addedDate": "2024-09-13"
+    },
+    {
+      "id": "5VnKccOxmUjCEG7vFTHkU1",
+      "name": "VIVO",
+      "artists": [
+        {
+          "id": "0sBaCZqgnxNM8Hd9VLfsWk",
+          "name": "Andrés Alzate"
+        }
+      ],
+      "artistNames": "Andrés Alzate",
+      "album": {
+        "id": "5mIEdDZjK1wlQ2Wbd8nhOc",
+        "name": "VIVO",
+        "releaseDate": "2025-06-19",
+        "releaseYear": "2025"
+      },
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2739ce1af8ddf767d0c7a6ec009",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048519ce1af8ddf767d0c7a6ec009",
+      "durationMs": 194179,
+      "durationFormatted": "3:14",
+      "spotifyUrl": "https://open.spotify.com/track/5VnKccOxmUjCEG7vFTHkU1",
+      "uri": "spotify:track:5VnKccOxmUjCEG7vFTHkU1",
+      "addedAt": "2026-12-16T16:34:53Z",
+      "addedDate": "2026-12-16"
     },
     {
       "id": "0nwi5cJKDYDGzXPrK1lzTO",
@@ -778,6 +803,31 @@
       "uri": "spotify:track:0KBJnzUxJc1tN5rB3OZoPt",
       "addedAt": "2024-09-13T14:02:02Z",
       "addedDate": "2024-09-13"
+    },
+    {
+      "id": "3ienTzTyVWKpvARw6vuJul",
+      "name": "So I Took a Nap",
+      "artists": [
+        {
+          "id": "02hrCJVg7zdcRz5WreSWXj",
+          "name": "Palomar Sunroom"
+        }
+      ],
+      "artistNames": "Palomar Sunroom",
+      "album": {
+        "id": "1yO5dcUGnS21HVoAPKuHV0",
+        "name": "Greenbirds",
+        "releaseDate": "2026-06-17",
+        "releaseYear": "2026"
+      },
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273a3ed2cf6c62ef4d312476e18",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851a3ed2cf6c62ef4d312476e18",
+      "durationMs": 231723,
+      "durationFormatted": "3:51",
+      "spotifyUrl": "https://open.spotify.com/track/3ienTzTyVWKpvARw6vuJul",
+      "uri": "spotify:track:3ienTzTyVWKpvARw6vuJul",
+      "addedAt": "2026-12-16T19:06:24Z",
+      "addedDate": "2026-12-16"
     },
     {
       "id": "07uZjrjFWEUGNEL0mGLicl",
@@ -944,6 +994,31 @@
       "uri": "spotify:track:1zebrlnS8iBSOSDVCcwTK7",
       "addedAt": "2024-09-13T14:01:41Z",
       "addedDate": "2024-09-13"
+    },
+    {
+      "id": "1Yzrb6sSECkafJrWR7LCAG",
+      "name": "Shut Up & Listen",
+      "artists": [
+        {
+          "id": "76AHxZEVmDPdwWWMs6JqVj",
+          "name": "Jill Stanley"
+        }
+      ],
+      "artistNames": "Jill Stanley",
+      "album": {
+        "id": "4hankXFieD0s3f8P1DARQy",
+        "name": "Shut Up & Listen",
+        "releaseDate": "2026-12-04",
+        "releaseYear": "2026"
+      },
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2735ce6c57f4fa2adf665da95e1",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048515ce6c57f4fa2adf665da95e1",
+      "durationMs": 261492,
+      "durationFormatted": "4:21",
+      "spotifyUrl": "https://open.spotify.com/track/1Yzrb6sSECkafJrWR7LCAG",
+      "uri": "spotify:track:1Yzrb6sSECkafJrWR7LCAG",
+      "addedAt": "2026-12-16T15:57:02Z",
+      "addedDate": "2026-12-16"
     },
     {
       "id": "4o35g6xblMQTdd0aejLk7Z",
@@ -1116,31 +1191,6 @@
       "addedDate": "2024-09-13"
     },
     {
-      "id": "0v42QhhAKmKXAtKT63hjkM",
-      "name": "Johnny",
-      "artists": [
-        {
-          "id": "7hjwyt81tmesvZBT0CaIhd",
-          "name": "Lawrence Long"
-        }
-      ],
-      "artistNames": "Lawrence Long",
-      "album": {
-        "id": "7liaSI0P9ia22yOEi3lFUG",
-        "name": "Caradine Street",
-        "releaseDate": "2026-11-07",
-        "releaseYear": "2026"
-      },
-      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273fd233f1ac6c2506136851b10",
-      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851fd233f1ac6c2506136851b10",
-      "durationMs": 304535,
-      "durationFormatted": "5:04",
-      "spotifyUrl": "https://open.spotify.com/track/0v42QhhAKmKXAtKT63hjkM",
-      "uri": "spotify:track:0v42QhhAKmKXAtKT63hjkM",
-      "addedAt": "2026-11-20T15:27:13Z",
-      "addedDate": "2026-11-20"
-    },
-    {
       "id": "5tvjL2T8ivK0CcLfm7RKld",
       "name": "Calientita",
       "artists": [
@@ -1197,31 +1247,6 @@
       "uri": "spotify:track:52JMuYbqES4401sbcCUiuC",
       "addedAt": "2024-09-13T14:02:02Z",
       "addedDate": "2024-09-13"
-    },
-    {
-      "id": "3UXWdcilLdzol9U787DKNd",
-      "name": "Promises, Promises",
-      "artists": [
-        {
-          "id": "7hjwyt81tmesvZBT0CaIhd",
-          "name": "Lawrence Long"
-        }
-      ],
-      "artistNames": "Lawrence Long",
-      "album": {
-        "id": "7liaSI0P9ia22yOEi3lFUG",
-        "name": "Caradine Street",
-        "releaseDate": "2026-11-07",
-        "releaseYear": "2026"
-      },
-      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273fd233f1ac6c2506136851b10",
-      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851fd233f1ac6c2506136851b10",
-      "durationMs": 193227,
-      "durationFormatted": "3:13",
-      "spotifyUrl": "https://open.spotify.com/track/3UXWdcilLdzol9U787DKNd",
-      "uri": "spotify:track:3UXWdcilLdzol9U787DKNd",
-      "addedAt": "2026-11-20T15:23:48Z",
-      "addedDate": "2026-11-20"
     },
     {
       "id": "0Jg9JvS0jzSDFMnUrEWqTF",
@@ -1359,31 +1384,6 @@
       "uri": "spotify:track:7BLdwcYz4cCgm5KsySAznb",
       "addedAt": "2024-09-13T14:04:02Z",
       "addedDate": "2024-09-13"
-    },
-    {
-      "id": "4gpLkVdnsdetFI17uXmkNY",
-      "name": "Back in the Tailgate Lot",
-      "artists": [
-        {
-          "id": "2MZFYDEhPOQojVGZd4wi4s",
-          "name": "Ash Insley"
-        }
-      ],
-      "artistNames": "Ash Insley",
-      "album": {
-        "id": "3yqdUjGUB6pq98eWqFx8ov",
-        "name": "Back in the Tailgate Lot",
-        "releaseDate": "2026-11-11",
-        "releaseYear": "2026"
-      },
-      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273719fa617f2ab4963b3fcf633",
-      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851719fa617f2ab4963b3fcf633",
-      "durationMs": 198520,
-      "durationFormatted": "3:18",
-      "spotifyUrl": "https://open.spotify.com/track/4gpLkVdnsdetFI17uXmkNY",
-      "uri": "spotify:track:4gpLkVdnsdetFI17uXmkNY",
-      "addedAt": "2026-11-20T16:17:37Z",
-      "addedDate": "2026-11-20"
     },
     {
       "id": "3OfNXAA1M3hmyjCAScsKwQ",
@@ -1531,29 +1531,29 @@
       "addedDate": "2024-09-13"
     },
     {
-      "id": "56hqTkNrduuBtLilKwmTQB",
-      "name": "Too Much",
+      "id": "0iI8hj1l7CR2O4jV9eNm4j",
+      "name": "MAGIA",
       "artists": [
         {
-          "id": "10LBfcS3SRojvj2bYyXUf9",
-          "name": "Uby"
+          "id": "0sBaCZqgnxNM8Hd9VLfsWk",
+          "name": "Andrés Alzate"
         }
       ],
-      "artistNames": "Uby",
+      "artistNames": "Andrés Alzate",
       "album": {
-        "id": "4JeRisuUQFK4IkGSxq9S0d",
-        "name": "Too Much",
-        "releaseDate": "2026-06-12",
+        "id": "0hWLss45cPzGLqFK7OMuCf",
+        "name": "MAGIA",
+        "releaseDate": "2026-05-25",
         "releaseYear": "2026"
       },
-      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273f71c8863de60b7185e445b5c",
-      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851f71c8863de60b7185e445b5c",
-      "durationMs": 192440,
-      "durationFormatted": "3:12",
-      "spotifyUrl": "https://open.spotify.com/track/56hqTkNrduuBtLilKwmTQB",
-      "uri": "spotify:track:56hqTkNrduuBtLilKwmTQB",
-      "addedAt": "2026-11-24T22:00:07Z",
-      "addedDate": "2026-11-24"
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c4d8c28083b307c5fb2138f4",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c4d8c28083b307c5fb2138f4",
+      "durationMs": 185743,
+      "durationFormatted": "3:05",
+      "spotifyUrl": "https://open.spotify.com/track/0iI8hj1l7CR2O4jV9eNm4j",
+      "uri": "spotify:track:0iI8hj1l7CR2O4jV9eNm4j",
+      "addedAt": "2026-12-16T16:39:30Z",
+      "addedDate": "2026-12-16"
     },
     {
       "id": "3vkYspVLTTaeJhAsBXh491",
@@ -1709,6 +1709,31 @@
       "addedDate": "2024-09-13"
     },
     {
+      "id": "5kmsxu83owzZahjpFpSqfj",
+      "name": "Don't Run Scared",
+      "artists": [
+        {
+          "id": "0NsNmg9wzSKFmx3KYWEgZi",
+          "name": "Philip Kampff"
+        }
+      ],
+      "artistNames": "Philip Kampff",
+      "album": {
+        "id": "61iKCGvPWJzfcs77Mywj0n",
+        "name": "Don't Run Scared",
+        "releaseDate": "2026-12-04",
+        "releaseYear": "2026"
+      },
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273645839b042df97e11fd56ee6",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851645839b042df97e11fd56ee6",
+      "durationMs": 216808,
+      "durationFormatted": "3:36",
+      "spotifyUrl": "https://open.spotify.com/track/5kmsxu83owzZahjpFpSqfj",
+      "uri": "spotify:track:5kmsxu83owzZahjpFpSqfj",
+      "addedAt": "2026-12-16T19:42:04Z",
+      "addedDate": "2026-12-16"
+    },
+    {
       "id": "0Bq7UQv3bdHZX7NhNKlJCJ",
       "name": "Otro Día",
       "artists": [
@@ -1769,6 +1794,31 @@
       "uri": "spotify:track:4f88pWvf9LmXIWB1B7UvRI",
       "addedAt": "2024-09-13T14:01:40Z",
       "addedDate": "2024-09-13"
+    },
+    {
+      "id": "1n6Nlc3RH6EsgcFfzfMgLa",
+      "name": "Pro Poser",
+      "artists": [
+        {
+          "id": "0DFcIQcpoAhG0ONPSy3mGy",
+          "name": "As Good As Dead"
+        }
+      ],
+      "artistNames": "As Good As Dead",
+      "album": {
+        "id": "1VvUyRakxqJWhZ5is542dr",
+        "name": "Pro Poser",
+        "releaseDate": "2026-12-08",
+        "releaseYear": "2026"
+      },
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2733ca362aa0af0a7e9757b1dd0",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048513ca362aa0af0a7e9757b1dd0",
+      "durationMs": 212000,
+      "durationFormatted": "3:32",
+      "spotifyUrl": "https://open.spotify.com/track/1n6Nlc3RH6EsgcFfzfMgLa",
+      "uri": "spotify:track:1n6Nlc3RH6EsgcFfzfMgLa",
+      "addedAt": "2026-12-16T20:21:13Z",
+      "addedDate": "2026-12-16"
     },
     {
       "id": "5PvQ94rMWihogUjW95JXjq",
