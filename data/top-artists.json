@@ -19,21 +19,21 @@
   },
   {
     "rank": 3,
-    "id": "3Meu28o8P5z9Zjm6NTGihT",
-    "name": "Agalloch",
-    "genres": [],
-    "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebea06e6637a861aba6cba7e58",
-    "followers": 0,
-    "spotifyUrl": "https://open.spotify.com/artist/3Meu28o8P5z9Zjm6NTGihT"
-  },
-  {
-    "rank": 4,
     "id": "2NFrAuh8RQdQoS7iYFbckw",
     "name": "The Midnight",
     "genres": [],
     "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebbeb65e1c821ecd888cf5e115",
     "followers": 0,
     "spotifyUrl": "https://open.spotify.com/artist/2NFrAuh8RQdQoS7iYFbckw"
+  },
+  {
+    "rank": 4,
+    "id": "3Meu28o8P5z9Zjm6NTGihT",
+    "name": "Agalloch",
+    "genres": [],
+    "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebea06e6637a861aba6cba7e58",
+    "followers": 0,
+    "spotifyUrl": "https://open.spotify.com/artist/3Meu28o8P5z9Zjm6NTGihT"
   },
   {
     "rank": 5,

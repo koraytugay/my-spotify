@@ -5,15 +5,15 @@
     "description": "Somebody Somebody But you didn&#x27;t have to cut me off Make out like it never happened and that we were nothing And I don&#x27;t even need your lov",
     "public": true,
     "collaborative": false,
-    "tracksTotal": 81,
+    "tracksTotal": 74,
     "images": [
       {
         "height": null,
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
         "width": null
       }
     ],
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
     "owner": "MAFE 06",
     "spotifyUrl": "https://open.spotify.com/playlist/0CuGMaOjKOoGRYeJrCzPw5",
     "uri": "spotify:playlist:0CuGMaOjKOoGRYeJrCzPw5",
@@ -586,31 +586,6 @@
         "addedDate": "2024-09-13"
       },
       {
-        "id": "0EGzRP5en0gxZjXTdA8CbA",
-        "name": "Irresistible and irresponsible",
-        "artists": [
-          {
-            "id": "5soSqlhJcOSSepRKJJajjX",
-            "name": "Andarnio dj"
-          }
-        ],
-        "artistNames": "Andarnio dj",
-        "album": {
-          "id": "7jyrR5mIyLvwMMqRl9o23p",
-          "name": "Irresistible and irresponsible",
-          "releaseDate": "2026-11-16",
-          "releaseYear": "2026"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b27372390f499e76fd1e0510e615",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485172390f499e76fd1e0510e615",
-        "durationMs": 209555,
-        "durationFormatted": "3:29",
-        "spotifyUrl": "https://open.spotify.com/track/0EGzRP5en0gxZjXTdA8CbA",
-        "uri": "spotify:track:0EGzRP5en0gxZjXTdA8CbA",
-        "addedAt": "2026-11-18T13:15:12Z",
-        "addedDate": "2026-11-18"
-      },
-      {
         "id": "0LbA2OXF3g21WO3vDPwHmC",
         "name": "Enero En Nueva York",
         "artists": [
@@ -723,31 +698,6 @@
         "addedDate": "2024-09-13"
       },
       {
-        "id": "50hdV9WQSJisIpDRvyYWMf",
-        "name": "i don't know if i want to be friends",
-        "artists": [
-          {
-            "id": "4UEYNHoYh7N7WDvJFtfMVb",
-            "name": "eddie"
-          }
-        ],
-        "artistNames": "eddie",
-        "album": {
-          "id": "2r2KqujoAs4BqgjvyxR6L0",
-          "name": "i don't know if i want to be friends",
-          "releaseDate": "2026-11-06",
-          "releaseYear": "2026"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b27368385596f6d6e46ba39330ed",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485168385596f6d6e46ba39330ed",
-        "durationMs": 231989,
-        "durationFormatted": "3:51",
-        "spotifyUrl": "https://open.spotify.com/track/50hdV9WQSJisIpDRvyYWMf",
-        "uri": "spotify:track:50hdV9WQSJisIpDRvyYWMf",
-        "addedAt": "2026-11-18T14:10:19Z",
-        "addedDate": "2026-11-18"
-      },
-      {
         "id": "5aDdG6MrOtxPiuPejIgj6F",
         "name": "El Ganador",
         "artists": [
@@ -775,31 +725,6 @@
         "uri": "spotify:track:5aDdG6MrOtxPiuPejIgj6F",
         "addedAt": "2024-09-13T14:04:02Z",
         "addedDate": "2024-09-13"
-      },
-      {
-        "id": "6dyXsCRtHY5e5cJMW9vajP",
-        "name": "Shattered Grid",
-        "artists": [
-          {
-            "id": "1dv7kl0bDhajnaMnJgQEr9",
-            "name": "Shattered Grid"
-          }
-        ],
-        "artistNames": "Shattered Grid",
-        "album": {
-          "id": "5fb0bmLDScN9jo1MA1jS0v",
-          "name": "Shattered Grid",
-          "releaseDate": "2026-11-12",
-          "releaseYear": "2026"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732fda80e2cee2cfba21ae975a",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048512fda80e2cee2cfba21ae975a",
-        "durationMs": 210800,
-        "durationFormatted": "3:30",
-        "spotifyUrl": "https://open.spotify.com/track/6dyXsCRtHY5e5cJMW9vajP",
-        "uri": "spotify:track:6dyXsCRtHY5e5cJMW9vajP",
-        "addedAt": "2026-11-17T22:46:03Z",
-        "addedDate": "2026-11-17"
       },
       {
         "id": "0nwi5cJKDYDGzXPrK1lzTO",
@@ -854,31 +779,6 @@
         "uri": "spotify:track:0KBJnzUxJc1tN5rB3OZoPt",
         "addedAt": "2024-09-13T14:02:02Z",
         "addedDate": "2024-09-13"
-      },
-      {
-        "id": "0tTusvQddF4oZaI3jFiEae",
-        "name": "Dear Eye",
-        "artists": [
-          {
-            "id": "7KZZJzOk611xQHJKKkIFWj",
-            "name": "t3ba"
-          }
-        ],
-        "artistNames": "t3ba",
-        "album": {
-          "id": "1FMO8y0IcEHZ7xqn31TtFJ",
-          "name": "Obstruction",
-          "releaseDate": "2026-11-15",
-          "releaseYear": "2026"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273084a438de232fde7e72a4ada",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851084a438de232fde7e72a4ada",
-        "durationMs": 275027,
-        "durationFormatted": "4:35",
-        "spotifyUrl": "https://open.spotify.com/track/0tTusvQddF4oZaI3jFiEae",
-        "uri": "spotify:track:0tTusvQddF4oZaI3jFiEae",
-        "addedAt": "2026-11-18T13:44:53Z",
-        "addedDate": "2026-11-18"
       },
       {
         "id": "07uZjrjFWEUGNEL0mGLicl",
@@ -1045,31 +945,6 @@
         "uri": "spotify:track:1zebrlnS8iBSOSDVCcwTK7",
         "addedAt": "2024-09-13T14:01:41Z",
         "addedDate": "2024-09-13"
-      },
-      {
-        "id": "2lQqQrnzQEuXqTqGiVWVwM",
-        "name": "Dull",
-        "artists": [
-          {
-            "id": "7KZZJzOk611xQHJKKkIFWj",
-            "name": "t3ba"
-          }
-        ],
-        "artistNames": "t3ba",
-        "album": {
-          "id": "1FMO8y0IcEHZ7xqn31TtFJ",
-          "name": "Obstruction",
-          "releaseDate": "2026-11-15",
-          "releaseYear": "2026"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273084a438de232fde7e72a4ada",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851084a438de232fde7e72a4ada",
-        "durationMs": 201586,
-        "durationFormatted": "3:21",
-        "spotifyUrl": "https://open.spotify.com/track/2lQqQrnzQEuXqTqGiVWVwM",
-        "uri": "spotify:track:2lQqQrnzQEuXqTqGiVWVwM",
-        "addedAt": "2026-11-18T13:48:53Z",
-        "addedDate": "2026-11-18"
       },
       {
         "id": "4o35g6xblMQTdd0aejLk7Z",
@@ -1835,31 +1710,6 @@
         "addedDate": "2024-09-13"
       },
       {
-        "id": "2uY0pTBtMm9C8eNYU5mhGI",
-        "name": "Gettin Lit Tonight",
-        "artists": [
-          {
-            "id": "06tlUDQ810M5DKdRB4GL9F",
-            "name": "The Whitt Brothers and Her"
-          }
-        ],
-        "artistNames": "The Whitt Brothers and Her",
-        "album": {
-          "id": "5YeJ6lqFCxzTKKraBtz89l",
-          "name": "Gettin Lit Tonight",
-          "releaseDate": "2026-11-12",
-          "releaseYear": "2026"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b27358be67a1e3b4583f5b8f8f9b",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485158be67a1e3b4583f5b8f8f9b",
-        "durationMs": 259959,
-        "durationFormatted": "4:19",
-        "spotifyUrl": "https://open.spotify.com/track/2uY0pTBtMm9C8eNYU5mhGI",
-        "uri": "spotify:track:2uY0pTBtMm9C8eNYU5mhGI",
-        "addedAt": "2026-11-18T16:16:31Z",
-        "addedDate": "2026-11-18"
-      },
-      {
         "id": "0Bq7UQv3bdHZX7NhNKlJCJ",
         "name": "Otro Día",
         "artists": [
@@ -1920,31 +1770,6 @@
         "uri": "spotify:track:4f88pWvf9LmXIWB1B7UvRI",
         "addedAt": "2024-09-13T14:01:40Z",
         "addedDate": "2024-09-13"
-      },
-      {
-        "id": "6SOn22bbdAeUVoM5ro5OLN",
-        "name": "Last Train",
-        "artists": [
-          {
-            "id": "20zO2EPptHqoKy1ME1QgoZ",
-            "name": "Harmony Highway VDC"
-          }
-        ],
-        "artistNames": "Harmony Highway VDC",
-        "album": {
-          "id": "04DdJ8nvA66cYNv9hZo2hJ",
-          "name": "Last Train",
-          "releaseDate": "2026-11-13",
-          "releaseYear": "2026"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c780733988f10a2ef96625fc",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c780733988f10a2ef96625fc",
-        "durationMs": 241760,
-        "durationFormatted": "4:01",
-        "spotifyUrl": "https://open.spotify.com/track/6SOn22bbdAeUVoM5ro5OLN",
-        "uri": "spotify:track:6SOn22bbdAeUVoM5ro5OLN",
-        "addedAt": "2026-11-18T16:44:27Z",
-        "addedDate": "2026-11-18"
       },
       {
         "id": "5PvQ94rMWihogUjW95JXjq",
@@ -4948,11 +4773,11 @@
     "images": [
       {
         "height": null,
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84bcdf88d9a5c29673c853cb2b",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84bcdf88d9a5c29673c853cb2b",
         "width": null
       }
     ],
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84bcdf88d9a5c29673c853cb2b",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84bcdf88d9a5c29673c853cb2b",
     "owner": "Acconcia",
     "spotifyUrl": "https://open.spotify.com/playlist/4CuqBD01YP6xntST1gcCrG",
     "uri": "spotify:playlist:4CuqBD01YP6xntST1gcCrG",
