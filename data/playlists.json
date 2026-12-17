@@ -5,7 +5,7 @@
     "description": "Somebody Somebody But you didn&#x27;t have to cut me off Make out like it never happened and that we were nothing And I don&#x27;t even need your lov",
     "public": true,
     "collaborative": false,
-    "tracksTotal": 78,
+    "tracksTotal": 81,
     "images": [
       {
         "height": null,
@@ -1242,6 +1242,31 @@
         "addedDate": "2024-09-13"
       },
       {
+        "id": "0MOlqKcGD4aq5yx2T4ofyy",
+        "name": "Chasing Rainbows",
+        "artists": [
+          {
+            "id": "3s8eaGK62RIp4o67g63jf9",
+            "name": "Blakhat"
+          }
+        ],
+        "artistNames": "Blakhat",
+        "album": {
+          "id": "0Zbe1BAJrRWjfz0f9dC3rD",
+          "name": "Chasing Rainbows",
+          "releaseDate": "2026-08-13",
+          "releaseYear": "2026"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2733a229e7f226e2b3cce90ace4",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048513a229e7f226e2b3cce90ace4",
+        "durationMs": 280796,
+        "durationFormatted": "4:40",
+        "spotifyUrl": "https://open.spotify.com/track/0MOlqKcGD4aq5yx2T4ofyy",
+        "uri": "spotify:track:0MOlqKcGD4aq5yx2T4ofyy",
+        "addedAt": "2026-12-17T13:20:33Z",
+        "addedDate": "2026-12-17"
+      },
+      {
         "id": "5tvjL2T8ivK0CcLfm7RKld",
         "name": "Calientita",
         "artists": [
@@ -1298,6 +1323,31 @@
         "uri": "spotify:track:52JMuYbqES4401sbcCUiuC",
         "addedAt": "2024-09-13T14:02:02Z",
         "addedDate": "2024-09-13"
+      },
+      {
+        "id": "4Q2q7dgQDGZhySei7PTFLv",
+        "name": "Casual Cruelty",
+        "artists": [
+          {
+            "id": "59elJ0RlNrjmvKaM0JYgG2",
+            "name": "Bloody Love Affair"
+          }
+        ],
+        "artistNames": "Bloody Love Affair",
+        "album": {
+          "id": "5zb2sHcWefsAA6z4pCvivP",
+          "name": "Casual Cruelty",
+          "releaseDate": "2026-10-30",
+          "releaseYear": "2026"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273ddf306069e45f68642e5772a",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851ddf306069e45f68642e5772a",
+        "durationMs": 350631,
+        "durationFormatted": "5:50",
+        "spotifyUrl": "https://open.spotify.com/track/4Q2q7dgQDGZhySei7PTFLv",
+        "uri": "spotify:track:4Q2q7dgQDGZhySei7PTFLv",
+        "addedAt": "2026-12-17T14:10:39Z",
+        "addedDate": "2026-12-17"
       },
       {
         "id": "0Jg9JvS0jzSDFMnUrEWqTF",
@@ -1435,6 +1485,31 @@
         "uri": "spotify:track:7BLdwcYz4cCgm5KsySAznb",
         "addedAt": "2024-09-13T14:04:02Z",
         "addedDate": "2024-09-13"
+      },
+      {
+        "id": "1qUvHOmBMPqCrwjDQwmnkI",
+        "name": "When The World Calls Your Name",
+        "artists": [
+          {
+            "id": "1RmOAUKygKSekt5kVe9mNJ",
+            "name": "The Dina Preston Band"
+          }
+        ],
+        "artistNames": "The Dina Preston Band",
+        "album": {
+          "id": "76ugCkJSzZefivuCCZ79KL",
+          "name": "When The World Calls Your Name",
+          "releaseDate": "2026-11-23",
+          "releaseYear": "2026"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2737d16e521601f361967e46631",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048517d16e521601f361967e46631",
+        "durationMs": 224454,
+        "durationFormatted": "3:44",
+        "spotifyUrl": "https://open.spotify.com/track/1qUvHOmBMPqCrwjDQwmnkI",
+        "uri": "spotify:track:1qUvHOmBMPqCrwjDQwmnkI",
+        "addedAt": "2026-12-17T13:59:54Z",
+        "addedDate": "2026-12-17"
       },
       {
         "id": "3OfNXAA1M3hmyjCAScsKwQ",
