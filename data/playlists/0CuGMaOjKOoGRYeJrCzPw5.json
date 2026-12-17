@@ -4,7 +4,7 @@
   "description": "Somebody Somebody But you didn&#x27;t have to cut me off Make out like it never happened and that we were nothing And I don&#x27;t even need your lov",
   "public": true,
   "collaborative": false,
-  "tracksTotal": 76,
+  "tracksTotal": 78,
   "images": [
     {
       "height": null,
@@ -99,6 +99,31 @@
       "uri": "spotify:track:1jitlWJElKJ10yt3dKN9Xv",
       "addedAt": "2024-09-13T14:04:07Z",
       "addedDate": "2024-09-13"
+    },
+    {
+      "id": "4G7mKi0Cg86mGHXMzEAeRl",
+      "name": "I Like Love You",
+      "artists": [
+        {
+          "id": "7uPkytiMDojH3dZqEjfqYr",
+          "name": "The Rancho Park Devils"
+        }
+      ],
+      "artistNames": "The Rancho Park Devils",
+      "album": {
+        "id": "4rfABwYbaVdQWxxkxNRNzZ",
+        "name": "Baby",
+        "releaseDate": "2026-05-08",
+        "releaseYear": "2026"
+      },
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c94f6852ad38eec451edf2fa",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c94f6852ad38eec451edf2fa",
+      "durationMs": 194253,
+      "durationFormatted": "3:14",
+      "spotifyUrl": "https://open.spotify.com/track/4G7mKi0Cg86mGHXMzEAeRl",
+      "uri": "spotify:track:4G7mKi0Cg86mGHXMzEAeRl",
+      "addedAt": "2026-12-16T22:56:16Z",
+      "addedDate": "2026-12-16"
     },
     {
       "id": "30Ibd8DfBVvHriUOdJPpHA",
@@ -616,6 +641,31 @@
       "uri": "spotify:track:0LbA2OXF3g21WO3vDPwHmC",
       "addedAt": "2026-06-17T02:33:21Z",
       "addedDate": "2026-06-17"
+    },
+    {
+      "id": "6QiS6amxRd8CcfQ6hA1w1I",
+      "name": "Deception-Lies",
+      "artists": [
+        {
+          "id": "0SZV3U9Gt2bKHRaM9SghKz",
+          "name": "The Love Imperative"
+        }
+      ],
+      "artistNames": "The Love Imperative",
+      "album": {
+        "id": "6qg51Y9mPtrANh8wOXM2U0",
+        "name": "Deception-Lies",
+        "releaseDate": "2026-07-21",
+        "releaseYear": "2026"
+      },
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2736187bdf72d726475213ed66b",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048516187bdf72d726475213ed66b",
+      "durationMs": 279159,
+      "durationFormatted": "4:39",
+      "spotifyUrl": "https://open.spotify.com/track/6QiS6amxRd8CcfQ6hA1w1I",
+      "uri": "spotify:track:6QiS6amxRd8CcfQ6hA1w1I",
+      "addedAt": "2026-12-16T23:37:24Z",
+      "addedDate": "2026-12-16"
     },
     {
       "id": "04t0G1yf4nVc5qxTb8ASQu",
