@@ -5,15 +5,15 @@
     "description": "Somebody Somebody But you didn&#x27;t have to cut me off Make out like it never happened and that we were nothing And I don&#x27;t even need your lov",
     "public": true,
     "collaborative": false,
-    "tracksTotal": 79,
+    "tracksTotal": 77,
     "images": [
       {
         "height": null,
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
         "width": null
       }
     ],
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
     "owner": "MAFE 06",
     "spotifyUrl": "https://open.spotify.com/playlist/0CuGMaOjKOoGRYeJrCzPw5",
     "uri": "spotify:playlist:0CuGMaOjKOoGRYeJrCzPw5",
@@ -1665,31 +1665,6 @@
         "addedDate": "2024-09-13"
       },
       {
-        "id": "3Tk2ZXpzzb6hLUfK9IIBRm",
-        "name": "Battle Cry",
-        "artists": [
-          {
-            "id": "0E8fHh9XSpIDP7K45aquA3",
-            "name": "Seraphina"
-          }
-        ],
-        "artistNames": "Seraphina",
-        "album": {
-          "id": "3poZds6d6RHLXKsjWitExX",
-          "name": "Battle Cry",
-          "releaseDate": "2026-11-27",
-          "releaseYear": "2026"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273b5e1ac93dd7b887f440dabda",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851b5e1ac93dd7b887f440dabda",
-        "durationMs": 225635,
-        "durationFormatted": "3:45",
-        "spotifyUrl": "https://open.spotify.com/track/3Tk2ZXpzzb6hLUfK9IIBRm",
-        "uri": "spotify:track:3Tk2ZXpzzb6hLUfK9IIBRm",
-        "addedAt": "2026-12-07T15:39:38Z",
-        "addedDate": "2026-12-07"
-      },
-      {
         "id": "78n0OeThTl9hDHcq3EVjrh",
         "name": "Around The World",
         "artists": [
@@ -2177,31 +2152,6 @@
         "uri": "spotify:track:4HYSBUR88sZqBYuFEbHByM",
         "addedAt": "2024-09-13T14:01:41Z",
         "addedDate": "2024-09-13"
-      },
-      {
-        "id": "46azUu7muADonzRP4DWwtr",
-        "name": "IN2U",
-        "artists": [
-          {
-            "id": "6VkTXM4qLG3lTIgavw7I5U",
-            "name": "Stoker"
-          }
-        ],
-        "artistNames": "Stoker",
-        "album": {
-          "id": "1U5Vo2YIKG16I8fydR8Hnd",
-          "name": "IN2U",
-          "releaseDate": "2026-09-18",
-          "releaseYear": "2026"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2734a592e68f0ef7e0379705b76",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048514a592e68f0ef7e0379705b76",
-        "durationMs": 194991,
-        "durationFormatted": "3:14",
-        "spotifyUrl": "https://open.spotify.com/track/46azUu7muADonzRP4DWwtr",
-        "uri": "spotify:track:46azUu7muADonzRP4DWwtr",
-        "addedAt": "2026-11-27T14:16:49Z",
-        "addedDate": "2026-11-27"
       },
       {
         "id": "4sP5CGdDRGTyMqsl2J5cW4",
@@ -3586,11 +3536,11 @@
     "images": [
       {
         "height": null,
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
         "width": null
       }
     ],
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
     "owner": "ToggleNation",
     "spotifyUrl": "https://open.spotify.com/playlist/6bXGXE71qgLUWgdBDJ4qxF",
     "uri": "spotify:playlist:6bXGXE71qgLUWgdBDJ4qxF",
