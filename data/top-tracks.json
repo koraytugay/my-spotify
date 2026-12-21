@@ -131,16 +131,6 @@
   },
   {
     "rank": 14,
-    "id": "28uitw2AXQQIUHvSJW9qy6",
-    "name": "Days of Thunder",
-    "artistNames": "The Midnight",
-    "albumName": "Days of Thunder",
-    "coverUrl": "https://i.scdn.co/image/ab67616d0000b273dffe8e5a1e7c4eed82fbbfd5",
-    "durationFormatted": "5:24",
-    "spotifyUrl": "https://open.spotify.com/track/28uitw2AXQQIUHvSJW9qy6"
-  },
-  {
-    "rank": 15,
     "id": "05lem7bHWxyo98HOwPmils",
     "name": "Hope Leaves",
     "artistNames": "Opeth",
@@ -150,7 +140,7 @@
     "spotifyUrl": "https://open.spotify.com/track/05lem7bHWxyo98HOwPmils"
   },
   {
-    "rank": 16,
+    "rank": 15,
     "id": "3rSBC54a06a8Bamie645eO",
     "name": "Peruvian Skies",
     "artistNames": "Dream Theater",
@@ -158,6 +148,16 @@
     "coverUrl": "https://i.scdn.co/image/ab67616d0000b273b626a1ebbdf1041d873a6331",
     "durationFormatted": "6:43",
     "spotifyUrl": "https://open.spotify.com/track/3rSBC54a06a8Bamie645eO"
+  },
+  {
+    "rank": 16,
+    "id": "28uitw2AXQQIUHvSJW9qy6",
+    "name": "Days of Thunder",
+    "artistNames": "The Midnight",
+    "albumName": "Days of Thunder",
+    "coverUrl": "https://i.scdn.co/image/ab67616d0000b273dffe8e5a1e7c4eed82fbbfd5",
+    "durationFormatted": "5:24",
+    "spotifyUrl": "https://open.spotify.com/track/28uitw2AXQQIUHvSJW9qy6"
   },
   {
     "rank": 17,
@@ -191,16 +191,6 @@
   },
   {
     "rank": 20,
-    "id": "5MPLeS9KdZlA04OOCUb5Bt",
-    "name": "Los Angeles",
-    "artistNames": "The Midnight",
-    "albumName": "Days of Thunder",
-    "coverUrl": "https://i.scdn.co/image/ab67616d0000b273dffe8e5a1e7c4eed82fbbfd5",
-    "durationFormatted": "6:29",
-    "spotifyUrl": "https://open.spotify.com/track/5MPLeS9KdZlA04OOCUb5Bt"
-  },
-  {
-    "rank": 21,
     "id": "5HGzGElmhG7Fk2d0qh00Zh",
     "name": "Isolation Years",
     "artistNames": "Opeth",
@@ -210,7 +200,7 @@
     "spotifyUrl": "https://open.spotify.com/track/5HGzGElmhG7Fk2d0qh00Zh"
   },
   {
-    "rank": 22,
+    "rank": 21,
     "id": "6QKhecJ2JuajCTPTtYkKUQ",
     "name": "Afraid to Shoot Strangers - 2015 Remaster",
     "artistNames": "Iron Maiden",
@@ -220,7 +210,7 @@
     "spotifyUrl": "https://open.spotify.com/track/6QKhecJ2JuajCTPTtYkKUQ"
   },
   {
-    "rank": 23,
+    "rank": 22,
     "id": "20K0BwwzSchxPyuvrwQ94O",
     "name": "Anadolu Ejderi",
     "artistNames": "Gaye Su Akyol",
@@ -228,6 +218,16 @@
     "coverUrl": "https://i.scdn.co/image/ab67616d0000b273368acedb5c264f7704b1e492",
     "durationFormatted": "4:02",
     "spotifyUrl": "https://open.spotify.com/track/20K0BwwzSchxPyuvrwQ94O"
+  },
+  {
+    "rank": 23,
+    "id": "5MPLeS9KdZlA04OOCUb5Bt",
+    "name": "Los Angeles",
+    "artistNames": "The Midnight",
+    "albumName": "Days of Thunder",
+    "coverUrl": "https://i.scdn.co/image/ab67616d0000b273dffe8e5a1e7c4eed82fbbfd5",
+    "durationFormatted": "6:29",
+    "spotifyUrl": "https://open.spotify.com/track/5MPLeS9KdZlA04OOCUb5Bt"
   },
   {
     "rank": 24,
@@ -261,16 +261,6 @@
   },
   {
     "rank": 27,
-    "id": "6mB9A9YLbY4jxpKX5EYAnT",
-    "name": "Sunset",
-    "artistNames": "The Midnight",
-    "albumName": "Endless Summer",
-    "coverUrl": "https://i.scdn.co/image/ab67616d0000b27366f27b0ef0b92099a1927721",
-    "durationFormatted": "5:26",
-    "spotifyUrl": "https://open.spotify.com/track/6mB9A9YLbY4jxpKX5EYAnT"
-  },
-  {
-    "rank": 28,
     "id": "3P0LXXybFHgu2aY1NyGViV",
     "name": "Coil",
     "artistNames": "Opeth",
@@ -280,7 +270,7 @@
     "spotifyUrl": "https://open.spotify.com/track/3P0LXXybFHgu2aY1NyGViV"
   },
   {
-    "rank": 29,
+    "rank": 28,
     "id": "20ToJxHZS0icU10tNbuWQg",
     "name": "A Bir",
     "artistNames": "Kurban",
@@ -288,6 +278,16 @@
     "coverUrl": "https://i.scdn.co/image/ab67616d0000b273123a1612ed69c39cbce6cc2f",
     "durationFormatted": "0:44",
     "spotifyUrl": "https://open.spotify.com/track/20ToJxHZS0icU10tNbuWQg"
+  },
+  {
+    "rank": 29,
+    "id": "6mB9A9YLbY4jxpKX5EYAnT",
+    "name": "Sunset",
+    "artistNames": "The Midnight",
+    "albumName": "Endless Summer",
+    "coverUrl": "https://i.scdn.co/image/ab67616d0000b27366f27b0ef0b92099a1927721",
+    "durationFormatted": "5:26",
+    "spotifyUrl": "https://open.spotify.com/track/6mB9A9YLbY4jxpKX5EYAnT"
   },
   {
     "rank": 30,
@@ -371,16 +371,6 @@
   },
   {
     "rank": 38,
-    "id": "1wJ5Z1Nkcqknyi2U2mjL0G",
-    "name": "In The Shadow Of Our Pale Companion - 2016 - Remaster",
-    "artistNames": "Agalloch",
-    "albumName": "The Mantle (2016 Remaster)",
-    "coverUrl": "https://i.scdn.co/image/ab67616d0000b2738643b1779936c3dc7de03c65",
-    "durationFormatted": "14:52",
-    "spotifyUrl": "https://open.spotify.com/track/1wJ5Z1Nkcqknyi2U2mjL0G"
-  },
-  {
-    "rank": 39,
     "id": "4B3Ms1qv49YEwRzJS5gdQk",
     "name": "Meet Your Maker",
     "artistNames": "In Flames",
@@ -390,7 +380,7 @@
     "spotifyUrl": "https://open.spotify.com/track/4B3Ms1qv49YEwRzJS5gdQk"
   },
   {
-    "rank": 40,
+    "rank": 39,
     "id": "34JS7SWgCH3282btYwsPWQ",
     "name": "Alias",
     "artistNames": "In Flames",
@@ -400,7 +390,7 @@
     "spotifyUrl": "https://open.spotify.com/track/34JS7SWgCH3282btYwsPWQ"
   },
   {
-    "rank": 41,
+    "rank": 40,
     "id": "4MNYmTlgIA82YZorRH0HH9",
     "name": "Let It Rain",
     "artistNames": "Tracy Chapman",
@@ -410,7 +400,7 @@
     "spotifyUrl": "https://open.spotify.com/track/4MNYmTlgIA82YZorRH0HH9"
   },
   {
-    "rank": 42,
+    "rank": 41,
     "id": "0fBPwRmfNmOdpNcxOoli9Q",
     "name": "Harvest",
     "artistNames": "Opeth",
@@ -418,6 +408,16 @@
     "coverUrl": "https://i.scdn.co/image/ab67616d0000b27313d0ed017d3ad35ed6bd1e90",
     "durationFormatted": "6:01",
     "spotifyUrl": "https://open.spotify.com/track/0fBPwRmfNmOdpNcxOoli9Q"
+  },
+  {
+    "rank": 42,
+    "id": "1wJ5Z1Nkcqknyi2U2mjL0G",
+    "name": "In The Shadow Of Our Pale Companion - 2016 - Remaster",
+    "artistNames": "Agalloch",
+    "albumName": "The Mantle (2016 Remaster)",
+    "coverUrl": "https://i.scdn.co/image/ab67616d0000b2738643b1779936c3dc7de03c65",
+    "durationFormatted": "14:52",
+    "spotifyUrl": "https://open.spotify.com/track/1wJ5Z1Nkcqknyi2U2mjL0G"
   },
   {
     "rank": 43,
@@ -431,26 +431,6 @@
   },
   {
     "rank": 44,
-    "id": "0v6ivHTT6dmuOtge9LeaCn",
-    "name": "Jason",
-    "artistNames": "The Midnight, Nikki Flores",
-    "albumName": "Endless Summer",
-    "coverUrl": "https://i.scdn.co/image/ab67616d0000b27366f27b0ef0b92099a1927721",
-    "durationFormatted": "5:31",
-    "spotifyUrl": "https://open.spotify.com/track/0v6ivHTT6dmuOtge9LeaCn"
-  },
-  {
-    "rank": 45,
-    "id": "5lVsAfvY2ij8A2T6oYdAyt",
-    "name": "Vampires",
-    "artistNames": "The Midnight",
-    "albumName": "Endless Summer",
-    "coverUrl": "https://i.scdn.co/image/ab67616d0000b27366f27b0ef0b92099a1927721",
-    "durationFormatted": "5:17",
-    "spotifyUrl": "https://open.spotify.com/track/5lVsAfvY2ij8A2T6oYdAyt"
-  },
-  {
-    "rank": 46,
     "id": "0qTctGYxe64fe6VXsXv8tr",
     "name": "Gyroscope",
     "artistNames": "In Flames",
@@ -460,7 +440,7 @@
     "spotifyUrl": "https://open.spotify.com/track/0qTctGYxe64fe6VXsXv8tr"
   },
   {
-    "rank": 47,
+    "rank": 45,
     "id": "1S3DPRNNYpKXmWlM5QyzhR",
     "name": "Food for the Gods",
     "artistNames": "In Flames",
@@ -470,7 +450,7 @@
     "spotifyUrl": "https://open.spotify.com/track/1S3DPRNNYpKXmWlM5QyzhR"
   },
   {
-    "rank": 48,
+    "rank": 46,
     "id": "31mcY0ozVICuIRoTEiB612",
     "name": "The Hive",
     "artistNames": "In Flames",
@@ -480,7 +460,7 @@
     "spotifyUrl": "https://open.spotify.com/track/31mcY0ozVICuIRoTEiB612"
   },
   {
-    "rank": 49,
+    "rank": 47,
     "id": "4vNF8FttXvMvK6yJF87IDu",
     "name": "Dialogue with the Stars",
     "artistNames": "In Flames",
@@ -490,7 +470,7 @@
     "spotifyUrl": "https://open.spotify.com/track/4vNF8FttXvMvK6yJF87IDu"
   },
   {
-    "rank": 50,
+    "rank": 48,
     "id": "4hPKcFdm7yZ5Y4rdPtyDoO",
     "name": "Navigate the Seas of the Sun",
     "artistNames": "Bruce Dickinson",
@@ -498,5 +478,25 @@
     "coverUrl": "https://i.scdn.co/image/ab67616d0000b2739d773e317f313cb5b2027771",
     "durationFormatted": "5:51",
     "spotifyUrl": "https://open.spotify.com/track/4hPKcFdm7yZ5Y4rdPtyDoO"
+  },
+  {
+    "rank": 49,
+    "id": "05QrRP2vcoad6HHRQ5AXjL",
+    "name": "To Tame a Land - 2015 Remaster",
+    "artistNames": "Iron Maiden",
+    "albumName": "Piece of Mind (2015 Remaster)",
+    "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
+    "durationFormatted": "7:28",
+    "spotifyUrl": "https://open.spotify.com/track/05QrRP2vcoad6HHRQ5AXjL"
+  },
+  {
+    "rank": 50,
+    "id": "1J9ylqJ29VS6yFhIkkNBzL",
+    "name": "Revelations - 2015 Remaster",
+    "artistNames": "Iron Maiden",
+    "albumName": "Piece of Mind (2015 Remaster)",
+    "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732277d1a849a63c7075ec38ff",
+    "durationFormatted": "6:49",
+    "spotifyUrl": "https://open.spotify.com/track/1J9ylqJ29VS6yFhIkkNBzL"
   }
 ]

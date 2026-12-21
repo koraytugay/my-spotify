@@ -5,15 +5,15 @@
     "description": "Somebody Somebody But you didn&#x27;t have to cut me off Make out like it never happened and that we were nothing And I don&#x27;t even need your lov",
     "public": true,
     "collaborative": false,
-    "tracksTotal": 77,
+    "tracksTotal": 81,
     "images": [
       {
         "height": null,
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
         "width": null
       }
     ],
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
     "owner": "MAFE 06",
     "spotifyUrl": "https://open.spotify.com/playlist/0CuGMaOjKOoGRYeJrCzPw5",
     "uri": "spotify:playlist:0CuGMaOjKOoGRYeJrCzPw5",
@@ -497,6 +497,31 @@
         "uri": "spotify:track:33I0daJjUGJQNsV3ZbnncM",
         "addedAt": "2024-09-13T14:01:44Z",
         "addedDate": "2024-09-13"
+      },
+      {
+        "id": "4b1qu5j38CGcnVMVK9JREI",
+        "name": "Let Yesterday Be",
+        "artists": [
+          {
+            "id": "1KWFwZC1sBR2U7P6v61ay3",
+            "name": "JRH"
+          }
+        ],
+        "artistNames": "JRH",
+        "album": {
+          "id": "1xwwNaWaeTT6EbefYAaEC6",
+          "name": "Let Yesterday Be",
+          "releaseDate": "2026-12-18",
+          "releaseYear": "2026"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2738d6eda4d9d0e8ea1ae8d0cc7",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048518d6eda4d9d0e8ea1ae8d0cc7",
+        "durationMs": 253500,
+        "durationFormatted": "4:13",
+        "spotifyUrl": "https://open.spotify.com/track/4b1qu5j38CGcnVMVK9JREI",
+        "uri": "spotify:track:4b1qu5j38CGcnVMVK9JREI",
+        "addedAt": "2026-12-21T13:26:51Z",
+        "addedDate": "2026-12-21"
       },
       {
         "id": "5yxiUxWYuIoZjLdZgAPygR",
@@ -1354,6 +1379,31 @@
         "addedDate": "2024-09-13"
       },
       {
+        "id": "3wkCPiw4ga3qjyXn7CHNsx",
+        "name": "Crushin'",
+        "artists": [
+          {
+            "id": "5Qz3mapYgECPHpCJVEuFAh",
+            "name": "Paul Russell"
+          }
+        ],
+        "artistNames": "Paul Russell",
+        "album": {
+          "id": "2YekQ73JfdHmDg54fTU11k",
+          "name": "Crushin'",
+          "releaseDate": "2026-10-24",
+          "releaseYear": "2026"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c60552f339e4a49694aa913f",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c60552f339e4a49694aa913f",
+        "durationMs": 226392,
+        "durationFormatted": "3:46",
+        "spotifyUrl": "https://open.spotify.com/track/3wkCPiw4ga3qjyXn7CHNsx",
+        "uri": "spotify:track:3wkCPiw4ga3qjyXn7CHNsx",
+        "addedAt": "2026-12-21T14:27:20Z",
+        "addedDate": "2026-12-21"
+      },
+      {
         "id": "7xFHpC8J4EwEb1B6ySVw87",
         "name": "La Tuerca",
         "artists": [
@@ -1663,6 +1713,31 @@
         "uri": "spotify:track:3vkYspVLTTaeJhAsBXh491",
         "addedAt": "2024-09-13T14:03:55Z",
         "addedDate": "2024-09-13"
+      },
+      {
+        "id": "6ActECidCAbjx5blIVoPYF",
+        "name": "Love Me Like Lola Does",
+        "artists": [
+          {
+            "id": "5Qz3mapYgECPHpCJVEuFAh",
+            "name": "Paul Russell"
+          }
+        ],
+        "artistNames": "Paul Russell",
+        "album": {
+          "id": "7nuPqNsdSJHSTCprWX5E9A",
+          "name": "Love Me Like Lola Does",
+          "releaseDate": "2026-08-21",
+          "releaseYear": "2026"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273acf25a7f3349ac91f073bf03",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851acf25a7f3349ac91f073bf03",
+        "durationMs": 172800,
+        "durationFormatted": "2:52",
+        "spotifyUrl": "https://open.spotify.com/track/6ActECidCAbjx5blIVoPYF",
+        "uri": "spotify:track:6ActECidCAbjx5blIVoPYF",
+        "addedAt": "2026-12-21T14:03:59Z",
+        "addedDate": "2026-12-21"
       },
       {
         "id": "78n0OeThTl9hDHcq3EVjrh",
@@ -2154,6 +2229,31 @@
         "addedDate": "2024-09-13"
       },
       {
+        "id": "6RQjaV3v6d5QUTUutnbDYj",
+        "name": "Don't Hit Send",
+        "artists": [
+          {
+            "id": "5Qz3mapYgECPHpCJVEuFAh",
+            "name": "Paul Russell"
+          }
+        ],
+        "artistNames": "Paul Russell",
+        "album": {
+          "id": "0L5EV7NF71RX8ACg0JyUDx",
+          "name": "Don't Hit Send",
+          "releaseDate": "2026-12-11",
+          "releaseYear": "2026"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2738b2eb55274140da116ed543a",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048518b2eb55274140da116ed543a",
+        "durationMs": 191000,
+        "durationFormatted": "3:11",
+        "spotifyUrl": "https://open.spotify.com/track/6RQjaV3v6d5QUTUutnbDYj",
+        "uri": "spotify:track:6RQjaV3v6d5QUTUutnbDYj",
+        "addedAt": "2026-12-21T14:56:59Z",
+        "addedDate": "2026-12-21"
+      },
+      {
         "id": "4sP5CGdDRGTyMqsl2J5cW4",
         "name": "Boomerang",
         "artists": [
@@ -2216,693 +2316,439 @@
   {
     "id": "2A24n1ySx0RoMO7JQpsqYn",
     "name": "My Smart Mix",
-    "description": "Smart Mix: Mega 50 Library Shuffle | Updated Sep 7, 2026 | 50 tracks",
+    "description": "Smart Mix: Mega 50 Library Shuffle | Updated Dec 21, 2026 | 50 tracks",
     "public": true,
     "collaborative": false,
     "tracksTotal": 50,
     "images": [
       {
         "height": 640,
-        "url": "https://mosaic.scdn.co/640/ab67616d00001e026a74089537c2dbd548c4a95eab67616d00001e027d783205a6529d87b73098b5ab67616d00001e0291885a4d35db67a2ef3eda07ab67616d00001e02ec351e05f8bcf97e7999ac64",
+        "url": "https://mosaic.scdn.co/640/ab67616d00001e02123a1612ed69c39cbce6cc2fab67616d00001e021310670cbb82f06474372cfdab67616d00001e021d742027836d2d03cb5e0c4bab67616d00001e025a9d26999d4a1ede2886068b",
         "width": 640
       },
       {
         "height": 300,
-        "url": "https://mosaic.scdn.co/300/ab67616d00001e026a74089537c2dbd548c4a95eab67616d00001e027d783205a6529d87b73098b5ab67616d00001e0291885a4d35db67a2ef3eda07ab67616d00001e02ec351e05f8bcf97e7999ac64",
+        "url": "https://mosaic.scdn.co/300/ab67616d00001e02123a1612ed69c39cbce6cc2fab67616d00001e021310670cbb82f06474372cfdab67616d00001e021d742027836d2d03cb5e0c4bab67616d00001e025a9d26999d4a1ede2886068b",
         "width": 300
       },
       {
         "height": 60,
-        "url": "https://mosaic.scdn.co/60/ab67616d00001e026a74089537c2dbd548c4a95eab67616d00001e027d783205a6529d87b73098b5ab67616d00001e0291885a4d35db67a2ef3eda07ab67616d00001e02ec351e05f8bcf97e7999ac64",
+        "url": "https://mosaic.scdn.co/60/ab67616d00001e02123a1612ed69c39cbce6cc2fab67616d00001e021310670cbb82f06474372cfdab67616d00001e021d742027836d2d03cb5e0c4bab67616d00001e025a9d26999d4a1ede2886068b",
         "width": 60
       }
     ],
-    "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e026a74089537c2dbd548c4a95eab67616d00001e027d783205a6529d87b73098b5ab67616d00001e0291885a4d35db67a2ef3eda07ab67616d00001e02ec351e05f8bcf97e7999ac64",
+    "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e02123a1612ed69c39cbce6cc2fab67616d00001e021310670cbb82f06474372cfdab67616d00001e021d742027836d2d03cb5e0c4bab67616d00001e025a9d26999d4a1ede2886068b",
     "owner": "koraytugay",
     "spotifyUrl": "https://open.spotify.com/playlist/2A24n1ySx0RoMO7JQpsqYn",
     "uri": "spotify:playlist:2A24n1ySx0RoMO7JQpsqYn",
     "tracks": [
       {
-        "id": "04T0z8DsBGUv1ze5ltZdDn",
-        "name": "Aşk Oyunu",
+        "id": "2JhJOPGvtqMpj5RQC8cIYf",
+        "name": "Perfect Strangers",
         "artists": [
           {
-            "id": "2RQ8NtUmg5y6tfbvCwX8jI",
-            "name": "Kenan Doğulu"
+            "id": "568ZhdwyaiCyOGJRtNYhWf",
+            "name": "Deep Purple"
           }
         ],
-        "artistNames": "Kenan Doğulu",
+        "artistNames": "Deep Purple",
         "album": {
-          "id": "3IAZduEOmyoJXXIBGNY38i",
-          "name": "Yaparım Bilirsin",
-          "releaseDate": "1993-09-08",
-          "releaseYear": "1993"
+          "id": "1FOmatanDRxS9EGcxjXKuO",
+          "name": "Perfect Strangers",
+          "releaseDate": "1984-09-16",
+          "releaseYear": "1984"
         },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273a604a0bed3063db3e4e61133",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851a604a0bed3063db3e4e61133",
-        "durationMs": 295264,
-        "durationFormatted": "4:55",
-        "spotifyUrl": "https://open.spotify.com/track/04T0z8DsBGUv1ze5ltZdDn",
-        "uri": "spotify:track:04T0z8DsBGUv1ze5ltZdDn",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2731d742027836d2d03cb5e0c4b",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048511d742027836d2d03cb5e0c4b",
+        "durationMs": 328426,
+        "durationFormatted": "5:28",
+        "spotifyUrl": "https://open.spotify.com/track/2JhJOPGvtqMpj5RQC8cIYf",
+        "uri": "spotify:track:2JhJOPGvtqMpj5RQC8cIYf",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
       },
       {
-        "id": "4vpeKl0vMGdAXpZiQB2Dtd",
-        "name": "White Rabbit",
+        "id": "6JNJERZGJwDVgkmbohBw7u",
+        "name": "Self Control",
         "artists": [
           {
-            "id": "2qFr8w5sWUITRlzZ9kZotF",
-            "name": "Jefferson Airplane"
+            "id": "4463nfFMmK1cwAWBQDwT5e",
+            "name": "Laura Branigan"
           }
         ],
-        "artistNames": "Jefferson Airplane",
+        "artistNames": "Laura Branigan",
         "album": {
-          "id": "6lPb7Eoon6QPbscWbMsk6a",
-          "name": "Surrealistic Pillow",
-          "releaseDate": "1967",
-          "releaseYear": "1967"
+          "id": "5cwUCXPFFfNsnk4qipc40D",
+          "name": "Self Control",
+          "releaseDate": "1984",
+          "releaseYear": "1984"
         },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2736a74089537c2dbd548c4a95e",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048516a74089537c2dbd548c4a95e",
-        "durationMs": 150640,
-        "durationFormatted": "2:30",
-        "spotifyUrl": "https://open.spotify.com/track/4vpeKl0vMGdAXpZiQB2Dtd",
-        "uri": "spotify:track:4vpeKl0vMGdAXpZiQB2Dtd",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2731310670cbb82f06474372cfd",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048511310670cbb82f06474372cfd",
+        "durationMs": 246440,
+        "durationFormatted": "4:06",
+        "spotifyUrl": "https://open.spotify.com/track/6JNJERZGJwDVgkmbohBw7u",
+        "uri": "spotify:track:6JNJERZGJwDVgkmbohBw7u",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
       },
       {
-        "id": "6L5BZEcZmD6RBJnimzlyKr",
-        "name": "Nights In White Satin - Single Version / Mono",
+        "id": "69oICEolm7XTpakPRjnRvU",
+        "name": "Ahirim Sensin",
         "artists": [
           {
-            "id": "5BcZ22XONcRoLhTbZRuME1",
-            "name": "The Moody Blues"
+            "id": "4VU1nemTk5QFsrclcN8VFl",
+            "name": "Özcan Deniz"
           }
         ],
-        "artistNames": "The Moody Blues",
+        "artistNames": "Özcan Deniz",
         "album": {
-          "id": "3JyYXOBRAuc3XFQxFxrEcM",
-          "name": "Days Of Future Passed (Deluxe Version)",
-          "releaseDate": "1967-11-10",
-          "releaseYear": "1967"
+          "id": "1OOepvcMhvq7ohTs9EofXe",
+          "name": "Neredesin Firuze ( Orijinal Fim Müzikleri )",
+          "releaseDate": "2004-02-17",
+          "releaseYear": "2004"
         },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273ec351e05f8bcf97e7999ac64",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851ec351e05f8bcf97e7999ac64",
-        "durationMs": 269106,
-        "durationFormatted": "4:29",
-        "spotifyUrl": "https://open.spotify.com/track/6L5BZEcZmD6RBJnimzlyKr",
-        "uri": "spotify:track:6L5BZEcZmD6RBJnimzlyKr",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2735a9d26999d4a1ede2886068b",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048515a9d26999d4a1ede2886068b",
+        "durationMs": 300837,
+        "durationFormatted": "5:00",
+        "spotifyUrl": "https://open.spotify.com/track/69oICEolm7XTpakPRjnRvU",
+        "uri": "spotify:track:69oICEolm7XTpakPRjnRvU",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
       },
       {
-        "id": "5MOwtuzKqvTxminQme9n1P",
-        "name": "The Sails of Charon",
+        "id": "1Ixpdp5KR3b62ifOnPTVsV",
+        "name": "Yine",
         "artists": [
           {
-            "id": "2VoP4JXyxNPIoYAFdB5ssQ",
-            "name": "Uli Jon Roth"
+            "id": "5QpQ8Zu2s3aMjYf88au1Le",
+            "name": "Kurban"
           }
         ],
-        "artistNames": "Uli Jon Roth",
+        "artistNames": "Kurban",
         "album": {
-          "id": "6Sb52MjpQbPZkBDLx0YGhG",
-          "name": "Scorpions Revisited",
-          "releaseDate": "2015-01-23",
+          "id": "6C4mld4qfPk7d3g4dGqnMl",
+          "name": "İnsanlar",
+          "releaseDate": "2005-01-01",
+          "releaseYear": "2005"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273123a1612ed69c39cbce6cc2f",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851123a1612ed69c39cbce6cc2f",
+        "durationMs": 261642,
+        "durationFormatted": "4:21",
+        "spotifyUrl": "https://open.spotify.com/track/1Ixpdp5KR3b62ifOnPTVsV",
+        "uri": "spotify:track:1Ixpdp5KR3b62ifOnPTVsV",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "4HTJk277GdIUgLpg4bOpvN",
+        "name": "Canto al Sol - Radio Mix",
+        "artists": [
+          {
+            "id": "2ZX84ERPhemyyVHqUSK7bF",
+            "name": "Seba Campos"
+          }
+        ],
+        "artistNames": "Seba Campos",
+        "album": {
+          "id": "1kctBJTKkYVIko3qoovVle",
+          "name": "Canto al Sol (Radio Mix)",
+          "releaseDate": "2021-03-05",
+          "releaseYear": "2021"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273b49fb6cbd030829df245bda9",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851b49fb6cbd030829df245bda9",
+        "durationMs": 222415,
+        "durationFormatted": "3:42",
+        "spotifyUrl": "https://open.spotify.com/track/4HTJk277GdIUgLpg4bOpvN",
+        "uri": "spotify:track:4HTJk277GdIUgLpg4bOpvN",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "4yA2SM7XCLkSgkBUSoZb5S",
+        "name": "Sing",
+        "artists": [
+          {
+            "id": "3bUwxJgNakzYKkqAVgZLlh",
+            "name": "Travis"
+          }
+        ],
+        "artistNames": "Travis",
+        "album": {
+          "id": "7hktYMjRekLPK3BZRr4sIQ",
+          "name": "The Invisible Band",
+          "releaseDate": "2001-06-12",
+          "releaseYear": "2001"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c113aeb5e1d629725b542462",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c113aeb5e1d629725b542462",
+        "durationMs": 228800,
+        "durationFormatted": "3:48",
+        "spotifyUrl": "https://open.spotify.com/track/4yA2SM7XCLkSgkBUSoZb5S",
+        "uri": "spotify:track:4yA2SM7XCLkSgkBUSoZb5S",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "2YWjW3wwQIBLNhxWKBQd16",
+        "name": "Lean On",
+        "artists": [
+          {
+            "id": "738wLrAtLtCtFOLvQBXOXp",
+            "name": "Major Lazer"
+          },
+          {
+            "id": "540vIaP2JwjQb9dm3aArA4",
+            "name": "DJ Snake"
+          },
+          {
+            "id": "0bdfiayQAKewqEvaU6rXCv",
+            "name": "MØ"
+          }
+        ],
+        "artistNames": "Major Lazer, DJ Snake, MØ",
+        "album": {
+          "id": "2U0b5MfkMUgzdvRUI69mya",
+          "name": "Peace Is The Mission : Extended",
+          "releaseDate": "2015-11-27",
           "releaseYear": "2015"
         },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2734cd8817e59571f59f07571cd",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048514cd8817e59571f59f07571cd",
-        "durationMs": 531413,
-        "durationFormatted": "8:51",
-        "spotifyUrl": "https://open.spotify.com/track/5MOwtuzKqvTxminQme9n1P",
-        "uri": "spotify:track:5MOwtuzKqvTxminQme9n1P",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273ed17a14e09145f2986a42726",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851ed17a14e09145f2986a42726",
+        "durationMs": 176561,
+        "durationFormatted": "2:56",
+        "spotifyUrl": "https://open.spotify.com/track/2YWjW3wwQIBLNhxWKBQd16",
+        "uri": "spotify:track:2YWjW3wwQIBLNhxWKBQd16",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
       },
       {
-        "id": "4Y8q64VnhD0vFYy9g2WFpi",
-        "name": "It Feels So Good",
+        "id": "2tUBqZG2AbRi7Q0BIrVrEj",
+        "name": "I Wanna Dance with Somebody (Who Loves Me)",
         "artists": [
           {
-            "id": "5xtqw2B8z8JGfDYi2eAZHI",
-            "name": "Sonique"
+            "id": "6XpaIBNiVzIetEPCWDvAFP",
+            "name": "Whitney Houston"
           }
         ],
-        "artistNames": "Sonique",
+        "artistNames": "Whitney Houston",
         "album": {
-          "id": "4LX27S3cszKEJW84BGa1Ff",
-          "name": "Hear My Cry",
-          "releaseDate": "2000-08-24",
-          "releaseYear": "2000"
+          "id": "5Vdzprr5cOqXQo44eHeV7t",
+          "name": "Whitney",
+          "releaseDate": "1987-06-02",
+          "releaseYear": "1987"
         },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732b30281b18d808c60135837c",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048512b30281b18d808c60135837c",
-        "durationMs": 240866,
-        "durationFormatted": "4:00",
-        "spotifyUrl": "https://open.spotify.com/track/4Y8q64VnhD0vFYy9g2WFpi",
-        "uri": "spotify:track:4Y8q64VnhD0vFYy9g2WFpi",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273a520a167a62d5548cdb53101",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851a520a167a62d5548cdb53101",
+        "durationMs": 292875,
+        "durationFormatted": "4:52",
+        "spotifyUrl": "https://open.spotify.com/track/2tUBqZG2AbRi7Q0BIrVrEj",
+        "uri": "spotify:track:2tUBqZG2AbRi7Q0BIrVrEj",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
       },
       {
-        "id": "1yzllWuQIJPOFVtn2pCoHL",
-        "name": "The Sound Of San Francisco - Progressive Album Mix",
+        "id": "6ZIu0WOUSRQmQRK00uUWqV",
+        "name": "Kara Basma İz Olur",
         "artists": [
           {
-            "id": "5M0Y6NBi3Wfwo2H1gtPl1L",
-            "name": "Global Deejays"
+            "id": "2BB5zdnk16mjBs0BbIcb6r",
+            "name": "Anatolian Psych Rock Lab"
           }
         ],
-        "artistNames": "Global Deejays",
+        "artistNames": "Anatolian Psych Rock Lab",
         "album": {
-          "id": "6Rt5Oni4sWo2PKqC8KdHjy",
-          "name": "Network - taken from Superstar",
+          "id": "3B4PpyO0uZqnCkoAifX7MB",
+          "name": "Nemrudun Kızı",
+          "releaseDate": "2026-01-13",
+          "releaseYear": "2026"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273a31fe5cf9cd20d8755ffb7c9",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851a31fe5cf9cd20d8755ffb7c9",
+        "durationMs": 204759,
+        "durationFormatted": "3:24",
+        "spotifyUrl": "https://open.spotify.com/track/6ZIu0WOUSRQmQRK00uUWqV",
+        "uri": "spotify:track:6ZIu0WOUSRQmQRK00uUWqV",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "0v3Xo280yr1DHebEbEhBHj",
+        "name": "La Bize Heryer Ankara",
+        "artists": [
+          {
+            "id": "1QOb8G6erv4hfrOPVJGPhd",
+            "name": "Ankaralı Hüseyin"
+          }
+        ],
+        "artistNames": "Ankaralı Hüseyin",
+        "album": {
+          "id": "7kay2N9GoVzpb1ncS6FsPg",
+          "name": "La Bize Heryer Ankara",
+          "releaseDate": "2013-07-03",
+          "releaseYear": "2013"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273bc22a5aeec3c5936d12617f5",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851bc22a5aeec3c5936d12617f5",
+        "durationMs": 255294,
+        "durationFormatted": "4:15",
+        "spotifyUrl": "https://open.spotify.com/track/0v3Xo280yr1DHebEbEhBHj",
+        "uri": "spotify:track:0v3Xo280yr1DHebEbEhBHj",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "0aheciYTtr7GEX6D9PLBUv",
+        "name": "In The Shadow Of Our Pale Companion",
+        "artists": [
+          {
+            "id": "3Meu28o8P5z9Zjm6NTGihT",
+            "name": "Agalloch"
+          }
+        ],
+        "artistNames": "Agalloch",
+        "album": {
+          "id": "7hOOJDRbH3we1P0iT2z1Hg",
+          "name": "The Mantle",
+          "releaseDate": "2002",
+          "releaseYear": "2002"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273ac5a3d24a0d86ac8d838bd47",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851ac5a3d24a0d86ac8d838bd47",
+        "durationMs": 885426,
+        "durationFormatted": "14:45",
+        "spotifyUrl": "https://open.spotify.com/track/0aheciYTtr7GEX6D9PLBUv",
+        "uri": "spotify:track:0aheciYTtr7GEX6D9PLBUv",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "5dcfP0DYH5SDeizgbHZop6",
+        "name": "Sunny Road",
+        "artists": [
+          {
+            "id": "08j69Ndyx1P7RLO3Janb5P",
+            "name": "Emilíana Torrini"
+          }
+        ],
+        "artistNames": "Emilíana Torrini",
+        "album": {
+          "id": "7kqYf6dpsDgxm61go96hwp",
+          "name": "Fisherman's Woman",
           "releaseDate": "2005",
           "releaseYear": "2005"
         },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273ea4cde9e6bda3fb3d262a1c3",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851ea4cde9e6bda3fb3d262a1c3",
-        "durationMs": 224200,
-        "durationFormatted": "3:44",
-        "spotifyUrl": "https://open.spotify.com/track/1yzllWuQIJPOFVtn2pCoHL",
-        "uri": "spotify:track:1yzllWuQIJPOFVtn2pCoHL",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2738b481816042dfffe17fd8064",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048518b481816042dfffe17fd8064",
+        "durationMs": 184533,
+        "durationFormatted": "3:04",
+        "spotifyUrl": "https://open.spotify.com/track/5dcfP0DYH5SDeizgbHZop6",
+        "uri": "spotify:track:5dcfP0DYH5SDeizgbHZop6",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
       },
       {
-        "id": "0ptV282DpyZXL7OhpkfwdO",
-        "name": "Prom Night",
+        "id": "78FHUZRbFDCG6VkRAQdFLm",
+        "name": "Broken Wings",
         "artists": [
           {
-            "id": "3BoSEarTgKiw8sHE0ixJNK",
-            "name": "Nymano"
-          },
-          {
-            "id": "5iMUho98faEp2w6j5p44PH",
-            "name": "j'san"
+            "id": "7Bah8E0kCETqEpAHI6CPzQ",
+            "name": "Mr. Mister"
           }
         ],
-        "artistNames": "Nymano, j'san",
+        "artistNames": "Mr. Mister",
         "album": {
-          "id": "6pTjz9HVHp1YDyqSK9ZOQX",
-          "name": "Hometown",
-          "releaseDate": "2018-10-17",
-          "releaseYear": "2018"
+          "id": "682sQ449vmcJXS2AGIMrsl",
+          "name": "Welcome To The Real World",
+          "releaseDate": "1985-11-27",
+          "releaseYear": "1985"
         },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273f0d9f712f05ded6a10b6753e",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851f0d9f712f05ded6a10b6753e",
-        "durationMs": 159562,
-        "durationFormatted": "2:39",
-        "spotifyUrl": "https://open.spotify.com/track/0ptV282DpyZXL7OhpkfwdO",
-        "uri": "spotify:track:0ptV282DpyZXL7OhpkfwdO",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273cfccabf39d00d34235d5bcd6",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851cfccabf39d00d34235d5bcd6",
+        "durationMs": 343933,
+        "durationFormatted": "5:43",
+        "spotifyUrl": "https://open.spotify.com/track/78FHUZRbFDCG6VkRAQdFLm",
+        "uri": "spotify:track:78FHUZRbFDCG6VkRAQdFLm",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
       },
       {
-        "id": "5mk2arJsRrZ9KIxrh5tmTn",
-        "name": "Denize Doğru",
+        "id": "29RNDz0GAkVT4YV4Y2sthL",
+        "name": "All I want",
         "artists": [
           {
-            "id": "0mkH5jj3goQ51JtPKVodTo",
-            "name": "Mustafa Sandal"
+            "id": "05tPwlpXpLFDlHIErC7bW9",
+            "name": "Jehro"
           }
         ],
-        "artistNames": "Mustafa Sandal",
+        "artistNames": "Jehro",
         "album": {
-          "id": "1S2WHpdUaRUbQmD8GVxcbT",
-          "name": "Gölgede Aynı",
-          "releaseDate": "1996-05-24",
-          "releaseYear": "1996"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2737e5b361bb13bc6b7a2bd798f",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048517e5b361bb13bc6b7a2bd798f",
-        "durationMs": 249773,
-        "durationFormatted": "4:09",
-        "spotifyUrl": "https://open.spotify.com/track/5mk2arJsRrZ9KIxrh5tmTn",
-        "uri": "spotify:track:5mk2arJsRrZ9KIxrh5tmTn",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "4nZN6SYwIxPyiJe2GvCcVL",
-        "name": "Lonely Winds of War",
-        "artists": [
-          {
-            "id": "1OHNvr18TssBKYK0A75yvx",
-            "name": "Masterplan"
-          }
-        ],
-        "artistNames": "Masterplan",
-        "album": {
-          "id": "2gPZYapQW60CKZFdUglTPL",
-          "name": "Time to Be King",
-          "releaseDate": "2010-05-21",
-          "releaseYear": "2010"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730b9517221067fc510f3c3640",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510b9517221067fc510f3c3640",
-        "durationMs": 275120,
-        "durationFormatted": "4:35",
-        "spotifyUrl": "https://open.spotify.com/track/4nZN6SYwIxPyiJe2GvCcVL",
-        "uri": "spotify:track:4nZN6SYwIxPyiJe2GvCcVL",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "4ePP9So5xRzspjLFVVbj90",
-        "name": "Two Princes",
-        "artists": [
-          {
-            "id": "2PSiyldxmJze7xiqbz658m",
-            "name": "Spin Doctors"
-          }
-        ],
-        "artistNames": "Spin Doctors",
-        "album": {
-          "id": "2TWdmpnFNCMlZDQROleupK",
-          "name": "Pocket Full Of Kryptonite",
-          "releaseDate": "1991-08-27",
-          "releaseYear": "1991"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273436e38032cf3389d01426eca",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851436e38032cf3389d01426eca",
-        "durationMs": 256733,
-        "durationFormatted": "4:16",
-        "spotifyUrl": "https://open.spotify.com/track/4ePP9So5xRzspjLFVVbj90",
-        "uri": "spotify:track:4ePP9So5xRzspjLFVVbj90",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "0NNep3grWO95CVGp04gMM4",
-        "name": "Always with Me, Always with You",
-        "artists": [
-          {
-            "id": "2yzxX2DI9LFK8VFTyW2zZ8",
-            "name": "Joe Satriani"
-          }
-        ],
-        "artistNames": "Joe Satriani",
-        "album": {
-          "id": "4SFG7APMZeeM97ixKPoQuk",
-          "name": "Surfing With The Alien",
-          "releaseDate": "1987",
-          "releaseYear": "1987"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2734066f7cfc8d66ffb6d44d5c0",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048514066f7cfc8d66ffb6d44d5c0",
-        "durationMs": 202012,
-        "durationFormatted": "3:22",
-        "spotifyUrl": "https://open.spotify.com/track/0NNep3grWO95CVGp04gMM4",
-        "uri": "spotify:track:0NNep3grWO95CVGp04gMM4",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "2DTHWr5NK1igQZxctpYTA9",
-        "name": "Troupeau bleu",
-        "artists": [
-          {
-            "id": "7EhUXju6pssa8o3CvFJTew",
-            "name": "Cortex"
-          }
-        ],
-        "artistNames": "Cortex",
-        "album": {
-          "id": "74DOWHisu2jlFvPid9YTGB",
-          "name": "Troupeau bleu",
-          "releaseDate": "1975-07-15",
-          "releaseYear": "1975"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b27347a51205061053303846cb79",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485147a51205061053303846cb79",
-        "durationMs": 303773,
-        "durationFormatted": "5:03",
-        "spotifyUrl": "https://open.spotify.com/track/2DTHWr5NK1igQZxctpYTA9",
-        "uri": "spotify:track:2DTHWr5NK1igQZxctpYTA9",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "0cZgkcbssrcJeetG4GXoLc",
-        "name": "Sultan-ı Yegah",
-        "artists": [
-          {
-            "id": "5ayzrYOahi5XNF9eRwYMKv",
-            "name": "Nur Yoldas"
-          }
-        ],
-        "artistNames": "Nur Yoldas",
-        "album": {
-          "id": "7abktSnLSSqWJkYFAePMT6",
-          "name": "Sultan-ı Yegah",
-          "releaseDate": "1998-06-11",
-          "releaseYear": "1998"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273da792ff5c8ab1f321e7c4863",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851da792ff5c8ab1f321e7c4863",
-        "durationMs": 193666,
-        "durationFormatted": "3:13",
-        "spotifyUrl": "https://open.spotify.com/track/0cZgkcbssrcJeetG4GXoLc",
-        "uri": "spotify:track:0cZgkcbssrcJeetG4GXoLc",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "5WEZoxQwWQrEaKB4Hi5uVG",
-        "name": "Todo tiende",
-        "artists": [
-          {
-            "id": "6iKnagOuTEr3kLRAJlXRjq",
-            "name": "Ojos de Brujo"
-          }
-        ],
-        "artistNames": "Ojos de Brujo",
-        "album": {
-          "id": "5d9WWWhb2gd6B1NPW9VkZn",
-          "name": "Techari",
-          "releaseDate": "2010-12-23",
-          "releaseYear": "2010"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2735cd09d82e957362ba130fbee",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048515cd09d82e957362ba130fbee",
-        "durationMs": 268773,
-        "durationFormatted": "4:28",
-        "spotifyUrl": "https://open.spotify.com/track/5WEZoxQwWQrEaKB4Hi5uVG",
-        "uri": "spotify:track:5WEZoxQwWQrEaKB4Hi5uVG",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "72qwRwnHNGCnn8sFlVOwr4",
-        "name": "All 'Bout the Money",
-        "artists": [
-          {
-            "id": "4eYjWapog2qNOYRnqBvGXP",
-            "name": "Meja"
-          }
-        ],
-        "artistNames": "Meja",
-        "album": {
-          "id": "2jWNlpcgPn4BPKge3PIGx2",
-          "name": "Seven Sisters",
-          "releaseDate": "1997-12-08",
-          "releaseYear": "1997"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2739d89029471aa3a62f6c5296e",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048519d89029471aa3a62f6c5296e",
-        "durationMs": 172133,
-        "durationFormatted": "2:52",
-        "spotifyUrl": "https://open.spotify.com/track/72qwRwnHNGCnn8sFlVOwr4",
-        "uri": "spotify:track:72qwRwnHNGCnn8sFlVOwr4",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "6UDFkqHY5gLREnSh9jd5th",
-        "name": "Baba Yetu",
-        "artists": [
-          {
-            "id": "60B2BBjn6yEQEl8XLYMZU2",
-            "name": "Christopher Tin"
-          },
-          {
-            "id": "6mMaqfhEcPjrR2FEKWVpOl",
-            "name": "Soweto Gospel Choir"
-          }
-        ],
-        "artistNames": "Christopher Tin, Soweto Gospel Choir",
-        "album": {
-          "id": "0s1sXci3Ok4t6fy2y1Xzh5",
-          "name": "Calling All Dawns",
-          "releaseDate": "2009-10-01",
-          "releaseYear": "2009"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b27328b81cfd1f77cf0568ff4ef2",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485128b81cfd1f77cf0568ff4ef2",
-        "durationMs": 209946,
-        "durationFormatted": "3:29",
-        "spotifyUrl": "https://open.spotify.com/track/6UDFkqHY5gLREnSh9jd5th",
-        "uri": "spotify:track:6UDFkqHY5gLREnSh9jd5th",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "3Hj3rRll1wUwPNqvEE1DuF",
-        "name": "Artık Sevgilim Değilsin",
-        "artists": [
-          {
-            "id": "4wWaqd4kaS4sjE1113r2H3",
-            "name": "Aslı Gökyokuş"
-          }
-        ],
-        "artistNames": "Aslı Gökyokuş",
-        "album": {
-          "id": "5BHseWo51e0hosUjxXLLZg",
-          "name": "Su Gibi",
-          "releaseDate": "2004-01-17",
-          "releaseYear": "2004"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273342db083ce1960ebb1b03aae",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851342db083ce1960ebb1b03aae",
-        "durationMs": 250573,
-        "durationFormatted": "4:10",
-        "spotifyUrl": "https://open.spotify.com/track/3Hj3rRll1wUwPNqvEE1DuF",
-        "uri": "spotify:track:3Hj3rRll1wUwPNqvEE1DuF",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "34G2gCkvx6xkZ7L5ndsZSZ",
-        "name": "Dream On",
-        "artists": [
-          {
-            "id": "4M3c7tg4BzLQ5pIOupZL65",
-            "name": "Ronnie James Dio"
-          },
-          {
-            "id": "5DpSoH5zCXNRqYai7pmcGG",
-            "name": "イングヴェイ・マルムスティーン"
-          }
-        ],
-        "artistNames": "Ronnie James Dio, イングヴェイ・マルムスティーン",
-        "album": {
-          "id": "1pw0TNCGUan8jLpBhEwjQx",
-          "name": "A Salute To Aerosmith",
-          "releaseDate": "2010-02-01",
-          "releaseYear": "2010"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2731388f67ef667c85fee18cec3",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048511388f67ef667c85fee18cec3",
-        "durationMs": 270373,
-        "durationFormatted": "4:30",
-        "spotifyUrl": "https://open.spotify.com/track/34G2gCkvx6xkZ7L5ndsZSZ",
-        "uri": "spotify:track:34G2gCkvx6xkZ7L5ndsZSZ",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "1iSC4Zxm5tR0fOPAmmWKUd",
-        "name": "Şu Hayatta",
-        "artists": [
-          {
-            "id": "5gs9qloTR5m6dM0ScMty3H",
-            "name": "Rafet El Roman"
-          }
-        ],
-        "artistNames": "Rafet El Roman",
-        "album": {
-          "id": "27IYmZR70uKhAxkzEfnLN3",
-          "name": "Gençliğin Gözyaşları",
-          "releaseDate": "1995-07-18",
-          "releaseYear": "1995"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273d719a0525043b85d30bc6961",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851d719a0525043b85d30bc6961",
-        "durationMs": 289200,
-        "durationFormatted": "4:49",
-        "spotifyUrl": "https://open.spotify.com/track/1iSC4Zxm5tR0fOPAmmWKUd",
-        "uri": "spotify:track:1iSC4Zxm5tR0fOPAmmWKUd",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "78ZqE2tjAxbqEGGlvGnQfT",
-        "name": "A Whiter Shade of Pale - Original Single Version",
-        "artists": [
-          {
-            "id": "0GbqW5TJr7n4is453VOY4C",
-            "name": "Procol Harum"
-          }
-        ],
-        "artistNames": "Procol Harum",
-        "album": {
-          "id": "4fKEheMhcigQBenkttp5CU",
-          "name": "Hits'n'Flips",
-          "releaseDate": "2019-05-03",
-          "releaseYear": "2019"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2739d713ba3dce10df2b943dc6a",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048519d713ba3dce10df2b943dc6a",
-        "durationMs": 248946,
-        "durationFormatted": "4:08",
-        "spotifyUrl": "https://open.spotify.com/track/78ZqE2tjAxbqEGGlvGnQfT",
-        "uri": "spotify:track:78ZqE2tjAxbqEGGlvGnQfT",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "5lWSa1rmuSL6OBPOnkAqoa",
-        "name": "Rasputin",
-        "artists": [
-          {
-            "id": "54R6Y0I7jGUCveDTtI21nb",
-            "name": "Boney M."
-          }
-        ],
-        "artistNames": "Boney M.",
-        "album": {
-          "id": "155cebHEGGBqYJAXKWJw6D",
-          "name": "Daddy Cool",
-          "releaseDate": "1994-03-14",
-          "releaseYear": "1994"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273d792d961638fd28f8d281947",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851d792d961638fd28f8d281947",
-        "durationMs": 220666,
-        "durationFormatted": "3:40",
-        "spotifyUrl": "https://open.spotify.com/track/5lWSa1rmuSL6OBPOnkAqoa",
-        "uri": "spotify:track:5lWSa1rmuSL6OBPOnkAqoa",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "5l91KHr9uF8wdSdtRoZba8",
-        "name": "Wicked Game - Remastered",
-        "artists": [
-          {
-            "id": "7290H8m1Dwt8G7jm1y9CQx",
-            "name": "Chris Isaak"
-          }
-        ],
-        "artistNames": "Chris Isaak",
-        "album": {
-          "id": "4aS233D1sBxySxC1dKVtup",
-          "name": "Best Of Chris Isaak",
-          "releaseDate": "2006-05-05",
+          "id": "3l1nGJTNNjFwQ1cADEGHaw",
+          "name": "Hôtel Costes 9",
+          "releaseDate": "2006-09-25",
           "releaseYear": "2006"
         },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273814d2f1e3d54d4fbd6c6bcbe",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851814d2f1e3d54d4fbd6c6bcbe",
-        "durationMs": 286880,
-        "durationFormatted": "4:46",
-        "spotifyUrl": "https://open.spotify.com/track/5l91KHr9uF8wdSdtRoZba8",
-        "uri": "spotify:track:5l91KHr9uF8wdSdtRoZba8",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b27382a53e806a8d2ebb27ee65ce",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485182a53e806a8d2ebb27ee65ce",
+        "durationMs": 189052,
+        "durationFormatted": "3:09",
+        "spotifyUrl": "https://open.spotify.com/track/29RNDz0GAkVT4YV4Y2sthL",
+        "uri": "spotify:track:29RNDz0GAkVT4YV4Y2sthL",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
       },
       {
-        "id": "4kjgGgDbNN4nR3OZYuRkUe",
-        "name": "All Night Long (All Night)",
+        "id": "79FyY4nL5rJs9Yy9qxUh4v",
+        "name": "Finality",
         "artists": [
           {
-            "id": "3gMaNLQm7D9MornNILzdSl",
-            "name": "Lionel Richie"
+            "id": "24dCDrr94SNSAREMJhBHCs",
+            "name": "Woods Of Ypres"
           }
         ],
-        "artistNames": "Lionel Richie",
+        "artistNames": "Woods Of Ypres",
         "album": {
-          "id": "64TqdSRNrplfNVflOo7EPZ",
-          "name": "The Definitive Collection (International 2CD Version)",
-          "releaseDate": "2003-01-01",
-          "releaseYear": "2003"
+          "id": "0Rap0bS5EZeaKFoma3tjGs",
+          "name": "Woods 5: Grey Skies & Electric Light",
+          "releaseDate": "2012",
+          "releaseYear": "2012"
         },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2735708d47583b99e336804c819",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048515708d47583b99e336804c819",
-        "durationMs": 260826,
-        "durationFormatted": "4:20",
-        "spotifyUrl": "https://open.spotify.com/track/4kjgGgDbNN4nR3OZYuRkUe",
-        "uri": "spotify:track:4kjgGgDbNN4nR3OZYuRkUe",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273a7e4d2b8e3514866dd34720b",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851a7e4d2b8e3514866dd34720b",
+        "durationMs": 237613,
+        "durationFormatted": "3:57",
+        "spotifyUrl": "https://open.spotify.com/track/79FyY4nL5rJs9Yy9qxUh4v",
+        "uri": "spotify:track:79FyY4nL5rJs9Yy9qxUh4v",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
       },
       {
-        "id": "1gIkCa1dk6RHhCP7PAD8XE",
-        "name": "Yalan",
+        "id": "7irM6uYSG4SZmmJZp5r69a",
+        "name": "Sen Benim Mağaramsın",
         "artists": [
           {
-            "id": "3Oebtq87rysNEKW2bKMHoH",
-            "name": "Yeliz"
+            "id": "0VsS7WKuNEsKGNIWuiwSyZ",
+            "name": "Gaye Su Akyol"
           }
         ],
-        "artistNames": "Yeliz",
+        "artistNames": "Gaye Su Akyol",
         "album": {
-          "id": "1xJwmjUTmXYuCK6PVa2X3G",
-          "name": "En İyileriyle Yeliz",
-          "releaseDate": "1976",
-          "releaseYear": "1976"
+          "id": "17mZxprFkV5Fuki7z3V7RW",
+          "name": "Anadolu Ejderi",
+          "releaseDate": "2022-11-25",
+          "releaseYear": "2022"
         },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273e47bf6e93abfca1e13a9eb62",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851e47bf6e93abfca1e13a9eb62",
-        "durationMs": 206066,
-        "durationFormatted": "3:26",
-        "spotifyUrl": "https://open.spotify.com/track/1gIkCa1dk6RHhCP7PAD8XE",
-        "uri": "spotify:track:1gIkCa1dk6RHhCP7PAD8XE",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "4Lx7fiZRVb7j4U1xFZ9fyo",
-        "name": "Mariana",
-        "artists": [
-          {
-            "id": "5wd2VuNxYv2rZ3z6qY0Wvx",
-            "name": "Bïa"
-          }
-        ],
-        "artistNames": "Bïa",
-        "album": {
-          "id": "4mkVMOBhbpg9GTbUbstczg",
-          "name": "Carmin",
-          "releaseDate": "2003",
-          "releaseYear": "2003"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2737dacf9690ed4c6ef2ae50226",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048517dacf9690ed4c6ef2ae50226",
-        "durationMs": 192240,
-        "durationFormatted": "3:12",
-        "spotifyUrl": "https://open.spotify.com/track/4Lx7fiZRVb7j4U1xFZ9fyo",
-        "uri": "spotify:track:4Lx7fiZRVb7j4U1xFZ9fyo",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "1WbYFNSUNn9fP1x0Z5DU95",
-        "name": "Riptide",
-        "artists": [
-          {
-            "id": "5ivCbtrcD5N4rD337xIb2z",
-            "name": "MisterWives"
-          }
-        ],
-        "artistNames": "MisterWives",
-        "album": {
-          "id": "6Udtuid2uIXkAZY6zmElfJ",
-          "name": "Spotify Sessions",
-          "releaseDate": "2014-09-15",
-          "releaseYear": "2014"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273a10c96e646a854b11cebd2f4",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851a10c96e646a854b11cebd2f4",
-        "durationMs": 253200,
-        "durationFormatted": "4:13",
-        "spotifyUrl": "https://open.spotify.com/track/1WbYFNSUNn9fP1x0Z5DU95",
-        "uri": "spotify:track:1WbYFNSUNn9fP1x0Z5DU95",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273368acedb5c264f7704b1e492",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851368acedb5c264f7704b1e492",
+        "durationMs": 226483,
+        "durationFormatted": "3:46",
+        "spotifyUrl": "https://open.spotify.com/track/7irM6uYSG4SZmmJZp5r69a",
+        "uri": "spotify:track:7irM6uYSG4SZmmJZp5r69a",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
       },
       {
         "id": "6BGUYLgCoj6ZVkgvkpL8er",
@@ -2930,237 +2776,154 @@
         "addedDate": "2026-09-07"
       },
       {
-        "id": "28XDE6yXI6Bp4U3nLSGqzp",
-        "name": "Smooth Operator - 2011 Remastered",
+        "id": "68xnudIZzP49DreYAMlbqZ",
+        "name": "Kupa Kızı Ve Sinek Valesi",
         "artists": [
           {
-            "id": "47zz7sob9NUcODy0BTDvKx",
-            "name": "Sade"
+            "id": "40KlwpvpKEQtZTJgbml8lT",
+            "name": "Teoman"
           }
         ],
-        "artistNames": "Sade",
+        "artistNames": "Teoman",
         "album": {
-          "id": "3JYT9f8X9LOfpTzbKDWN4a",
-          "name": "The Ultimate Collection",
-          "releaseDate": "2011-05-09",
-          "releaseYear": "2011"
+          "id": "2xp00pPd9vCR4X25tOtUUM",
+          "name": "Teo",
+          "releaseDate": "2003-03-05",
+          "releaseYear": "2003"
         },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273fc221d8a9119a2d1ab41c8b1",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851fc221d8a9119a2d1ab41c8b1",
-        "durationMs": 256146,
-        "durationFormatted": "4:16",
-        "spotifyUrl": "https://open.spotify.com/track/28XDE6yXI6Bp4U3nLSGqzp",
-        "uri": "spotify:track:28XDE6yXI6Bp4U3nLSGqzp",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b27357d480949eabcea5aba85123",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485157d480949eabcea5aba85123",
+        "durationMs": 295066,
+        "durationFormatted": "4:55",
+        "spotifyUrl": "https://open.spotify.com/track/68xnudIZzP49DreYAMlbqZ",
+        "uri": "spotify:track:68xnudIZzP49DreYAMlbqZ",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
       },
       {
-        "id": "4Q2t1wFBSwgaPlgV5GpqZp",
-        "name": "Bu Kalp Seni Unutur mu",
+        "id": "77XlfkvXtMwppbEU5sku97",
+        "name": "Because the Night",
         "artists": [
           {
-            "id": "6RXvZtTyld421VPmJtLqkL",
-            "name": "Fikret Kızılok"
-          },
-          {
-            "id": "59bYzaay1pdqFIJ42j0vf9",
-            "name": "Sibel Sezal"
+            "id": "0vYkHhJ48Bs3jWcvZXvOrP",
+            "name": "Patti Smith"
           }
         ],
-        "artistNames": "Fikret Kızılok, Sibel Sezal",
+        "artistNames": "Patti Smith",
         "album": {
-          "id": "2h67Qv5F4iE666brhwVgoC",
-          "name": "Yana Yana",
-          "releaseDate": "1993-05-10",
-          "releaseYear": "1993"
+          "id": "6dx7saKYTu93wHcCuDSvUH",
+          "name": "Easter",
+          "releaseDate": "1978-03-03",
+          "releaseYear": "1978"
         },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273e99e4ff14cb6f70e1c242e95",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851e99e4ff14cb6f70e1c242e95",
-        "durationMs": 274713,
-        "durationFormatted": "4:34",
-        "spotifyUrl": "https://open.spotify.com/track/4Q2t1wFBSwgaPlgV5GpqZp",
-        "uri": "spotify:track:4Q2t1wFBSwgaPlgV5GpqZp",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2731bf8d4512015e009233991ca",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048511bf8d4512015e009233991ca",
+        "durationMs": 205688,
+        "durationFormatted": "3:25",
+        "spotifyUrl": "https://open.spotify.com/track/77XlfkvXtMwppbEU5sku97",
+        "uri": "spotify:track:77XlfkvXtMwppbEU5sku97",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
       },
       {
-        "id": "2OgVsp77En2nju8pnCieVU",
-        "name": "Waiting for a Girl like You",
+        "id": "6sOTwzUE73fU6OFNRtYDi3",
+        "name": "Hatıralar",
         "artists": [
           {
-            "id": "6IRouO5mvvfcyxtPDKMYFN",
-            "name": "Foreigner"
+            "id": "7o8wIiSHxNMlXrtR1OWPH0",
+            "name": "Mirkelam"
           }
         ],
-        "artistNames": "Foreigner",
+        "artistNames": "Mirkelam",
         "album": {
-          "id": "2Pw51hAGvWpTA3AYl2WVuu",
-          "name": "4 (Expanded)",
-          "releaseDate": "1981",
-          "releaseYear": "1981"
+          "id": "06NY0Tr8dJyG8bPj2lpMUf",
+          "name": "Mirkelam",
+          "releaseDate": "1995-05-22",
+          "releaseYear": "1995"
         },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2733cd67ccf241ae843f6da62f3",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048513cd67ccf241ae843f6da62f3",
-        "durationMs": 292066,
-        "durationFormatted": "4:52",
-        "spotifyUrl": "https://open.spotify.com/track/2OgVsp77En2nju8pnCieVU",
-        "uri": "spotify:track:2OgVsp77En2nju8pnCieVU",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273ac2eef16499afdc64841cef6",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851ac2eef16499afdc64841cef6",
+        "durationMs": 276733,
+        "durationFormatted": "4:36",
+        "spotifyUrl": "https://open.spotify.com/track/6sOTwzUE73fU6OFNRtYDi3",
+        "uri": "spotify:track:6sOTwzUE73fU6OFNRtYDi3",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
       },
       {
-        "id": "3XHZmB0Ti0TF8H2dwqGR5w",
-        "name": "Yani",
+        "id": "55BcHu9tqwcHkjNZ0uGgvS",
+        "name": "Hunter",
         "artists": [
           {
-            "id": "6CtMmrX12kYA3O4kINuWjZ",
-            "name": "Emre Altuğ"
+            "id": "2mpeljBig2IXLXRAFO9AAs",
+            "name": "Dido"
           }
         ],
-        "artistNames": "Emre Altuğ",
+        "artistNames": "Dido",
         "album": {
-          "id": "56fx9kb1qhIyP2b6wIcByW",
-          "name": "İbret-i Alem",
-          "releaseDate": "1998-08-28",
-          "releaseYear": "1998"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273b225355e6a2061acaa32bef7",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851b225355e6a2061acaa32bef7",
-        "durationMs": 248306,
-        "durationFormatted": "4:08",
-        "spotifyUrl": "https://open.spotify.com/track/3XHZmB0Ti0TF8H2dwqGR5w",
-        "uri": "spotify:track:3XHZmB0Ti0TF8H2dwqGR5w",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "6tdShCDYftLXK73muhJl4L",
-        "name": "Time",
-        "artists": [
-          {
-            "id": "3J6Qep06aGWklhXOvwyXQ8",
-            "name": "Kroke"
-          }
-        ],
-        "artistNames": "Kroke",
-        "album": {
-          "id": "746ynnXk6UhIj93Bp6Xvfd",
-          "name": "The Sounds Of The Vanishing World",
-          "releaseDate": "1999",
-          "releaseYear": "1999"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b27323d02934123a27db6d879228",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485123d02934123a27db6d879228",
-        "durationMs": 375307,
-        "durationFormatted": "6:15",
-        "spotifyUrl": "https://open.spotify.com/track/6tdShCDYftLXK73muhJl4L",
-        "uri": "spotify:track:6tdShCDYftLXK73muhJl4L",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "3p6PaVsvFkiinXO01LsW9g",
-        "name": "Cenaze Evi",
-        "artists": [
-          {
-            "id": "7gobcoscOfsY0nOeqqFzvU",
-            "name": "Yüzyüzeyken Konuşuruz"
-          }
-        ],
-        "artistNames": "Yüzyüzeyken Konuşuruz",
-        "album": {
-          "id": "5AfpXWHgis6PKoKYc7U3Zs",
-          "name": "Evdekilere Selam",
-          "releaseDate": "2013-09-27",
+          "id": "0gJ4wq3emfu5jZ8p3JHEjs",
+          "name": "Greatest Hits (Deluxe)",
+          "releaseDate": "2013-11-22",
           "releaseYear": "2013"
         },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b27358596d91434cea3fd0190286",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485158596d91434cea3fd0190286",
-        "durationMs": 367200,
-        "durationFormatted": "6:07",
-        "spotifyUrl": "https://open.spotify.com/track/3p6PaVsvFkiinXO01LsW9g",
-        "uri": "spotify:track:3p6PaVsvFkiinXO01LsW9g",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c7453cbc5bf260ca5f74c1c6",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c7453cbc5bf260ca5f74c1c6",
+        "durationMs": 237693,
+        "durationFormatted": "3:57",
+        "spotifyUrl": "https://open.spotify.com/track/55BcHu9tqwcHkjNZ0uGgvS",
+        "uri": "spotify:track:55BcHu9tqwcHkjNZ0uGgvS",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
       },
       {
-        "id": "1oWwA79Sm3ePnwnF8CIIWj",
-        "name": "Royals",
+        "id": "6NeUmwrvmkIuTO9dh3qOwT",
+        "name": "Misery's Crown",
         "artists": [
           {
-            "id": "2TL8gYTNgD6nXkyuUdDrMg",
-            "name": "Jasmine Thompson"
+            "id": "5EHvXKnNz78jkAVgTQLQ5O",
+            "name": "Dark Tranquillity"
           }
         ],
-        "artistNames": "Jasmine Thompson",
+        "artistNames": "Dark Tranquillity",
         "album": {
-          "id": "0suH3Rwd18aTcUNz8OoOg1",
-          "name": "Another Bundle of Tantrums",
-          "releaseDate": "2014-04-20",
-          "releaseYear": "2014"
+          "id": "7cLSmdYZAdbDYsuPlHWVIG",
+          "name": "Fiction",
+          "releaseDate": "2007-09-26",
+          "releaseYear": "2007"
         },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273857cfbfc4bd307245f4c9e76",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851857cfbfc4bd307245f4c9e76",
-        "durationMs": 204800,
-        "durationFormatted": "3:24",
-        "spotifyUrl": "https://open.spotify.com/track/1oWwA79Sm3ePnwnF8CIIWj",
-        "uri": "spotify:track:1oWwA79Sm3ePnwnF8CIIWj",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2738c4ba9a351ba5e5b6271e941",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048518c4ba9a351ba5e5b6271e941",
+        "durationMs": 254106,
+        "durationFormatted": "4:14",
+        "spotifyUrl": "https://open.spotify.com/track/6NeUmwrvmkIuTO9dh3qOwT",
+        "uri": "spotify:track:6NeUmwrvmkIuTO9dh3qOwT",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
       },
       {
-        "id": "0SnXM2KxJOVrxB7y6f2T3u",
-        "name": "Yeni Bir Gün",
+        "id": "6WK9dVrRABMkUXFLNlgWFh",
+        "name": "Enjoy the Silence",
         "artists": [
           {
-            "id": "2O7WjRnnODRpJAzKDtTb0C",
-            "name": "Kurtalan Ekspres"
-          },
-          {
-            "id": "3hzijSzD6IwOV4SY2SiWQp",
-            "name": "Hayko Cepkin"
+            "id": "762310PdDnwsDxAQxzQkfX",
+            "name": "Depeche Mode"
           }
         ],
-        "artistNames": "Kurtalan Ekspres, Hayko Cepkin",
+        "artistNames": "Depeche Mode",
         "album": {
-          "id": "0sG3PrW455DbFbZXEu1Wig",
-          "name": "Göğe Selam",
-          "releaseDate": "2011-01-01",
-          "releaseYear": "2011"
+          "id": "61h3VS8XDROIpvQznjTPTT",
+          "name": "The Singles 86-98",
+          "releaseDate": "1998-09-28",
+          "releaseYear": "1998"
         },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2736d188d8acaa742fd1da80c2d",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048516d188d8acaa742fd1da80c2d",
-        "durationMs": 536653,
-        "durationFormatted": "8:56",
-        "spotifyUrl": "https://open.spotify.com/track/0SnXM2KxJOVrxB7y6f2T3u",
-        "uri": "spotify:track:0SnXM2KxJOVrxB7y6f2T3u",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "0DhU1BD9aVZxmUC1f0Sq7t",
-        "name": "Yorgunum",
-        "artists": [
-          {
-            "id": "1OhpnvMZLbqa46ZCNdMmwr",
-            "name": "Fatih Erdemci"
-          }
-        ],
-        "artistNames": "Fatih Erdemci",
-        "album": {
-          "id": "0jEVLWLsKCIu0S5PzJhz8t",
-          "name": "Yaşamak Zor",
-          "releaseDate": "2017-11-20",
-          "releaseYear": "2017"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b27357edb2714779649bcc282c8a",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485157edb2714779649bcc282c8a",
-        "durationMs": 279466,
-        "durationFormatted": "4:39",
-        "spotifyUrl": "https://open.spotify.com/track/0DhU1BD9aVZxmUC1f0Sq7t",
-        "uri": "spotify:track:0DhU1BD9aVZxmUC1f0Sq7t",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730a7d45a345534966a4ad2c39",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510a7d45a345534966a4ad2c39",
+        "durationMs": 255133,
+        "durationFormatted": "4:15",
+        "spotifyUrl": "https://open.spotify.com/track/6WK9dVrRABMkUXFLNlgWFh",
+        "uri": "spotify:track:6WK9dVrRABMkUXFLNlgWFh",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
       },
       {
         "id": "2WyhdqP5GeXeeusqt65BFQ",
@@ -3192,237 +2955,652 @@
         "addedDate": "2026-09-07"
       },
       {
-        "id": "7AdMzesYknao6loNAJAq9f",
-        "name": "I'll Be Waiting",
+        "id": "4YgSlaIvdQfu8JU78x7MaZ",
+        "name": "Sympathique",
         "artists": [
           {
-            "id": "4RqlUMU9O5BNUhsRaukbRZ",
-            "name": "Talisman"
-          }
-        ],
-        "artistNames": "Talisman",
-        "album": {
-          "id": "4H7aZwmaof1INs96nlzmuI",
-          "name": "Talisman",
-          "releaseDate": "1990-02-22",
-          "releaseYear": "1990"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273e2768699f1c99bec1c252d70",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851e2768699f1c99bec1c252d70",
-        "durationMs": 177426,
-        "durationFormatted": "2:57",
-        "spotifyUrl": "https://open.spotify.com/track/7AdMzesYknao6loNAJAq9f",
-        "uri": "spotify:track:7AdMzesYknao6loNAJAq9f",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "37Od22awJ2MuNVtRJtwrOW",
-        "name": "Castle in the Snow",
-        "artists": [
-          {
-            "id": "3IVrpJxHeUFoYP4H6bxg57",
-            "name": "Kadebostany"
-          }
-        ],
-        "artistNames": "Kadebostany",
-        "album": {
-          "id": "7wMMWhvZVfAjiOYx0T16d8",
-          "name": "Pop Collection",
-          "releaseDate": "2013-01-01",
-          "releaseYear": "2013"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273e2866b2de260811f716f02e6",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851e2866b2de260811f716f02e6",
-        "durationMs": 226487,
-        "durationFormatted": "3:46",
-        "spotifyUrl": "https://open.spotify.com/track/37Od22awJ2MuNVtRJtwrOW",
-        "uri": "spotify:track:37Od22awJ2MuNVtRJtwrOW",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "2EZbRSf8OVdFvtQY4QDv6O",
-        "name": "Kaybolan Yıllar",
-        "artists": [
-          {
-            "id": "64d1rUxfizSAOE9UbMnUZd",
-            "name": "Sezen Aksu"
-          }
-        ],
-        "artistNames": "Sezen Aksu",
-        "album": {
-          "id": "3h6TmnGd7Y874WIkxZIVLY",
-          "name": "Serçe",
-          "releaseDate": "1978-07-01",
-          "releaseYear": "1978"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730b425de4809bf4fc84cabf3a",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510b425de4809bf4fc84cabf3a",
-        "durationMs": 187653,
-        "durationFormatted": "3:07",
-        "spotifyUrl": "https://open.spotify.com/track/2EZbRSf8OVdFvtQY4QDv6O",
-        "uri": "spotify:track:2EZbRSf8OVdFvtQY4QDv6O",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "4nrgSGQVloEpzPlFGgiZ8K",
-        "name": "Sari Çizmeli Mehmet Ağa",
-        "artists": [
-          {
-            "id": "2O7WjRnnODRpJAzKDtTb0C",
-            "name": "Kurtalan Ekspres"
+            "id": "6KyUat70qaniuiZq63HzFZ",
+            "name": "Pink Martini"
           },
           {
-            "id": "65170sSbRuGS67eqSooUam",
-            "name": "Nev"
+            "id": "3eBVmYkS103Lfh4IPH0H9A",
+            "name": "China Forbes"
+          },
+          {
+            "id": "6YTL8wArPzRzIUAIT7N80O",
+            "name": "Thomas M. Lauderdale"
           }
         ],
-        "artistNames": "Kurtalan Ekspres, Nev",
+        "artistNames": "Pink Martini, China Forbes, Thomas M. Lauderdale",
         "album": {
-          "id": "0sG3PrW455DbFbZXEu1Wig",
-          "name": "Göğe Selam",
-          "releaseDate": "2011-01-01",
-          "releaseYear": "2011"
+          "id": "29MX9p2H3rBVdQAuSCQ8rc",
+          "name": "Sympathique",
+          "releaseDate": "1999-04-20",
+          "releaseYear": "1999"
         },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2736d188d8acaa742fd1da80c2d",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048516d188d8acaa742fd1da80c2d",
-        "durationMs": 234480,
-        "durationFormatted": "3:54",
-        "spotifyUrl": "https://open.spotify.com/track/4nrgSGQVloEpzPlFGgiZ8K",
-        "uri": "spotify:track:4nrgSGQVloEpzPlFGgiZ8K",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273b31bd144093d6e0ad94318a8",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851b31bd144093d6e0ad94318a8",
+        "durationMs": 170880,
+        "durationFormatted": "2:50",
+        "spotifyUrl": "https://open.spotify.com/track/4YgSlaIvdQfu8JU78x7MaZ",
+        "uri": "spotify:track:4YgSlaIvdQfu8JU78x7MaZ",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
       },
       {
-        "id": "2d79gSAIJ8wxqJAJ2bUE5t",
-        "name": "Puff She Puff",
+        "id": "5NsOnvpjvH9sCz8TyVOmOz",
+        "name": "Désolé",
         "artists": [
           {
-            "id": "5keeQyPKYRxUCKDMECTXG3",
-            "name": "Black Uhuru"
+            "id": "4vnmifnGOeRXfNTRtgd4Tj",
+            "name": "Sexion d'Assaut"
           }
         ],
-        "artistNames": "Black Uhuru",
+        "artistNames": "Sexion d'Assaut",
         "album": {
-          "id": "2OCqRoV6adWSAJXivSnFWs",
-          "name": "Red",
-          "releaseDate": "1981-01-01",
-          "releaseYear": "1981"
+          "id": "30ETe6QlIWVL2XProxM1GY",
+          "name": "L'école des points vitaux",
+          "releaseDate": "2010-03-29",
+          "releaseYear": "2010"
         },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b27335d6012d61248c8beed31058",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485135d6012d61248c8beed31058",
-        "durationMs": 309066,
-        "durationFormatted": "5:09",
-        "spotifyUrl": "https://open.spotify.com/track/2d79gSAIJ8wxqJAJ2bUE5t",
-        "uri": "spotify:track:2d79gSAIJ8wxqJAJ2bUE5t",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "6sqp5CFRRd4XTuipKskBsC",
-        "name": "Amor",
-        "artists": [
-          {
-            "id": "5eTYZk0BrCzlQ1JiLRSwW1",
-            "name": "Kamelia"
-          }
-        ],
-        "artistNames": "Kamelia",
-        "album": {
-          "id": "0RJLvTdGuVecvuXnGQgEfU",
-          "name": "Amor",
-          "releaseDate": "2015-12-10",
-          "releaseYear": "2015"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2739a54c2d541196d5b4d510094",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048519a54c2d541196d5b4d510094",
-        "durationMs": 204205,
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b27399d53d8504478066f858f544",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485199d53d8504478066f858f544",
+        "durationMs": 204453,
         "durationFormatted": "3:24",
-        "spotifyUrl": "https://open.spotify.com/track/6sqp5CFRRd4XTuipKskBsC",
-        "uri": "spotify:track:6sqp5CFRRd4XTuipKskBsC",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
+        "spotifyUrl": "https://open.spotify.com/track/5NsOnvpjvH9sCz8TyVOmOz",
+        "uri": "spotify:track:5NsOnvpjvH9sCz8TyVOmOz",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
       },
       {
-        "id": "0VhDlpezWuAgOnfOCx2fRv",
-        "name": "Spirits",
+        "id": "06hsdMbBxWGqBO0TV0Zrkf",
+        "name": "Cotton Eye Joe",
         "artists": [
           {
-            "id": "6ujr1NkqbZpYOhquczUUfl",
-            "name": "The Strumbellas"
+            "id": "22Zqu1yyebVnbve8FxbJ2g",
+            "name": "Rednex"
           }
         ],
-        "artistNames": "The Strumbellas",
+        "artistNames": "Rednex",
         "album": {
-          "id": "6YObUrJfBLhs4f2vfRMzqD",
-          "name": "Spirits",
-          "releaseDate": "2016-01-11",
-          "releaseYear": "2016"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b27399a2623c08df55b2db76f146",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485199a2623c08df55b2db76f146",
-        "durationMs": 203653,
-        "durationFormatted": "3:23",
-        "spotifyUrl": "https://open.spotify.com/track/0VhDlpezWuAgOnfOCx2fRv",
-        "uri": "spotify:track:0VhDlpezWuAgOnfOCx2fRv",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "2QbSGkb3TgghEHpjKCsznm",
-        "name": "The Lion Sleeps Tonight (Wimoweh)",
-        "artists": [
-          {
-            "id": "1GAJzApRTMmYZ9EjQ91VOy",
-            "name": "The Tokens"
-          }
-        ],
-        "artistNames": "The Tokens",
-        "album": {
-          "id": "0O284g2liKB3MTL4MsY1fJ",
-          "name": "The Lion Sleeps Tonight",
-          "releaseDate": "1994-08-11",
+          "id": "5DA2dJgKERij9OVWbJDZDj",
+          "name": "Sex & Violins",
+          "releaseDate": "1994-08-12",
           "releaseYear": "1994"
         },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b27379d527d14aea026582db9af0",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485179d527d14aea026582db9af0",
-        "durationMs": 161200,
-        "durationFormatted": "2:41",
-        "spotifyUrl": "https://open.spotify.com/track/2QbSGkb3TgghEHpjKCsznm",
-        "uri": "spotify:track:2QbSGkb3TgghEHpjKCsznm",
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2738833534681a0a01c668c4115",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048518833534681a0a01c668c4115",
+        "durationMs": 194000,
+        "durationFormatted": "3:14",
+        "spotifyUrl": "https://open.spotify.com/track/06hsdMbBxWGqBO0TV0Zrkf",
+        "uri": "spotify:track:06hsdMbBxWGqBO0TV0Zrkf",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "5eIOgoUA26h4GBjL5AnYmf",
+        "name": "Depoda - 2",
+        "artists": [
+          {
+            "id": "1CTvStsvYcGi6FfDHzNg0t",
+            "name": "Mazhar Alanson"
+          }
+        ],
+        "artistNames": "Mazhar Alanson",
+        "album": {
+          "id": "1MrNMYVa0iUd2rEsZ5dUrz",
+          "name": "Her Şey Çok Güzel Olacak",
+          "releaseDate": "1998-12-02",
+          "releaseYear": "1998"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273df28447f41e3fc452018ad7e",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851df28447f41e3fc452018ad7e",
+        "durationMs": 100440,
+        "durationFormatted": "1:40",
+        "spotifyUrl": "https://open.spotify.com/track/5eIOgoUA26h4GBjL5AnYmf",
+        "uri": "spotify:track:5eIOgoUA26h4GBjL5AnYmf",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "2dHjSNCw10clC9oOld8tPn",
+        "name": "I Surrender",
+        "artists": [
+          {
+            "id": "6SLAMfhOi7UJI0fMztaK0m",
+            "name": "Rainbow"
+          }
+        ],
+        "artistNames": "Rainbow",
+        "album": {
+          "id": "6bLrltddpgzAPMlefww9Ex",
+          "name": "Difficult To Cure",
+          "releaseDate": "1981-02-03",
+          "releaseYear": "1981"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273cf5e7b3e0afd166871ce2d8c",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851cf5e7b3e0afd166871ce2d8c",
+        "durationMs": 241893,
+        "durationFormatted": "4:01",
+        "spotifyUrl": "https://open.spotify.com/track/2dHjSNCw10clC9oOld8tPn",
+        "uri": "spotify:track:2dHjSNCw10clC9oOld8tPn",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "3d4I2tQUz16S8gesU2pLSM",
+        "name": "She's Like the Wind",
+        "artists": [
+          {
+            "id": "6dH5I8Q7HhXu74cBXkP0LD",
+            "name": "Patrick Swayze"
+          },
+          {
+            "id": "2oSO8nxMHKOJKj7v8l0zWh",
+            "name": "Wendy Fraser"
+          }
+        ],
+        "artistNames": "Patrick Swayze, Wendy Fraser",
+        "album": {
+          "id": "03HVo5MVOWQ4kilTtF1Czg",
+          "name": "Dirty Dancing",
+          "releaseDate": "1987-07-10",
+          "releaseYear": "1987"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273741a375f2292fbe848ef27e8",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851741a375f2292fbe848ef27e8",
+        "durationMs": 232240,
+        "durationFormatted": "3:52",
+        "spotifyUrl": "https://open.spotify.com/track/3d4I2tQUz16S8gesU2pLSM",
+        "uri": "spotify:track:3d4I2tQUz16S8gesU2pLSM",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "48JcwlMJMzkjRFZT6tXJHn",
+        "name": "Sandalım Geliyor Varda",
+        "artists": [
+          {
+            "id": "0ZZDIo31D35xGrXYTodWrL",
+            "name": "Zeki Müren"
+          }
+        ],
+        "artistNames": "Zeki Müren",
+        "album": {
+          "id": "0WlM2Fjw0iHvlml2qxnSTa",
+          "name": "Radyo Günleri Zeki Müren ile Başbaşa, Vol. 2 (Türküler)",
+          "releaseDate": "2017-10-25",
+          "releaseYear": "2017"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732771c7fd2ea07da78e13fa79",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048512771c7fd2ea07da78e13fa79",
+        "durationMs": 112640,
+        "durationFormatted": "1:52",
+        "spotifyUrl": "https://open.spotify.com/track/48JcwlMJMzkjRFZT6tXJHn",
+        "uri": "spotify:track:48JcwlMJMzkjRFZT6tXJHn",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "0Od9Pj2vLvHurbey4xA6Sk",
+        "name": "Beni Affet",
+        "artists": [
+          {
+            "id": "4VU1nemTk5QFsrclcN8VFl",
+            "name": "Özcan Deniz"
+          },
+          {
+            "id": "5uuqZTwfUoSwJk22z4XhGV",
+            "name": "Ragıp Savaş"
+          },
+          {
+            "id": "6mo0wDjcoViVQqgYIOsUAz",
+            "name": "Sunay Özgür"
+          }
+        ],
+        "artistNames": "Özcan Deniz, Ragıp Savaş, Sunay Özgür",
+        "album": {
+          "id": "1OOepvcMhvq7ohTs9EofXe",
+          "name": "Neredesin Firuze ( Orijinal Fim Müzikleri )",
+          "releaseDate": "2004-02-17",
+          "releaseYear": "2004"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2735a9d26999d4a1ede2886068b",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048515a9d26999d4a1ede2886068b",
+        "durationMs": 223050,
+        "durationFormatted": "3:43",
+        "spotifyUrl": "https://open.spotify.com/track/0Od9Pj2vLvHurbey4xA6Sk",
+        "uri": "spotify:track:0Od9Pj2vLvHurbey4xA6Sk",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "6jCA4rJ4caeRuyTxvf9UvA",
+        "name": "Believe",
+        "artists": [
+          {
+            "id": "3N1B1g6JtIgd6ClRkzD4yT",
+            "name": "Savatage"
+          }
+        ],
+        "artistNames": "Savatage",
+        "album": {
+          "id": "5bMMMSrjV78gkbhxarBbWT",
+          "name": "Streets - A Rock Opera (2011 Edition)",
+          "releaseDate": "2011-02-25",
+          "releaseYear": "2011"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2733ac25821bb901bb68639b201",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048513ac25821bb901bb68639b201",
+        "durationMs": 342426,
+        "durationFormatted": "5:42",
+        "spotifyUrl": "https://open.spotify.com/track/6jCA4rJ4caeRuyTxvf9UvA",
+        "uri": "spotify:track:6jCA4rJ4caeRuyTxvf9UvA",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "4khvWyGLrCClSnwGu92SDA",
+        "name": "Décollage",
+        "artists": [
+          {
+            "id": "25KNo5GDS6ZpLkjasaecA3",
+            "name": "Thievery Corporation"
+          },
+          {
+            "id": "45JTooca2TKpIE9nLnT5U5",
+            "name": "Lou Lou Gehlickhani"
+          }
+        ],
+        "artistNames": "Thievery Corporation, Lou Lou Gehlickhani",
+        "album": {
+          "id": "4ux2pMVfSHkUshnEsEPjxk",
+          "name": "Saudade",
+          "releaseDate": "2014-03-25",
+          "releaseYear": "2014"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273cc05ae1a0ff3600674f209e7",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851cc05ae1a0ff3600674f209e7",
+        "durationMs": 203890,
+        "durationFormatted": "3:23",
+        "spotifyUrl": "https://open.spotify.com/track/4khvWyGLrCClSnwGu92SDA",
+        "uri": "spotify:track:4khvWyGLrCClSnwGu92SDA",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "058YWB9sttrPlzdQ69nPvr",
+        "name": "Böyle Konuşma",
+        "artists": [
+          {
+            "id": "4li4dx5mFgZlMVeHlARBHP",
+            "name": "Nazan Öncel"
+          }
+        ],
+        "artistNames": "Nazan Öncel",
+        "album": {
+          "id": "1AACvg16FxOTJnD3PpgS3j",
+          "name": "Hayvan",
+          "releaseDate": "2011",
+          "releaseYear": "2011"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c12670d26ebb863eb9ab87ed",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c12670d26ebb863eb9ab87ed",
+        "durationMs": 194120,
+        "durationFormatted": "3:14",
+        "spotifyUrl": "https://open.spotify.com/track/058YWB9sttrPlzdQ69nPvr",
+        "uri": "spotify:track:058YWB9sttrPlzdQ69nPvr",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "27ViQppP3LZPCJl2A0w9kp",
+        "name": "Destiny",
+        "artists": [
+          {
+            "id": "14H7ag1wpQOsPPQJOD6Dqr",
+            "name": "Zero 7"
+          },
+          {
+            "id": "5WUlDfRSoLAfcVSX1WnrxN",
+            "name": "Sia"
+          },
+          {
+            "id": "5338nAeek8WVCOPNnT7Qv2",
+            "name": "Sophie Barker"
+          }
+        ],
+        "artistNames": "Zero 7, Sia, Sophie Barker",
+        "album": {
+          "id": "1VRBB9iu84o3g16CczH9iH",
+          "name": "Simple Things",
+          "releaseDate": "2001",
+          "releaseYear": "2001"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f387fd18dfdc5f0c18b80d3",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510f387fd18dfdc5f0c18b80d3",
+        "durationMs": 338279,
+        "durationFormatted": "5:38",
+        "spotifyUrl": "https://open.spotify.com/track/27ViQppP3LZPCJl2A0w9kp",
+        "uri": "spotify:track:27ViQppP3LZPCJl2A0w9kp",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "4lRdpZYTwaPpuKpquO6bo3",
+        "name": "Walk This Way",
+        "artists": [
+          {
+            "id": "3CQIn7N5CuRDP8wEI7FiDA",
+            "name": "Run–D.M.C."
+          }
+        ],
+        "artistNames": "Run–D.M.C.",
+        "album": {
+          "id": "6pJciZv8HMs7imWW9s9J6P",
+          "name": "Greatest Hits",
+          "releaseDate": "2002-09-10",
+          "releaseYear": "2002"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273f2f5c6b6c58055bd4f2992e9",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851f2f5c6b6c58055bd4f2992e9",
+        "durationMs": 310960,
+        "durationFormatted": "5:10",
+        "spotifyUrl": "https://open.spotify.com/track/4lRdpZYTwaPpuKpquO6bo3",
+        "uri": "spotify:track:4lRdpZYTwaPpuKpquO6bo3",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "3TnJ7M6in8Pb5EyGBUK02Y",
+        "name": "Crockett's Theme",
+        "artists": [
+          {
+            "id": "50zRydJXfkLzGIOj9mITfy",
+            "name": "Jan Hammer"
+          }
+        ],
+        "artistNames": "Jan Hammer",
+        "album": {
+          "id": "4nVDdldmLtm2yLSymEtGaD",
+          "name": "Escape From Television",
+          "releaseDate": "1987-01-01",
+          "releaseYear": "1987"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273a641b32019d779543f24f39d",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851a641b32019d779543f24f39d",
+        "durationMs": 211800,
+        "durationFormatted": "3:31",
+        "spotifyUrl": "https://open.spotify.com/track/3TnJ7M6in8Pb5EyGBUK02Y",
+        "uri": "spotify:track:3TnJ7M6in8Pb5EyGBUK02Y",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "5QqdvVeYLL1xvZ1ndUjxnO",
+        "name": "In My Life - Remastered",
+        "artists": [
+          {
+            "id": "3WrFJ7ztbogyGnTHbHJFl2",
+            "name": "The Beatles"
+          }
+        ],
+        "artistNames": "The Beatles",
+        "album": {
+          "id": "3OdI6e43crvyAHhaqpxSyz",
+          "name": "Rubber Soul (Remastered)",
+          "releaseDate": "1965-12-03",
+          "releaseYear": "1965"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2731900d66ea85fc60fab98e570",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048511900d66ea85fc60fab98e570",
+        "durationMs": 146333,
+        "durationFormatted": "2:26",
+        "spotifyUrl": "https://open.spotify.com/track/5QqdvVeYLL1xvZ1ndUjxnO",
+        "uri": "spotify:track:5QqdvVeYLL1xvZ1ndUjxnO",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "4OgwXdylh75fHfwUzJTUqg",
+        "name": "Rockstar",
+        "artists": [
+          {
+            "id": "5deLgmgAEgy8UHOfJ9Dj8w",
+            "name": "Ilkay Sencan"
+          },
+          {
+            "id": "3v6Ji4uoWtKRkhuDUaxi9n",
+            "name": "Dynoro"
+          }
+        ],
+        "artistNames": "Ilkay Sencan, Dynoro",
+        "album": {
+          "id": "1US66auJ538TiXGeUf24yL",
+          "name": "Rockstar",
+          "releaseDate": "2019-06-21",
+          "releaseYear": "2019"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b27397c8043dfc435740a467d0d7",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485197c8043dfc435740a467d0d7",
+        "durationMs": 212280,
+        "durationFormatted": "3:32",
+        "spotifyUrl": "https://open.spotify.com/track/4OgwXdylh75fHfwUzJTUqg",
+        "uri": "spotify:track:4OgwXdylh75fHfwUzJTUqg",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "1VYJi7SDb18xtJ6Hou5mm1",
+        "name": "This Love",
+        "artists": [
+          {
+            "id": "526q7RxT5KA1VGeQ5GMSHO",
+            "name": "Craig Armstrong"
+          },
+          {
+            "id": "791Z3924aa619hZ3xsOJEx",
+            "name": "Elizabeth Fraser"
+          }
+        ],
+        "artistNames": "Craig Armstrong, Elizabeth Fraser",
+        "album": {
+          "id": "5H4t4yeimHOxZrPwcsdw2V",
+          "name": "Cruel Intentions",
+          "releaseDate": "1999-01-01",
+          "releaseYear": "1999"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273ff223e247f9a83529912d059",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851ff223e247f9a83529912d059",
+        "durationMs": 387266,
+        "durationFormatted": "6:27",
+        "spotifyUrl": "https://open.spotify.com/track/1VYJi7SDb18xtJ6Hou5mm1",
+        "uri": "spotify:track:1VYJi7SDb18xtJ6Hou5mm1",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "6L5BZEcZmD6RBJnimzlyKr",
+        "name": "Nights In White Satin - Single Version / Mono",
+        "artists": [
+          {
+            "id": "5BcZ22XONcRoLhTbZRuME1",
+            "name": "The Moody Blues"
+          }
+        ],
+        "artistNames": "The Moody Blues",
+        "album": {
+          "id": "3JyYXOBRAuc3XFQxFxrEcM",
+          "name": "Days Of Future Passed (Deluxe Version)",
+          "releaseDate": "1967-11-10",
+          "releaseYear": "1967"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273ec351e05f8bcf97e7999ac64",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851ec351e05f8bcf97e7999ac64",
+        "durationMs": 269106,
+        "durationFormatted": "4:29",
+        "spotifyUrl": "https://open.spotify.com/track/6L5BZEcZmD6RBJnimzlyKr",
+        "uri": "spotify:track:6L5BZEcZmD6RBJnimzlyKr",
         "addedAt": "2026-09-07T12:16:04Z",
         "addedDate": "2026-09-07"
       },
       {
-        "id": "4pdPtRcBmOSQDlJ3Fk945m",
-        "name": "Let Me Love You",
+        "id": "7LrM28pPWCpJYmbnaxHBmu",
+        "name": "Pokito a Poko",
         "artists": [
           {
-            "id": "540vIaP2JwjQb9dm3aArA4",
-            "name": "DJ Snake"
-          },
-          {
-            "id": "1uNFoZAHBGtllmzznpCI3s",
-            "name": "Justin Bieber"
+            "id": "2qhLqZ1pkiUl5HNrU2Nz0R",
+            "name": "Chambao"
           }
         ],
-        "artistNames": "DJ Snake, Justin Bieber",
+        "artistNames": "Chambao",
         "album": {
-          "id": "55bbXORm6ZrVq52zfZnxBf",
-          "name": "Encore",
-          "releaseDate": "2016-08-05",
-          "releaseYear": "2016"
+          "id": "2aKJ1XjOutOWXUNp6UrSJ5",
+          "name": "Chambao Caminando",
+          "releaseDate": "2002-12-04",
+          "releaseYear": "2002"
         },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2735045de6786e0af096de73ed4",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048515045de6786e0af096de73ed4",
-        "durationMs": 205946,
-        "durationFormatted": "3:25",
-        "spotifyUrl": "https://open.spotify.com/track/4pdPtRcBmOSQDlJ3Fk945m",
-        "uri": "spotify:track:4pdPtRcBmOSQDlJ3Fk945m",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273e75a4a564c5b4ae3e85e4f5f",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851e75a4a564c5b4ae3e85e4f5f",
+        "durationMs": 207333,
+        "durationFormatted": "3:27",
+        "spotifyUrl": "https://open.spotify.com/track/7LrM28pPWCpJYmbnaxHBmu",
+        "uri": "spotify:track:7LrM28pPWCpJYmbnaxHBmu",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "6bpr9mmWMb8BBJNvcAiKTs",
+        "name": "Something's Got A Hold On Me",
+        "artists": [
+          {
+            "id": "0ODWsmNXtn928qhhEn87C8",
+            "name": "Vaya Con Dios"
+          }
+        ],
+        "artistNames": "Vaya Con Dios",
+        "album": {
+          "id": "3FteFh6UKUrLciSCBjMsmO",
+          "name": "Night Owls",
+          "releaseDate": "1990-04-10",
+          "releaseYear": "1990"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730e900fbc8cb94d536589e11a",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048510e900fbc8cb94d536589e11a",
+        "durationMs": 157826,
+        "durationFormatted": "2:37",
+        "spotifyUrl": "https://open.spotify.com/track/6bpr9mmWMb8BBJNvcAiKTs",
+        "uri": "spotify:track:6bpr9mmWMb8BBJNvcAiKTs",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "159EqZnhYWW79mgDvVmPfA",
+        "name": "Alev Alev",
+        "artists": [
+          {
+            "id": "1pHd2SEhBRbA7RmMlaxT6v",
+            "name": "Ayşegül Aldinç"
+          }
+        ],
+        "artistNames": "Ayşegül Aldinç",
+        "album": {
+          "id": "000istNKS7jin4foGXkmuy",
+          "name": "Alev Alev",
+          "releaseDate": "1993-12-29",
+          "releaseYear": "1993"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273d3528e88147cd97b4fbc2338",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851d3528e88147cd97b4fbc2338",
+        "durationMs": 266600,
+        "durationFormatted": "4:26",
+        "spotifyUrl": "https://open.spotify.com/track/159EqZnhYWW79mgDvVmPfA",
+        "uri": "spotify:track:159EqZnhYWW79mgDvVmPfA",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "4gvrJnKCKIPiacNsWVQwEU",
+        "name": "love nwantiti (feat. Dj Yo! & AX'EL) - Remix",
+        "artists": [
+          {
+            "id": "048LktY5zMnakWq7PTtFrz",
+            "name": "CKay"
+          },
+          {
+            "id": "7iTLGcddv1bOPirdYJjKVy",
+            "name": "Dj Yo!"
+          },
+          {
+            "id": "5fUXK5m3BNwoRgTyKq8tnz",
+            "name": "AX'EL"
+          }
+        ],
+        "artistNames": "CKay, Dj Yo!, AX'EL",
+        "album": {
+          "id": "5NzoKSfocwLOb6o0lXfTM9",
+          "name": "love nwantiti (feat. Dj Yo! & AX'EL) [Remix]",
+          "releaseDate": "2021-09-09",
+          "releaseYear": "2021"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b27339bb326b58346f99b8692745",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485139bb326b58346f99b8692745",
+        "durationMs": 188368,
+        "durationFormatted": "3:08",
+        "spotifyUrl": "https://open.spotify.com/track/4gvrJnKCKIPiacNsWVQwEU",
+        "uri": "spotify:track:4gvrJnKCKIPiacNsWVQwEU",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "3Cx9j78Z0NE6jYwBWvvV3P",
+        "name": "Waiting For My Ruca",
+        "artists": [
+          {
+            "id": "0EdvGhlC1FkGItLOWQzG4J",
+            "name": "Sublime"
+          }
+        ],
+        "artistNames": "Sublime",
+        "album": {
+          "id": "0vuwlanMPucXrYMGnOjhYL",
+          "name": "40oz. To Freedom",
+          "releaseDate": "1992-06-01",
+          "releaseYear": "1992"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273d77299e3d29f44495cd7fbcb",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851d77299e3d29f44495cd7fbcb",
+        "durationMs": 140226,
+        "durationFormatted": "2:20",
+        "spotifyUrl": "https://open.spotify.com/track/3Cx9j78Z0NE6jYwBWvvV3P",
+        "uri": "spotify:track:3Cx9j78Z0NE6jYwBWvvV3P",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
+      },
+      {
+        "id": "301f0azFG1uXqtiSn2FP09",
+        "name": "Mor Dağlar",
+        "artists": [
+          {
+            "id": "7HIccJjwPhWkLVKu0gGJgB",
+            "name": "Erkan Oğur"
+          }
+        ],
+        "artistNames": "Erkan Oğur",
+        "album": {
+          "id": "5QnqPZMMF2gklOLJokRSdm",
+          "name": "Bir Ömürlük Misafir",
+          "releaseDate": "1996",
+          "releaseYear": "1996"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273e707656f866710d8a09a50b0",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851e707656f866710d8a09a50b0",
+        "durationMs": 329350,
+        "durationFormatted": "5:29",
+        "spotifyUrl": "https://open.spotify.com/track/301f0azFG1uXqtiSn2FP09",
+        "uri": "spotify:track:301f0azFG1uXqtiSn2FP09",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
       },
       {
         "id": "6oNyIUX2q1S9Mg39oAfvMd",
@@ -3450,79 +3628,33 @@
         "addedDate": "2026-09-07"
       },
       {
-        "id": "4Y8nYToYp4sedzQisLYdkz",
-        "name": "Another Woman",
+        "id": "0v6ivHTT6dmuOtge9LeaCn",
+        "name": "Jason",
         "artists": [
           {
-            "id": "3OsRAKCvk37zwYcnzRf5XF",
-            "name": "Moby"
-          }
-        ],
-        "artistNames": "Moby",
-        "album": {
-          "id": "200xhXQBPc2OWPsZ3koxTc",
-          "name": "18",
-          "releaseDate": "2002-05-13",
-          "releaseYear": "2002"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c6c3ea4f348b73b7f8a20bd4",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c6c3ea4f348b73b7f8a20bd4",
-        "durationMs": 236066,
-        "durationFormatted": "3:56",
-        "spotifyUrl": "https://open.spotify.com/track/4Y8nYToYp4sedzQisLYdkz",
-        "uri": "spotify:track:4Y8nYToYp4sedzQisLYdkz",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "2gUSIsapdX6jEJ0DvjqTt2",
-        "name": "Naked As We Came",
-        "artists": [
+            "id": "2NFrAuh8RQdQoS7iYFbckw",
+            "name": "The Midnight"
+          },
           {
-            "id": "4M5nCE77Qaxayuhp3fVn4V",
-            "name": "Iron & Wine"
+            "id": "21q45xu51WtV5Td6ZBJHiB",
+            "name": "Nikki Flores"
           }
         ],
-        "artistNames": "Iron & Wine",
+        "artistNames": "The Midnight, Nikki Flores",
         "album": {
-          "id": "20OPxsW0aYB6InxDImJRdt",
-          "name": "Our Endless Numbered Days",
-          "releaseDate": "2004-03-23",
-          "releaseYear": "2004"
+          "id": "0ZbnBDVUkpegVOfgPFr1wr",
+          "name": "Endless Summer",
+          "releaseDate": "2016-08-01",
+          "releaseYear": "2016"
         },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2734169327dcda169b6c0daed3b",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048514169327dcda169b6c0daed3b",
-        "durationMs": 152626,
-        "durationFormatted": "2:32",
-        "spotifyUrl": "https://open.spotify.com/track/2gUSIsapdX6jEJ0DvjqTt2",
-        "uri": "spotify:track:2gUSIsapdX6jEJ0DvjqTt2",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
-      },
-      {
-        "id": "0H5yw8xEAD0BXFGDdQaJw1",
-        "name": "Civilization IV Medley",
-        "artists": [
-          {
-            "id": "0PSuoJIhs0iQBF27tGETCr",
-            "name": "Jack Wall/Slovak National Symphony Orchestra/Crouch End Festival Chorus/David Temple/Standford Talisman"
-          }
-        ],
-        "artistNames": "Jack Wall/Slovak National Symphony Orchestra/Crouch End Festival Chorus/David Temple/Standford Talisman",
-        "album": {
-          "id": "6mpHl6so8tgC8TLGXb8e2O",
-          "name": "DO NOT USE Video Games Live",
-          "releaseDate": "2008-06-30",
-          "releaseYear": "2008"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273070cf7d95811e7bb7abad526",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851070cf7d95811e7bb7abad526",
-        "durationMs": 295986,
-        "durationFormatted": "4:55",
-        "spotifyUrl": "https://open.spotify.com/track/0H5yw8xEAD0BXFGDdQaJw1",
-        "uri": "spotify:track:0H5yw8xEAD0BXFGDdQaJw1",
-        "addedAt": "2026-09-07T12:16:04Z",
-        "addedDate": "2026-09-07"
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b27366f27b0ef0b92099a1927721",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485166f27b0ef0b92099a1927721",
+        "durationMs": 331743,
+        "durationFormatted": "5:31",
+        "spotifyUrl": "https://open.spotify.com/track/0v6ivHTT6dmuOtge9LeaCn",
+        "uri": "spotify:track:0v6ivHTT6dmuOtge9LeaCn",
+        "addedAt": "2026-12-21T14:56:16Z",
+        "addedDate": "2026-12-21"
       }
     ]
   },
@@ -4848,11 +4980,11 @@
     "images": [
       {
         "height": null,
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84bcdf88d9a5c29673c853cb2b",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84bcdf88d9a5c29673c853cb2b",
         "width": null
       }
     ],
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84bcdf88d9a5c29673c853cb2b",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84bcdf88d9a5c29673c853cb2b",
     "owner": "Acconcia",
     "spotifyUrl": "https://open.spotify.com/playlist/4CuqBD01YP6xntST1gcCrG",
     "uri": "spotify:playlist:4CuqBD01YP6xntST1gcCrG",

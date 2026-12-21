@@ -4,15 +4,15 @@
   "description": "Somebody Somebody But you didn&#x27;t have to cut me off Make out like it never happened and that we were nothing And I don&#x27;t even need your lov",
   "public": true,
   "collaborative": false,
-  "tracksTotal": 77,
+  "tracksTotal": 81,
   "images": [
     {
       "height": null,
-      "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
+      "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
       "width": null
     }
   ],
-  "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
+  "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
   "owner": "MAFE 06",
   "spotifyUrl": "https://open.spotify.com/playlist/0CuGMaOjKOoGRYeJrCzPw5",
   "uri": "spotify:playlist:0CuGMaOjKOoGRYeJrCzPw5",
@@ -496,6 +496,31 @@
       "uri": "spotify:track:33I0daJjUGJQNsV3ZbnncM",
       "addedAt": "2024-09-13T14:01:44Z",
       "addedDate": "2024-09-13"
+    },
+    {
+      "id": "4b1qu5j38CGcnVMVK9JREI",
+      "name": "Let Yesterday Be",
+      "artists": [
+        {
+          "id": "1KWFwZC1sBR2U7P6v61ay3",
+          "name": "JRH"
+        }
+      ],
+      "artistNames": "JRH",
+      "album": {
+        "id": "1xwwNaWaeTT6EbefYAaEC6",
+        "name": "Let Yesterday Be",
+        "releaseDate": "2026-12-18",
+        "releaseYear": "2026"
+      },
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2738d6eda4d9d0e8ea1ae8d0cc7",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048518d6eda4d9d0e8ea1ae8d0cc7",
+      "durationMs": 253500,
+      "durationFormatted": "4:13",
+      "spotifyUrl": "https://open.spotify.com/track/4b1qu5j38CGcnVMVK9JREI",
+      "uri": "spotify:track:4b1qu5j38CGcnVMVK9JREI",
+      "addedAt": "2026-12-21T13:26:51Z",
+      "addedDate": "2026-12-21"
     },
     {
       "id": "5yxiUxWYuIoZjLdZgAPygR",
@@ -1353,6 +1378,31 @@
       "addedDate": "2024-09-13"
     },
     {
+      "id": "3wkCPiw4ga3qjyXn7CHNsx",
+      "name": "Crushin'",
+      "artists": [
+        {
+          "id": "5Qz3mapYgECPHpCJVEuFAh",
+          "name": "Paul Russell"
+        }
+      ],
+      "artistNames": "Paul Russell",
+      "album": {
+        "id": "2YekQ73JfdHmDg54fTU11k",
+        "name": "Crushin'",
+        "releaseDate": "2026-10-24",
+        "releaseYear": "2026"
+      },
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c60552f339e4a49694aa913f",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851c60552f339e4a49694aa913f",
+      "durationMs": 226392,
+      "durationFormatted": "3:46",
+      "spotifyUrl": "https://open.spotify.com/track/3wkCPiw4ga3qjyXn7CHNsx",
+      "uri": "spotify:track:3wkCPiw4ga3qjyXn7CHNsx",
+      "addedAt": "2026-12-21T14:27:20Z",
+      "addedDate": "2026-12-21"
+    },
+    {
       "id": "7xFHpC8J4EwEb1B6ySVw87",
       "name": "La Tuerca",
       "artists": [
@@ -1662,6 +1712,31 @@
       "uri": "spotify:track:3vkYspVLTTaeJhAsBXh491",
       "addedAt": "2024-09-13T14:03:55Z",
       "addedDate": "2024-09-13"
+    },
+    {
+      "id": "6ActECidCAbjx5blIVoPYF",
+      "name": "Love Me Like Lola Does",
+      "artists": [
+        {
+          "id": "5Qz3mapYgECPHpCJVEuFAh",
+          "name": "Paul Russell"
+        }
+      ],
+      "artistNames": "Paul Russell",
+      "album": {
+        "id": "7nuPqNsdSJHSTCprWX5E9A",
+        "name": "Love Me Like Lola Does",
+        "releaseDate": "2026-08-21",
+        "releaseYear": "2026"
+      },
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273acf25a7f3349ac91f073bf03",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851acf25a7f3349ac91f073bf03",
+      "durationMs": 172800,
+      "durationFormatted": "2:52",
+      "spotifyUrl": "https://open.spotify.com/track/6ActECidCAbjx5blIVoPYF",
+      "uri": "spotify:track:6ActECidCAbjx5blIVoPYF",
+      "addedAt": "2026-12-21T14:03:59Z",
+      "addedDate": "2026-12-21"
     },
     {
       "id": "78n0OeThTl9hDHcq3EVjrh",
@@ -2151,6 +2226,31 @@
       "uri": "spotify:track:4HYSBUR88sZqBYuFEbHByM",
       "addedAt": "2024-09-13T14:01:41Z",
       "addedDate": "2024-09-13"
+    },
+    {
+      "id": "6RQjaV3v6d5QUTUutnbDYj",
+      "name": "Don't Hit Send",
+      "artists": [
+        {
+          "id": "5Qz3mapYgECPHpCJVEuFAh",
+          "name": "Paul Russell"
+        }
+      ],
+      "artistNames": "Paul Russell",
+      "album": {
+        "id": "0L5EV7NF71RX8ACg0JyUDx",
+        "name": "Don't Hit Send",
+        "releaseDate": "2026-12-11",
+        "releaseYear": "2026"
+      },
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2738b2eb55274140da116ed543a",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048518b2eb55274140da116ed543a",
+      "durationMs": 191000,
+      "durationFormatted": "3:11",
+      "spotifyUrl": "https://open.spotify.com/track/6RQjaV3v6d5QUTUutnbDYj",
+      "uri": "spotify:track:6RQjaV3v6d5QUTUutnbDYj",
+      "addedAt": "2026-12-21T14:56:59Z",
+      "addedDate": "2026-12-21"
     },
     {
       "id": "4sP5CGdDRGTyMqsl2J5cW4",
