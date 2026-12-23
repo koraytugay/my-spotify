@@ -5,15 +5,15 @@
     "description": "Somebody Somebody But you didn&#x27;t have to cut me off Make out like it never happened and that we were nothing And I don&#x27;t even need your lov",
     "public": true,
     "collaborative": false,
-    "tracksTotal": 81,
+    "tracksTotal": 78,
     "images": [
       {
         "height": null,
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
         "width": null
       }
     ],
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
     "owner": "MAFE 06",
     "spotifyUrl": "https://open.spotify.com/playlist/0CuGMaOjKOoGRYeJrCzPw5",
     "uri": "spotify:playlist:0CuGMaOjKOoGRYeJrCzPw5",
@@ -1433,31 +1433,6 @@
         "addedDate": "2024-09-13"
       },
       {
-        "id": "6hTMy7udtSJGAPYOJAAg4I",
-        "name": "STAY HERE",
-        "artists": [
-          {
-            "id": "15n465JYsWzF8jHsigpYbh",
-            "name": "cello"
-          }
-        ],
-        "artistNames": "cello",
-        "album": {
-          "id": "5XsAbyQ4j8JK2ahUFaRLqj",
-          "name": "Singing to Serpents, by cello",
-          "releaseDate": "2026-03-01",
-          "releaseYear": "2026"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2734983eee0aaa975a4b1c73644",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048514983eee0aaa975a4b1c73644",
-        "durationMs": 192000,
-        "durationFormatted": "3:12",
-        "spotifyUrl": "https://open.spotify.com/track/6hTMy7udtSJGAPYOJAAg4I",
-        "uri": "spotify:track:6hTMy7udtSJGAPYOJAAg4I",
-        "addedAt": "2026-11-23T20:04:19Z",
-        "addedDate": "2026-11-23"
-      },
-      {
         "id": "7BLdwcYz4cCgm5KsySAznb",
         "name": "El Strike",
         "artists": [
@@ -1976,31 +1951,6 @@
         "addedDate": "2024-09-13"
       },
       {
-        "id": "4owl2i90ghyFD8igV0N3R0",
-        "name": "Reborn",
-        "artists": [
-          {
-            "id": "04KyV5udJvQiuD9j9gD2ZC",
-            "name": "Our Silent Voice"
-          }
-        ],
-        "artistNames": "Our Silent Voice",
-        "album": {
-          "id": "5y1YJmSxv4HmyilmMb9a58",
-          "name": "Reborn",
-          "releaseDate": "2022-11-11",
-          "releaseYear": "2022"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273d3694d6a86fb50a16fc36968",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851d3694d6a86fb50a16fc36968",
-        "durationMs": 316333,
-        "durationFormatted": "5:16",
-        "spotifyUrl": "https://open.spotify.com/track/4owl2i90ghyFD8igV0N3R0",
-        "uri": "spotify:track:4owl2i90ghyFD8igV0N3R0",
-        "addedAt": "2026-11-23T20:13:15Z",
-        "addedDate": "2026-11-23"
-      },
-      {
         "id": "3q1dv1JPbzRMwFi6DErh3u",
         "name": "Modo Sad",
         "artists": [
@@ -2032,31 +1982,6 @@
         "uri": "spotify:track:3q1dv1JPbzRMwFi6DErh3u",
         "addedAt": "2024-09-13T14:04:02Z",
         "addedDate": "2024-09-13"
-      },
-      {
-        "id": "78jzsYFfOkfp1gXO7tr08B",
-        "name": "Na You (My African Queen)",
-        "artists": [
-          {
-            "id": "2pbxPNdGL0f9vv08Ry41Qa",
-            "name": "Eliel Arrey"
-          }
-        ],
-        "artistNames": "Eliel Arrey",
-        "album": {
-          "id": "3xaxOtX8Z1NDTvkQiGSggt",
-          "name": "Na You (My African Queen)",
-          "releaseDate": "2026-11-09",
-          "releaseYear": "2026"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2739a370bd223153cdb1d5c3815",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048519a370bd223153cdb1d5c3815",
-        "durationMs": 166800,
-        "durationFormatted": "2:46",
-        "spotifyUrl": "https://open.spotify.com/track/78jzsYFfOkfp1gXO7tr08B",
-        "uri": "spotify:track:78jzsYFfOkfp1gXO7tr08B",
-        "addedAt": "2026-11-23T20:04:21Z",
-        "addedDate": "2026-11-23"
       },
       {
         "id": "5hPaDzRIdbZD7Fy3tledhM",
