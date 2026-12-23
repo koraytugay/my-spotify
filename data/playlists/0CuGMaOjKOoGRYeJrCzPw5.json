@@ -4,15 +4,15 @@
   "description": "Somebody Somebody But you didn&#x27;t have to cut me off Make out like it never happened and that we were nothing And I don&#x27;t even need your lov",
   "public": true,
   "collaborative": false,
-  "tracksTotal": 78,
+  "tracksTotal": 81,
   "images": [
     {
       "height": null,
-      "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+      "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
       "width": null
     }
   ],
-  "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72c509d8436999a3137fe4dda3b",
+  "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
   "owner": "MAFE 06",
   "spotifyUrl": "https://open.spotify.com/playlist/0CuGMaOjKOoGRYeJrCzPw5",
   "uri": "spotify:playlist:0CuGMaOjKOoGRYeJrCzPw5",
@@ -1262,8 +1262,8 @@
       "durationFormatted": "4:40",
       "spotifyUrl": "https://open.spotify.com/track/0MOlqKcGD4aq5yx2T4ofyy",
       "uri": "spotify:track:0MOlqKcGD4aq5yx2T4ofyy",
-      "addedAt": "2026-12-17T13:20:33Z",
-      "addedDate": "2026-12-17"
+      "addedAt": "2026-12-23T16:59:46Z",
+      "addedDate": "2026-12-23"
     },
     {
       "id": "5tvjL2T8ivK0CcLfm7RKld",
@@ -1430,6 +1430,31 @@
       "uri": "spotify:track:7xFHpC8J4EwEb1B6ySVw87",
       "addedAt": "2024-09-13T14:04:07Z",
       "addedDate": "2024-09-13"
+    },
+    {
+      "id": "1FOcwaPH04y7dsbSjMwing",
+      "name": "YOU ARE LIKE VELVET",
+      "artists": [
+        {
+          "id": "4sYZcN9sCEHLSTRWfoqAKK",
+          "name": "ISA"
+        }
+      ],
+      "artistNames": "ISA",
+      "album": {
+        "id": "35XpQ0ekm53srcKlszHSQU",
+        "name": "CUT THE CHORD",
+        "releaseDate": "2026-11-28",
+        "releaseYear": "2026"
+      },
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273f3a1e87ca4b6f97f5fbb8cbc",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851f3a1e87ca4b6f97f5fbb8cbc",
+      "durationMs": 308108,
+      "durationFormatted": "5:08",
+      "spotifyUrl": "https://open.spotify.com/track/1FOcwaPH04y7dsbSjMwing",
+      "uri": "spotify:track:1FOcwaPH04y7dsbSjMwing",
+      "addedAt": "2026-12-23T14:07:24Z",
+      "addedDate": "2026-12-23"
     },
     {
       "id": "7BLdwcYz4cCgm5KsySAznb",
@@ -1950,6 +1975,31 @@
       "addedDate": "2024-09-13"
     },
     {
+      "id": "43FtQbpducgAY4lMRQZsik",
+      "name": "blah blah blah",
+      "artists": [
+        {
+          "id": "3vDLfHEpRxzXtv8ICLX37K",
+          "name": "Dailla"
+        }
+      ],
+      "artistNames": "Dailla",
+      "album": {
+        "id": "2B6OinGeb85QSTtf6zsEmE",
+        "name": "blah blah blah",
+        "releaseDate": "2026-11-13",
+        "releaseYear": "2026"
+      },
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273e668b700a750c3b66f8f5179",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851e668b700a750c3b66f8f5179",
+      "durationMs": 148466,
+      "durationFormatted": "2:28",
+      "spotifyUrl": "https://open.spotify.com/track/43FtQbpducgAY4lMRQZsik",
+      "uri": "spotify:track:43FtQbpducgAY4lMRQZsik",
+      "addedAt": "2026-12-23T13:21:01Z",
+      "addedDate": "2026-12-23"
+    },
+    {
       "id": "3q1dv1JPbzRMwFi6DErh3u",
       "name": "Modo Sad",
       "artists": [
@@ -1981,6 +2031,31 @@
       "uri": "spotify:track:3q1dv1JPbzRMwFi6DErh3u",
       "addedAt": "2024-09-13T14:04:02Z",
       "addedDate": "2024-09-13"
+    },
+    {
+      "id": "1x24LCyWpUxiDS9mMxgnm8",
+      "name": "Order Matters",
+      "artists": [
+        {
+          "id": "5fTF9vgWtrN7GnKDyoSleo",
+          "name": "Alpaca-in-Chief"
+        }
+      ],
+      "artistNames": "Alpaca-in-Chief",
+      "album": {
+        "id": "0RorKkVBL5ckpmZNgV4wOQ",
+        "name": "Order Matters",
+        "releaseDate": "2025-11-07",
+        "releaseYear": "2025"
+      },
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2736df070208dad99c8bf358960",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048516df070208dad99c8bf358960",
+      "durationMs": 112479,
+      "durationFormatted": "1:52",
+      "spotifyUrl": "https://open.spotify.com/track/1x24LCyWpUxiDS9mMxgnm8",
+      "uri": "spotify:track:1x24LCyWpUxiDS9mMxgnm8",
+      "addedAt": "2026-12-23T13:49:38Z",
+      "addedDate": "2026-12-23"
     },
     {
       "id": "5hPaDzRIdbZD7Fy3tledhM",
