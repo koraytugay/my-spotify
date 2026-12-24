@@ -379,15 +379,6 @@
   },
   {
     "rank": 43,
-    "id": "7jxJ25p0pPjk0MStloN6o6",
-    "name": "Blind Guardian",
-    "genres": [],
-    "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb26139a78b669ae67aacde9f3",
-    "followers": 0,
-    "spotifyUrl": "https://open.spotify.com/artist/7jxJ25p0pPjk0MStloN6o6"
-  },
-  {
-    "rank": 44,
     "id": "4vnmifnGOeRXfNTRtgd4Tj",
     "name": "Sexion d'Assaut",
     "genres": [],
@@ -396,7 +387,7 @@
     "spotifyUrl": "https://open.spotify.com/artist/4vnmifnGOeRXfNTRtgd4Tj"
   },
   {
-    "rank": 45,
+    "rank": 44,
     "id": "31eXqCx5cAlItdGdoHMEOu",
     "name": "Theatre Of Tragedy",
     "genres": [],
@@ -405,7 +396,7 @@
     "spotifyUrl": "https://open.spotify.com/artist/31eXqCx5cAlItdGdoHMEOu"
   },
   {
-    "rank": 46,
+    "rank": 45,
     "id": "64d1rUxfizSAOE9UbMnUZd",
     "name": "Sezen Aksu",
     "genres": [],
@@ -414,13 +405,22 @@
     "spotifyUrl": "https://open.spotify.com/artist/64d1rUxfizSAOE9UbMnUZd"
   },
   {
-    "rank": 47,
+    "rank": 46,
     "id": "6SLAMfhOi7UJI0fMztaK0m",
     "name": "Rainbow",
     "genres": [],
     "imageUrl": "https://i.scdn.co/image/e0ad73e5231086142031094d86e8bef61576268c",
     "followers": 0,
     "spotifyUrl": "https://open.spotify.com/artist/6SLAMfhOi7UJI0fMztaK0m"
+  },
+  {
+    "rank": 47,
+    "id": "7jxJ25p0pPjk0MStloN6o6",
+    "name": "Blind Guardian",
+    "genres": [],
+    "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb26139a78b669ae67aacde9f3",
+    "followers": 0,
+    "spotifyUrl": "https://open.spotify.com/artist/7jxJ25p0pPjk0MStloN6o6"
   },
   {
     "rank": 48,
