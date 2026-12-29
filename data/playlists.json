@@ -5,7 +5,7 @@
     "description": "Somebody Somebody But you didn&#x27;t have to cut me off Make out like it never happened and that we were nothing And I don&#x27;t even need your lov",
     "public": true,
     "collaborative": false,
-    "tracksTotal": 81,
+    "tracksTotal": 79,
     "images": [
       {
         "height": null,
@@ -193,31 +193,6 @@
         "addedDate": "2024-09-13"
       },
       {
-        "id": "2Ue6u9y5CCF7UbL360vnv1",
-        "name": "Wild Horses",
-        "artists": [
-          {
-            "id": "3vb0Kjs5hzGtOu21pBA6aN",
-            "name": "Adam Ryder Americana"
-          }
-        ],
-        "artistNames": "Adam Ryder Americana",
-        "album": {
-          "id": "2fBU3wPH2Lqe9pvA9zQtiz",
-          "name": "Built For The Long Haul",
-          "releaseDate": "2026-11-03",
-          "releaseYear": "2026"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b27323957650fb4a4da92a802b9b",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485123957650fb4a4da92a802b9b",
-        "durationMs": 214760,
-        "durationFormatted": "3:34",
-        "spotifyUrl": "https://open.spotify.com/track/2Ue6u9y5CCF7UbL360vnv1",
-        "uri": "spotify:track:2Ue6u9y5CCF7UbL360vnv1",
-        "addedAt": "2026-12-04T22:08:40Z",
-        "addedDate": "2026-12-04"
-      },
-      {
         "id": "5qQRCOGEDEggAE54ZJCFfq",
         "name": "Me Supere",
         "artists": [
@@ -381,31 +356,6 @@
         "uri": "spotify:track:5M4oMstH9c86pOMQYLZ3jX",
         "addedAt": "2024-09-13T14:01:41Z",
         "addedDate": "2024-09-13"
-      },
-      {
-        "id": "3QDgK6DSMz9QniOa8MLpn6",
-        "name": "Revolution in Whisper",
-        "artists": [
-          {
-            "id": "6fB7andkU3TFEw4Bzfdlpc",
-            "name": "Ghstflsh"
-          }
-        ],
-        "artistNames": "Ghstflsh",
-        "album": {
-          "id": "0cdmsNLlRdIGfXfei6HpC6",
-          "name": "Revolution in Whisper",
-          "releaseDate": "2026-11-05",
-          "releaseYear": "2026"
-        },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b27337538ab636ee161f70907c16",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000485137538ab636ee161f70907c16",
-        "durationMs": 233164,
-        "durationFormatted": "3:53",
-        "spotifyUrl": "https://open.spotify.com/track/3QDgK6DSMz9QniOa8MLpn6",
-        "uri": "spotify:track:3QDgK6DSMz9QniOa8MLpn6",
-        "addedAt": "2026-12-04T13:41:30Z",
-        "addedDate": "2026-12-04"
       },
       {
         "id": "0UtSCr8KqKDGhwHmsnrIwH",
@@ -3668,11 +3618,11 @@
     "images": [
       {
         "height": null,
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
         "width": null
       }
     ],
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
     "owner": "ToggleNation",
     "spotifyUrl": "https://open.spotify.com/playlist/6bXGXE71qgLUWgdBDJ4qxF",
     "uri": "spotify:playlist:6bXGXE71qgLUWgdBDJ4qxF",

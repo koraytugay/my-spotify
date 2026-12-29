@@ -1,5 +1,32 @@
 [
   {
+    "id": "0yfNXxlyXdmP0ue1iJijx1",
+    "name": "Come Undone",
+    "artists": [
+      {
+        "id": "0lZoBs4Pzo7R89JM9lxwoT",
+        "name": "Duran Duran"
+      }
+    ],
+    "artistNames": "Duran Duran",
+    "album": {
+      "id": "0PqCkTvKFJxzr9uujq7a3T",
+      "name": "Duran Duran",
+      "releaseDate": "1993-02-15",
+      "releaseYear": "1993",
+      "totalTracks": 13
+    },
+    "coverUrl": "https://i.scdn.co/image/ab67616d0000b2735d11c2fe73a7d376d3b06107",
+    "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048515d11c2fe73a7d376d3b06107",
+    "durationMs": 256519,
+    "durationFormatted": "4:16",
+    "explicit": false,
+    "spotifyUrl": "https://open.spotify.com/track/0yfNXxlyXdmP0ue1iJijx1",
+    "uri": "spotify:track:0yfNXxlyXdmP0ue1iJijx1",
+    "addedAt": "2026-12-29T02:03:37Z",
+    "addedDate": "2026-12-29"
+  },
+  {
     "id": "5o126gjHW5VqsPQb7Rf2IM",
     "name": "Instant Crush (feat. Julian Casablancas)",
     "artists": [
