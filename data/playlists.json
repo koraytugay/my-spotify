@@ -5,15 +5,15 @@
     "description": "Somebody Somebody But you didn&#x27;t have to cut me off Make out like it never happened and that we were nothing And I don&#x27;t even need your lov",
     "public": true,
     "collaborative": false,
-    "tracksTotal": 79,
+    "tracksTotal": 81,
     "images": [
       {
         "height": null,
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
         "width": null
       }
     ],
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84509d8436999a3137fe4dda3b",
     "owner": "MAFE 06",
     "spotifyUrl": "https://open.spotify.com/playlist/0CuGMaOjKOoGRYeJrCzPw5",
     "uri": "spotify:playlist:0CuGMaOjKOoGRYeJrCzPw5",
@@ -193,6 +193,31 @@
         "addedDate": "2024-09-13"
       },
       {
+        "id": "0OV2dOpT2Zk2uyAV0Cai48",
+        "name": "RUN INTO YOU",
+        "artists": [
+          {
+            "id": "1wOLVY7a0dA8eawHHjqRjh",
+            "name": "ANDYVINCE"
+          }
+        ],
+        "artistNames": "ANDYVINCE",
+        "album": {
+          "id": "0iFc2aMZB30FHo8NDSwY8J",
+          "name": "RUN INTO YOU",
+          "releaseDate": "2026-10-16",
+          "releaseYear": "2026"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273388390937dcc9b27958e8320",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851388390937dcc9b27958e8320",
+        "durationMs": 199320,
+        "durationFormatted": "3:19",
+        "spotifyUrl": "https://open.spotify.com/track/0OV2dOpT2Zk2uyAV0Cai48",
+        "uri": "spotify:track:0OV2dOpT2Zk2uyAV0Cai48",
+        "addedAt": "2026-12-29T13:18:29Z",
+        "addedDate": "2026-12-29"
+      },
+      {
         "id": "5qQRCOGEDEggAE54ZJCFfq",
         "name": "Me Supere",
         "artists": [
@@ -356,6 +381,31 @@
         "uri": "spotify:track:5M4oMstH9c86pOMQYLZ3jX",
         "addedAt": "2024-09-13T14:01:41Z",
         "addedDate": "2024-09-13"
+      },
+      {
+        "id": "23j6KGbTKu3Ob8kPwqRUHN",
+        "name": "One Last Night",
+        "artists": [
+          {
+            "id": "3Qv8ZsWcebZByVabgjOJcD",
+            "name": "Giuseppe Massidda"
+          }
+        ],
+        "artistNames": "Giuseppe Massidda",
+        "album": {
+          "id": "6rQcKBkJn5KvBQ9tklL3jW",
+          "name": "One Last Night",
+          "releaseDate": "2026-09-25",
+          "releaseYear": "2026"
+        },
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2731080dff3137a09c58eb93846",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048511080dff3137a09c58eb93846",
+        "durationMs": 282187,
+        "durationFormatted": "4:42",
+        "spotifyUrl": "https://open.spotify.com/track/23j6KGbTKu3Ob8kPwqRUHN",
+        "uri": "spotify:track:23j6KGbTKu3Ob8kPwqRUHN",
+        "addedAt": "2026-12-29T13:50:44Z",
+        "addedDate": "2026-12-29"
       },
       {
         "id": "0UtSCr8KqKDGhwHmsnrIwH",
@@ -910,33 +960,29 @@
         "addedDate": "2026-06-17"
       },
       {
-        "id": "0zgcjIBJHVEJdoFhJ9eHpW",
-        "name": "Hollow Bones",
+        "id": "6FYU4S2JvkfZzUWrQ2V7IY",
+        "name": "It's Been Awhile",
         "artists": [
           {
-            "id": "7w2jiVgHPyBIahw5NZkPHU",
-            "name": "IAMDWX"
-          },
-          {
-            "id": "1zhLPh61uzkhj7fKWFuu3Q",
-            "name": "Ben Reiner"
+            "id": "0HbgMMqF4aX360PDtShYe2",
+            "name": "Kiah Rogers"
           }
         ],
-        "artistNames": "IAMDWX, Ben Reiner",
+        "artistNames": "Kiah Rogers",
         "album": {
-          "id": "7J29hQAM09woKXChGYyG6J",
-          "name": "Love & Other Disasters",
-          "releaseDate": "2026-07-31",
+          "id": "4yLOYK6d1DXIFkocXzqlv9",
+          "name": "It's Been Awhile",
+          "releaseDate": "2026-12-20",
           "releaseYear": "2026"
         },
-        "coverUrl": "https://i.scdn.co/image/ab67616d0000b2737035550cbdc0f60a55f74cdc",
-        "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048517035550cbdc0f60a55f74cdc",
-        "durationMs": 231241,
-        "durationFormatted": "3:51",
-        "spotifyUrl": "https://open.spotify.com/track/0zgcjIBJHVEJdoFhJ9eHpW",
-        "uri": "spotify:track:0zgcjIBJHVEJdoFhJ9eHpW",
-        "addedAt": "2026-12-04T13:45:19Z",
-        "addedDate": "2026-12-04"
+        "coverUrl": "https://i.scdn.co/image/ab67616d0000b273413984ccbd168defb98f895c",
+        "thumbnailUrl": "https://i.scdn.co/image/ab67616d00004851413984ccbd168defb98f895c",
+        "durationMs": 137419,
+        "durationFormatted": "2:17",
+        "spotifyUrl": "https://open.spotify.com/track/6FYU4S2JvkfZzUWrQ2V7IY",
+        "uri": "spotify:track:6FYU4S2JvkfZzUWrQ2V7IY",
+        "addedAt": "2026-12-29T16:09:13Z",
+        "addedDate": "2026-12-29"
       },
       {
         "id": "2155Oaz5YBYwpYNDldh7bi",
@@ -3618,11 +3664,11 @@
     "images": [
       {
         "height": null,
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
         "width": null
       }
     ],
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a50bcb0e9a07312c9a38b296",
     "owner": "ToggleNation",
     "spotifyUrl": "https://open.spotify.com/playlist/6bXGXE71qgLUWgdBDJ4qxF",
     "uri": "spotify:playlist:6bXGXE71qgLUWgdBDJ4qxF",
@@ -4930,11 +4976,11 @@
     "images": [
       {
         "height": null,
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84bcdf88d9a5c29673c853cb2b",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84bcdf88d9a5c29673c853cb2b",
         "width": null
       }
     ],
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84bcdf88d9a5c29673c853cb2b",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84bcdf88d9a5c29673c853cb2b",
     "owner": "Acconcia",
     "spotifyUrl": "https://open.spotify.com/playlist/4CuqBD01YP6xntST1gcCrG",
     "uri": "spotify:playlist:4CuqBD01YP6xntST1gcCrG",
