@@ -1,5 +1,32 @@
 [
   {
+    "id": "1NCuYqMc8hKMb4cpNTcJbD",
+    "name": "Another Day in Paradise - 2016 Remaster",
+    "artists": [
+      {
+        "id": "4lxfqrEsLX6N1N4OCSkILp",
+        "name": "Phil Collins"
+      }
+    ],
+    "artistNames": "Phil Collins",
+    "album": {
+      "id": "2sS9l8uc3d3UsK9unJyrD8",
+      "name": "...But Seriously (Deluxe Edition)",
+      "releaseDate": "1989-11-20",
+      "releaseYear": "1989",
+      "totalTracks": 25
+    },
+    "coverUrl": "https://i.scdn.co/image/ab67616d0000b2737624d538b596bfdf565184a6",
+    "thumbnailUrl": "https://i.scdn.co/image/ab67616d000048517624d538b596bfdf565184a6",
+    "durationMs": 322133,
+    "durationFormatted": "5:22",
+    "explicit": false,
+    "spotifyUrl": "https://open.spotify.com/track/1NCuYqMc8hKMb4cpNTcJbD",
+    "uri": "spotify:track:1NCuYqMc8hKMb4cpNTcJbD",
+    "addedAt": "2026-12-31T22:48:19Z",
+    "addedDate": "2026-12-31"
+  },
+  {
     "id": "0yfNXxlyXdmP0ue1iJijx1",
     "name": "Come Undone",
     "artists": [

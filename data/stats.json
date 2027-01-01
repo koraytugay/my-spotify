@@ -1,13 +1,13 @@
 {
-  "totalLikedSongs": 640,
+  "totalLikedSongs": 641,
   "totalPlaylists": 15,
   "totalSavedAlbums": 101,
   "totalFollowedArtists": 87,
-  "totalDurationMs": 166073920,
-  "totalDurationHours": 46.1,
+  "totalDurationMs": 166396053,
+  "totalDurationHours": 46.2,
   "totalDurationDays": 1.9,
-  "totalDurationFormatted": "46 hrs 7 mins",
-  "uniqueArtistsCount": 537,
+  "totalDurationFormatted": "46 hrs 13 mins",
+  "uniqueArtistsCount": 538,
   "topLikedArtists": [
     {
       "name": "In Flames",
@@ -132,9 +132,9 @@
   ],
   "topGenres": [],
   "decadeDistribution": {
+    "1980s": 97,
     "1990s": 141,
     "2010s": 154,
-    "1980s": 96,
     "1960s": 20,
     "1970s": 49,
     "2020s": 27,
@@ -168,7 +168,7 @@
     "1986": 7,
     "1987": 20,
     "1988": 8,
-    "1989": 11,
+    "1989": 12,
     "1990": 8,
     "1991": 9,
     "1992": 10,
@@ -206,5 +206,5 @@
     "2025": 3,
     "2026": 1
   },
-  "lastUpdated": "2026-12-31T21:37:45.810Z"
+  "lastUpdated": "2027-01-01T02:17:02.510Z"
 }
